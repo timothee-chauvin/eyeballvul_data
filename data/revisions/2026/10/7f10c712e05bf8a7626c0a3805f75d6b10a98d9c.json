@@ -1,0 +1,16 @@
+{
+  "commit": "7f10c712e05bf8a7626c0a3805f75d6b10a98d9c",
+  "repo_url": "https://github.com/karanhudia/borg-ui",
+  "date": "2026-10-22T16:18:49",
+  "languages": {
+    "Python": 11203489,
+    "TypeScript": 6901692,
+    "Shell": 110379,
+    "JavaScript": 67681,
+    "Dockerfile": 7392,
+    "CSS": 3420,
+    "HTML": 858,
+    "Mako": 704
+  },
+  "size": 18295615
+}

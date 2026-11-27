@@ -1,0 +1,15 @@
+{
+  "commit": "d76e028d6a5f784954b1329b3ae44721ca8da36a",
+  "repo_url": "https://github.com/cerebras/modelzoo",
+  "date": "2026-09-01T14:34:24",
+  "languages": {
+    "Python": 5828983,
+    "XSLT": 184109,
+    "Shell": 29223,
+    "JavaScript": 21583,
+    "CSS": 11850,
+    "HTML": 5194,
+    "Dockerfile": 1222
+  },
+  "size": 6082164
+}

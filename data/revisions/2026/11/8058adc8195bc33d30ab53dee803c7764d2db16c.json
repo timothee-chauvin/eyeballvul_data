@@ -1,0 +1,22 @@
+{
+  "commit": "8058adc8195bc33d30ab53dee803c7764d2db16c",
+  "repo_url": "https://github.com/intuitem/ciso-assistant-community",
+  "date": "2026-11-08T00:31:39",
+  "languages": {
+    "Python": 17853149,
+    "Svelte": 5536777,
+    "TypeScript": 2503433,
+    "HTML": 738920,
+    "Typst": 159390,
+    "Jinja": 74222,
+    "Shell": 54013,
+    "CSS": 21773,
+    "PowerShell": 21429,
+    "Dockerfile": 14783,
+    "JavaScript": 13048,
+    "Smarty": 9550,
+    "Makefile": 2828,
+    "Batchfile": 1673
+  },
+  "size": 27004988
+}

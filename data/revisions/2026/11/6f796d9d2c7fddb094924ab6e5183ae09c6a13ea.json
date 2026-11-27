@@ -1,0 +1,15 @@
+{
+  "commit": "6f796d9d2c7fddb094924ab6e5183ae09c6a13ea",
+  "repo_url": "https://github.com/samtv12345/podfetch",
+  "date": "2026-11-12T22:05:39",
+  "languages": {
+    "Rust": 2321486,
+    "TypeScript": 1063343,
+    "JavaScript": 24087,
+    "CSS": 21633,
+    "HCL": 13651,
+    "Shell": 2357,
+    "HTML": 900
+  },
+  "size": 3447457
+}

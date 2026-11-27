@@ -1,0 +1,12 @@
+{
+  "commit": "3134cb74b10f3224ae6d6d992e76f2ce9d325573",
+  "repo_url": "https://github.com/azure/azure-sdk-for-python",
+  "date": "2015-08-31T16:55:02",
+  "languages": {
+    "Python": 2823555,
+    "Batchfile": 4201,
+    "PowerShell": 1040,
+    "Shell": 860
+  },
+  "size": 2829656
+}

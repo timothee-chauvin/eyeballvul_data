@@ -1,0 +1,17 @@
+{
+  "commit": "ea907cedaf3d8eebfbae583033848dede2dccadd",
+  "repo_url": "https://github.com/cioraneanu/firefly-pico",
+  "date": "2026-11-19T06:55:36",
+  "languages": {
+    "Vue": 656326,
+    "JavaScript": 437345,
+    "PHP": 258498,
+    "CSS": 107436,
+    "Swift": 96776,
+    "Blade": 13320,
+    "Dockerfile": 5748,
+    "TypeScript": 4257,
+    "Shell": 3384
+  },
+  "size": 1583090
+}

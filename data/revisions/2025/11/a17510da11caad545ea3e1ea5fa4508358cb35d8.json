@@ -1,0 +1,14 @@
+{
+  "commit": "a17510da11caad545ea3e1ea5fa4508358cb35d8",
+  "repo_url": "https://github.com/hackerschoice/dsniff",
+  "date": "2025-11-14T13:19:32",
+  "languages": {
+    "C": 410272,
+    "Roff": 15713,
+    "RPC": 13470,
+    "M4": 10081,
+    "Makefile": 6020,
+    "Shell": 4772
+  },
+  "size": 460328
+}

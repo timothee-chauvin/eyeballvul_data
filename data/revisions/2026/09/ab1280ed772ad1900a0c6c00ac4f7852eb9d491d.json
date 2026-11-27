@@ -1,0 +1,11 @@
+{
+  "commit": "ab1280ed772ad1900a0c6c00ac4f7852eb9d491d",
+  "repo_url": "https://github.com/free5gc/free5gc",
+  "date": "2026-09-30T03:35:07",
+  "languages": {
+    "Go": 574483,
+    "Shell": 51366,
+    "Makefile": 3093
+  },
+  "size": 628942
+}

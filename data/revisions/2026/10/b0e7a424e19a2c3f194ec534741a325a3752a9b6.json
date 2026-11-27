@@ -1,0 +1,13 @@
+{
+  "commit": "b0e7a424e19a2c3f194ec534741a325a3752a9b6",
+  "repo_url": "https://github.com/oasdiff/oasdiff",
+  "date": "2026-10-18T21:53:01",
+  "languages": {
+    "Go": 3019220,
+    "HTML": 4431,
+    "Shell": 4280,
+    "Makefile": 2508,
+    "Dockerfile": 597
+  },
+  "size": 3031036
+}

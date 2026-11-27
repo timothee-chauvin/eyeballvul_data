@@ -1,0 +1,16 @@
+{
+  "commit": "8344f3872155d75acce5c5d5d7d95b5b8e18dfc1",
+  "repo_url": "https://github.com/greaterwms/greaterwms",
+  "date": "2026-10-13T05:42:25",
+  "languages": {
+    "Python": 1953244,
+    "JavaScript": 763175,
+    "CSS": 116928,
+    "HTML": 4207,
+    "Sass": 2655,
+    "Dockerfile": 1677,
+    "SCSS": 916,
+    "Shell": 199
+  },
+  "size": 2843001
+}

@@ -1,0 +1,17 @@
+{
+  "commit": "3aa6c02b932db503e82f9530dddfe95d5ea212c4",
+  "repo_url": "https://github.com/netbirdio/netbird",
+  "date": "2026-07-03T10:23:11",
+  "languages": {
+    "Go": 12991101,
+    "Shell": 230338,
+    "HTML": 80828,
+    "TypeScript": 36447,
+    "CSS": 5577,
+    "C": 4280,
+    "Dockerfile": 3378,
+    "Makefile": 1549,
+    "JavaScript": 616
+  },
+  "size": 13354114
+}

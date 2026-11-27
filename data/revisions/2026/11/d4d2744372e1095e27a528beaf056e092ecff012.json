@@ -1,0 +1,13 @@
+{
+  "commit": "d4d2744372e1095e27a528beaf056e092ecff012",
+  "repo_url": "https://github.com/0pandadev/ziit",
+  "date": "2026-11-23T01:36:41",
+  "languages": {
+    "Rust": 285804,
+    "PLpgSQL": 72813,
+    "CSS": 24028,
+    "TypeScript": 20142,
+    "Dockerfile": 611
+  },
+  "size": 403398
+}

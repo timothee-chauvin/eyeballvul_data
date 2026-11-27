@@ -1,0 +1,13 @@
+{
+  "commit": "7c32e69d1e8ad89b713c4cdd41ce1960397e5657",
+  "repo_url": "https://github.com/koderover/zadig",
+  "date": "2026-07-31T10:33:07",
+  "languages": {
+    "Go": 12235507,
+    "Dockerfile": 15170,
+    "HTML": 7797,
+    "Makefile": 4724,
+    "Shell": 2513
+  },
+  "size": 12265711
+}

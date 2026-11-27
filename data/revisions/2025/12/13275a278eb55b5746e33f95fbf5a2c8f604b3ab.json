@@ -1,0 +1,17 @@
+{
+  "commit": "13275a278eb55b5746e33f95fbf5a2c8f604b3ab",
+  "repo_url": "https://github.com/danbloomberg/leptonica",
+  "date": "2025-12-24T23:07:35",
+  "languages": {
+    "C": 11640311,
+    "HTML": 95387,
+    "C++": 74393,
+    "CMake": 38941,
+    "Shell": 21806,
+    "Makefile": 12610,
+    "M4": 10529,
+    "PostScript": 3630,
+    "Lua": 3473
+  },
+  "size": 11901080
+}

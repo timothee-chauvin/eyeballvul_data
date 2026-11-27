@@ -1,0 +1,14 @@
+{
+  "commit": "f34c8aa6f9f5c4ad5ee4bfdf93fef4b000be8f9e",
+  "repo_url": "https://github.com/aws/pgactive",
+  "date": "2026-08-26T15:50:56",
+  "languages": {
+    "C": 7766231,
+    "PLpgSQL": 576700,
+    "Perl": 280298,
+    "Meson": 13321,
+    "Makefile": 11259,
+    "Shell": 2254
+  },
+  "size": 8650063
+}

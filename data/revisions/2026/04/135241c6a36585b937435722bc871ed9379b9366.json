@@ -1,0 +1,18 @@
+{
+  "commit": "135241c6a36585b937435722bc871ed9379b9366",
+  "repo_url": "https://github.com/frain-dev/convoy",
+  "date": "2026-04-29T18:14:42",
+  "languages": {
+    "Go": 4932174,
+    "TypeScript": 867097,
+    "HTML": 761076,
+    "Shell": 42100,
+    "SCSS": 38677,
+    "PLpgSQL": 19412,
+    "JavaScript": 11901,
+    "Makefile": 6255,
+    "MDX": 5426,
+    "Dockerfile": 591
+  },
+  "size": 6684709
+}

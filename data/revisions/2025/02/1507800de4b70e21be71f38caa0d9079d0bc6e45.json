@@ -1,0 +1,16 @@
+{
+  "commit": "1507800de4b70e21be71f38caa0d9079d0bc6e45",
+  "repo_url": "https://github.com/xiph/flac",
+  "date": "2025-02-11T12:46:28",
+  "languages": {
+    "C": 2896725,
+    "C++": 488490,
+    "M4": 136529,
+    "Shell": 115509,
+    "Makefile": 55998,
+    "CMake": 32218,
+    "Perl": 6019,
+    "Scilab": 3154
+  },
+  "size": 3734642
+}

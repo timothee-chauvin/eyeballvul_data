@@ -1,0 +1,13 @@
+{
+  "commit": "6e7deb809120881634b3ca895e66b2a946084f34",
+  "repo_url": "https://github.com/msgpack/msgpack-c",
+  "date": "2020-06-05T08:04:41",
+  "languages": {
+    "C++": 5561431,
+    "C": 393878,
+    "CMake": 75987,
+    "HTML": 28007,
+    "Shell": 7479
+  },
+  "size": 6066782
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "27aa7b04af197129bf10069c4b512a326c94f3f8",
+  "repo_url": "https://github.com/enterprisedb/mongo_fdw",
+  "date": "2025-09-30T05:28:33",
+  "languages": {
+    "C": 266615,
+    "PLpgSQL": 45176,
+    "JavaScript": 8502,
+    "Shell": 3948,
+    "Makefile": 1866
+  },
+  "size": 326107
+}

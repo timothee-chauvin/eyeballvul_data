@@ -1,0 +1,25 @@
+{
+  "commit": "05bd19787c7640553f1c48b369cdee62628c2248",
+  "repo_url": "https://github.com/penpot/penpot",
+  "date": "2026-09-25T08:12:55",
+  "languages": {
+    "Clojure": 13583170,
+    "JavaScript": 1404263,
+    "TypeScript": 1121688,
+    "Rust": 1095819,
+    "SCSS": 773549,
+    "HTML": 290707,
+    "Shell": 137987,
+    "CSS": 104003,
+    "Python": 93083,
+    "MDX": 49923,
+    "Java": 28483,
+    "Dockerfile": 26897,
+    "PLpgSQL": 11938,
+    "Mustache": 5020,
+    "XSLT": 1575,
+    "Lua": 1261,
+    "Vim Script": 309
+  },
+  "size": 18729675
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "77ce1da1f484de5a7696d9bac0a8b42fa8cb35e2",
+  "repo_url": "https://github.com/netsurf-browser/libnsbmp",
+  "date": "2023-12-27T16:07:01",
+  "languages": {
+    "C": 75812,
+    "HTML": 8471,
+    "Shell": 2225,
+    "Makefile": 1554
+  },
+  "size": 88062
+}

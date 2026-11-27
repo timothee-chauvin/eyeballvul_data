@@ -1,0 +1,15 @@
+{
+  "commit": "15cd28f533ead480a10f4c51db2cb46078be5465",
+  "repo_url": "https://github.com/rconfig/rconfig",
+  "date": "2026-11-17T06:23:48",
+  "languages": {
+    "PHP": 3265052,
+    "Vue": 1565293,
+    "TypeScript": 142571,
+    "Blade": 72994,
+    "Shell": 71679,
+    "HTML": 58305,
+    "Dockerfile": 4604
+  },
+  "size": 5180498
+}

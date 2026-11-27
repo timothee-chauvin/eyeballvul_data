@@ -1,0 +1,18 @@
+{
+  "commit": "da0247ee54651014e841d6261f6d00908f4108cc",
+  "repo_url": "https://github.com/project-monai/monailabel",
+  "date": "2024-11-23T02:48:39",
+  "languages": {
+    "Python": 1661587,
+    "JavaScript": 202672,
+    "TypeScript": 89426,
+    "Java": 77841,
+    "Shell": 26574,
+    "Stylus": 13206,
+    "CSS": 11084,
+    "CMake": 9225,
+    "Dockerfile": 3147,
+    "Batchfile": 825
+  },
+  "size": 2095587
+}

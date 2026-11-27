@@ -1,0 +1,24 @@
+{
+  "commit": "c5c8d27b73d5a39e11a5ecba096c9a709fafc0b3",
+  "repo_url": "https://github.com/viren070/aiostreams",
+  "date": "2026-11-22T16:14:54",
+  "languages": {
+    "TypeScript": 11693334,
+    "MDX": 1294856,
+    "Kotlin": 519406,
+    "Rust": 437548,
+    "C": 136977,
+    "JavaScript": 34414,
+    "CSS": 30637,
+    "Shell": 16580,
+    "Dockerfile": 8138,
+    "HTML": 7470,
+    "WGSL": 7269,
+    "Python": 3508,
+    "C++": 2485,
+    "PowerShell": 1953,
+    "Handlebars": 1123,
+    "CMake": 1090
+  },
+  "size": 14196788
+}

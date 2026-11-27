@@ -1,0 +1,17 @@
+{
+  "commit": "facefdb9b5681504903008627f625e4c50f706a6",
+  "repo_url": "https://github.com/bayang/jelu",
+  "date": "2026-10-07T10:14:11",
+  "languages": {
+    "Kotlin": 943301,
+    "Vue": 571508,
+    "TypeScript": 131375,
+    "CSS": 9860,
+    "Dockerfile": 3977,
+    "JavaScript": 3625,
+    "Java": 3470,
+    "Shell": 1274,
+    "HTML": 710
+  },
+  "size": 1669100
+}

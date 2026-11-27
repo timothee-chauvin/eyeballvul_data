@@ -1,0 +1,16 @@
+{
+  "commit": "090ac266182386e9386d19e9ea89a1a842eae234",
+  "repo_url": "https://github.com/sdcb/chats",
+  "date": "2026-08-27T13:56:12",
+  "languages": {
+    "C#": 2265143,
+    "TypeScript": 1837010,
+    "TSQL": 402793,
+    "CSS": 6642,
+    "PowerShell": 5653,
+    "JavaScript": 4381,
+    "Bicep": 3940,
+    "Dockerfile": 617
+  },
+  "size": 4526179
+}

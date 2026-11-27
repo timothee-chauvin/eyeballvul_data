@@ -1,0 +1,19 @@
+{
+  "commit": "32be54edfc5fd33f35ea178f9d51b86276599069",
+  "repo_url": "https://github.com/leantime/leantime",
+  "date": "2026-07-08T22:22:59",
+  "languages": {
+    "PHP": 3967492,
+    "CSS": 1682231,
+    "JavaScript": 1303730,
+    "Blade": 1302411,
+    "HTML": 58097,
+    "Twig": 17546,
+    "Makefile": 6999,
+    "Less": 6167,
+    "Dockerfile": 4023,
+    "Smarty": 1792,
+    "Shell": 1351
+  },
+  "size": 8351839
+}

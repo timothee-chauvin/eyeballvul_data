@@ -1,0 +1,12 @@
+{
+  "commit": "e83f757974682228c039881f14b2f6790e2a03c0",
+  "repo_url": "https://github.com/astronomer/agents",
+  "date": "2026-07-08T14:56:51",
+  "languages": {
+    "Python": 967520,
+    "Makefile": 4031,
+    "Shell": 2899,
+    "Dockerfile": 741
+  },
+  "size": 975191
+}

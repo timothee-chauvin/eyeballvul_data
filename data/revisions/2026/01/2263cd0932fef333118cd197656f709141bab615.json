@@ -1,0 +1,13 @@
+{
+  "commit": "2263cd0932fef333118cd197656f709141bab615",
+  "repo_url": "https://github.com/xmendez/wfuzz",
+  "date": "2026-01-21T15:28:31",
+  "languages": {
+    "Python": 480952,
+    "Makefile": 1153,
+    "Dockerfile": 358,
+    "Shell": 150,
+    "Batchfile": 124
+  },
+  "size": 482737
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "b2374073141607acaca38a5e0dbcffbccd0ec6e1",
+  "repo_url": "https://github.com/openairinterface/oai-cn5g-smf",
+  "date": "2026-10-28T13:39:20",
+  "languages": {
+    "C++": 1470363,
+    "Groovy": 42324,
+    "CMake": 35022,
+    "Shell": 8430,
+    "C": 1565
+  },
+  "size": 1557704
+}

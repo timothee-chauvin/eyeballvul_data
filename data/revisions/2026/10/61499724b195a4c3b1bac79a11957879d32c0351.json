@@ -1,0 +1,17 @@
+{
+  "commit": "61499724b195a4c3b1bac79a11957879d32c0351",
+  "repo_url": "https://github.com/zhayujie/cowagent",
+  "date": "2026-10-13T13:43:24",
+  "languages": {
+    "Python": 7413585,
+    "TypeScript": 1374491,
+    "JavaScript": 1211193,
+    "HTML": 237105,
+    "CSS": 225954,
+    "Shell": 63866,
+    "PowerShell": 46086,
+    "NSIS": 5575,
+    "Dockerfile": 77
+  },
+  "size": 10577932
+}

@@ -1,0 +1,20 @@
+{
+  "commit": "2b4fe9ce81fdc84df12b95d9c12cd2d11e8f6557",
+  "repo_url": "https://github.com/ever-co/ever-gauzy",
+  "date": "2026-09-17T08:26:11",
+  "languages": {
+    "TypeScript": 43604302,
+    "SCSS": 2969249,
+    "HTML": 2555269,
+    "JavaScript": 199711,
+    "Dockerfile": 99018,
+    "Gherkin": 41195,
+    "Shell": 6261,
+    "Handlebars": 5310,
+    "sed": 2806,
+    "CSS": 539,
+    "Batchfile": 62,
+    "Sass": 1
+  },
+  "size": 49483723
+}

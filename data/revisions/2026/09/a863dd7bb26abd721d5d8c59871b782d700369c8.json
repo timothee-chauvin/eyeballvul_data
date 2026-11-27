@@ -1,0 +1,12 @@
+{
+  "commit": "a863dd7bb26abd721d5d8c59871b782d700369c8",
+  "repo_url": "https://github.com/weblyzard/inscriptis",
+  "date": "2026-09-29T17:36:53",
+  "languages": {
+    "Python": 154226,
+    "HTML": 112156,
+    "Shell": 1063,
+    "Dockerfile": 835
+  },
+  "size": 268280
+}

@@ -1,0 +1,10 @@
+{
+  "commit": "fdfafbed766db0a1e9019b07994cd88f133d1aab",
+  "repo_url": "https://github.com/antirez/gguf-tools",
+  "date": "2026-05-16T21:25:59",
+  "languages": {
+    "C": 137317,
+    "Makefile": 523
+  },
+  "size": 137840
+}

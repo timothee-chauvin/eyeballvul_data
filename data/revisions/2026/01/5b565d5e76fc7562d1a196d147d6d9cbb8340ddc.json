@@ -1,0 +1,19 @@
+{
+  "commit": "5b565d5e76fc7562d1a196d147d6d9cbb8340ddc",
+  "repo_url": "https://github.com/virtio-win/kvm-guest-drivers-windows",
+  "date": "2026-01-21T10:04:06",
+  "languages": {
+    "C": 2073403,
+    "C++": 1558663,
+    "Batchfile": 75149,
+    "PowerShell": 49654,
+    "JavaScript": 9251,
+    "Ruby": 8689,
+    "Shell": 3274,
+    "VBScript": 1167,
+    "Makefile": 1149,
+    "Python": 747,
+    "Visual Basic 6.0": 264
+  },
+  "size": 3781410
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "f521fe26e374582b794016016c8612be304fb295",
+  "repo_url": "https://github.com/slowlyo/owl-admin",
+  "date": "2026-10-26T05:52:45",
+  "languages": {
+    "PHP": 2806530,
+    "TypeScript": 171152,
+    "Less": 7814,
+    "CSS": 2662,
+    "JavaScript": 2065,
+    "HTML": 467,
+    "Shell": 154
+  },
+  "size": 2990844
+}

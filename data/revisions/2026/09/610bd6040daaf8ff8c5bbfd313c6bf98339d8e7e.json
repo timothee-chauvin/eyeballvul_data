@@ -1,0 +1,17 @@
+{
+  "commit": "610bd6040daaf8ff8c5bbfd313c6bf98339d8e7e",
+  "repo_url": "https://github.com/raylabshq/gitea-mirror",
+  "date": "2026-09-22T19:30:39",
+  "languages": {
+    "TypeScript": 3265300,
+    "MDX": 298957,
+    "Nix": 241783,
+    "Astro": 76827,
+    "Shell": 54485,
+    "CSS": 12450,
+    "Dockerfile": 4642,
+    "Smarty": 1809,
+    "JavaScript": 984
+  },
+  "size": 3957237
+}

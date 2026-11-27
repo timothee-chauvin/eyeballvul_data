@@ -1,0 +1,17 @@
+{
+  "commit": "d0228513abb0c29c185443cf2bfb06c9281024b5",
+  "repo_url": "https://github.com/libgeos/geos",
+  "date": "2026-09-01T13:02:01",
+  "languages": {
+    "C++": 9611871,
+    "C": 551969,
+    "CMake": 65767,
+    "HTML": 54927,
+    "Shell": 13738,
+    "Dockerfile": 1113,
+    "Batchfile": 1083,
+    "CSS": 153,
+    "Perl": 122
+  },
+  "size": 10300743
+}

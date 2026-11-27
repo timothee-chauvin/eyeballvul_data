@@ -1,0 +1,20 @@
+{
+  "commit": "1c506228b701f4496d3d9af6f00180749e0563d1",
+  "repo_url": "https://github.com/akitaonrails/ai-memory",
+  "date": "2026-11-01T01:39:25",
+  "languages": {
+    "Rust": 22231075,
+    "Shell": 528911,
+    "TypeScript": 329284,
+    "HTML": 173811,
+    "PowerShell": 120132,
+    "Python": 89580,
+    "Swift": 75146,
+    "JavaScript": 68066,
+    "Nix": 34203,
+    "Dockerfile": 4233,
+    "CSS": 588,
+    "Batchfile": 120
+  },
+  "size": 23655149
+}

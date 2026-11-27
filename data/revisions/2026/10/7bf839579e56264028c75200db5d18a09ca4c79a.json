@@ -1,0 +1,18 @@
+{
+  "commit": "7bf839579e56264028c75200db5d18a09ca4c79a",
+  "repo_url": "https://github.com/opensensor/lightnvr",
+  "date": "2026-10-27T12:15:19",
+  "languages": {
+    "C": 10075835,
+    "JavaScript": 2673229,
+    "TypeScript": 348938,
+    "C++": 320241,
+    "Shell": 181324,
+    "CSS": 96200,
+    "CMake": 73595,
+    "Python": 58437,
+    "Dockerfile": 24062,
+    "HTML": 13334
+  },
+  "size": 13865195
+}

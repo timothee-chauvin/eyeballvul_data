@@ -1,0 +1,15 @@
+{
+  "commit": "68df0414515a190598bd1504d1610a87d24f3f39",
+  "repo_url": "https://github.com/cdhigh/kindleear",
+  "date": "2024-12-25T23:29:43",
+  "languages": {
+    "Python": 5274649,
+    "HTML": 136572,
+    "JavaScript": 135330,
+    "CSS": 61040,
+    "Shell": 8738,
+    "Dockerfile": 2220,
+    "Batchfile": 1004
+  },
+  "size": 5619553
+}

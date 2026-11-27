@@ -1,0 +1,13 @@
+{
+  "commit": "3fde8e609623104b099747ff67166561ecb7e6be",
+  "repo_url": "https://github.com/nektos/act",
+  "date": "2026-10-31T19:29:29",
+  "languages": {
+    "Go": 924630,
+    "JavaScript": 168741,
+    "Shell": 10964,
+    "Makefile": 5281,
+    "Dockerfile": 1200
+  },
+  "size": 1110816
+}

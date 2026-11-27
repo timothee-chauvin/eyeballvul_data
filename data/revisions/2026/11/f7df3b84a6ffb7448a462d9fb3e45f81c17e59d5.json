@@ -1,0 +1,16 @@
+{
+  "commit": "f7df3b84a6ffb7448a462d9fb3e45f81c17e59d5",
+  "repo_url": "https://github.com/symfony/ux",
+  "date": "2026-11-22T06:49:09",
+  "languages": {
+    "PHP": 6428194,
+    "TypeScript": 2298230,
+    "Twig": 805980,
+    "JavaScript": 774002,
+    "CSS": 66297,
+    "Shell": 14730,
+    "HTML": 3007,
+    "Vue": 173
+  },
+  "size": 10390613
+}

@@ -1,0 +1,16 @@
+{
+  "commit": "2f6c4625fdd2b3bd812ca6cd2802cf98bd89b248",
+  "repo_url": "https://github.com/shader-slang/slangpy",
+  "date": "2026-07-15T23:51:36",
+  "languages": {
+    "C++": 3362690,
+    "Python": 1809595,
+    "CMake": 116447,
+    "Objective-C++": 14441,
+    "Shell": 1506,
+    "Mathematica": 1119,
+    "C": 928,
+    "Batchfile": 773
+  },
+  "size": 5307499
+}

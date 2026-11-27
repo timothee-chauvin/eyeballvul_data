@@ -1,0 +1,13 @@
+{
+  "commit": "a19adaa3d1291ac94291a76e341c326ab20413a0",
+  "repo_url": "https://github.com/digital-go-jp/genai-web",
+  "date": "2026-10-22T02:34:42",
+  "languages": {
+    "TypeScript": 2768344,
+    "CSS": 10277,
+    "Shell": 9914,
+    "HTML": 2279,
+    "JavaScript": 365
+  },
+  "size": 2791179
+}

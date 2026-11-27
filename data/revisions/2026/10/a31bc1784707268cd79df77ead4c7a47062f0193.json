@@ -1,0 +1,15 @@
+{
+  "commit": "a31bc1784707268cd79df77ead4c7a47062f0193",
+  "repo_url": "https://github.com/pyro-ppl/pyro",
+  "date": "2026-10-03T17:44:15",
+  "languages": {
+    "Python": 4282595,
+    "Makefile": 8449,
+    "C++": 7746,
+    "Shell": 6864,
+    "TeX": 3736,
+    "Dockerfile": 2106,
+    "CSS": 575
+  },
+  "size": 4312071
+}

@@ -1,0 +1,26 @@
+{
+  "commit": "edbd1ea7384e63efa8fe326dd79ffe4fbe6722db",
+  "repo_url": "https://github.com/gnome/gimp",
+  "date": "2026-03-14T09:47:44",
+  "languages": {
+    "C": 42848334,
+    "Scheme": 724937,
+    "Python": 577703,
+    "C++": 310586,
+    "Meson": 304130,
+    "Perl": 180295,
+    "Shell": 106138,
+    "Inno Setup": 68512,
+    "PowerShell": 52991,
+    "CSS": 36120,
+    "Yacc": 16385,
+    "XSLT": 10044,
+    "Lua": 9813,
+    "JavaScript": 8153,
+    "Lex": 6561,
+    "Vala": 6067,
+    "Vim Script": 1017,
+    "Emacs Lisp": 151
+  },
+  "size": 45267937
+}

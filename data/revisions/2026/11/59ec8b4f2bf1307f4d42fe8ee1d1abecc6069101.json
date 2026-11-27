@@ -1,0 +1,17 @@
+{
+  "commit": "59ec8b4f2bf1307f4d42fe8ee1d1abecc6069101",
+  "repo_url": "https://github.com/postfixadmin/postfixadmin",
+  "date": "2026-11-06T10:18:27",
+  "languages": {
+    "PHP": 2007617,
+    "Smarty": 103670,
+    "Perl": 62442,
+    "Shell": 54828,
+    "CSS": 7039,
+    "Python": 6708,
+    "Makefile": 1427,
+    "Sieve": 423,
+    "Hack": 248
+  },
+  "size": 2244402
+}

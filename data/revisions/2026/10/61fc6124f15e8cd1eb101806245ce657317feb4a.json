@@ -1,0 +1,15 @@
+{
+  "commit": "61fc6124f15e8cd1eb101806245ce657317feb4a",
+  "repo_url": "https://github.com/ximion/appstream",
+  "date": "2026-10-28T21:43:18",
+  "languages": {
+    "C": 3103250,
+    "C++": 275557,
+    "Meson": 41436,
+    "Python": 19917,
+    "Shell": 8874,
+    "CMake": 5122,
+    "SmPL": 1663
+  },
+  "size": 3455819
+}

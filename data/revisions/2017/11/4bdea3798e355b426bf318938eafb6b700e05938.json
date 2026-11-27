@@ -1,0 +1,15 @@
+{
+  "commit": "4bdea3798e355b426bf318938eafb6b700e05938",
+  "repo_url": "https://github.com/openshot/openshot-qt",
+  "date": "2017-11-12T10:02:53",
+  "languages": {
+    "Python": 4197824,
+    "JavaScript": 104096,
+    "HTML": 10390,
+    "CSS": 9383,
+    "Shell": 4800,
+    "Inno Setup": 4572,
+    "Batchfile": 435
+  },
+  "size": 4331500
+}

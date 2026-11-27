@@ -1,0 +1,13 @@
+{
+  "commit": "36f2a3c1b80dfa41d70859d12c5bfbbdc23a3c38",
+  "repo_url": "https://github.com/benoitc/gunicorn",
+  "date": "2026-08-24T13:53:47",
+  "languages": {
+    "Python": 2621040,
+    "Shell": 11312,
+    "Dockerfile": 8162,
+    "HTML": 763,
+    "Makefile": 337
+  },
+  "size": 2641614
+}

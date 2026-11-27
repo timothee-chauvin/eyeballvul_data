@@ -1,0 +1,11 @@
+{
+  "commit": "59a7b1d477f3b8e027ba92d5cc3af33930014ae9",
+  "repo_url": "https://github.com/pulp/pulp_python",
+  "date": "2026-10-08T20:46:52",
+  "languages": {
+    "Python": 268727,
+    "Jinja": 2608,
+    "Shell": 676
+  },
+  "size": 272011
+}

@@ -1,0 +1,21 @@
+{
+  "commit": "3a3b2ef72c4d58ecc17b42feb46ee9ba8f4db4d4",
+  "repo_url": "https://github.com/future-agi/future-agi",
+  "date": "2026-10-14T13:12:39",
+  "languages": {
+    "Python": 57198449,
+    "JavaScript": 38903063,
+    "TypeScript": 7596192,
+    "Go": 4283388,
+    "Shell": 395658,
+    "HTML": 167262,
+    "Smarty": 65347,
+    "PowerShell": 62332,
+    "CSS": 45581,
+    "Dockerfile": 38707,
+    "Jupyter Notebook": 12157,
+    "Makefile": 11025,
+    "Lua": 682
+  },
+  "size": 108779843
+}

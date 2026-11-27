@@ -1,0 +1,20 @@
+{
+  "commit": "a2cb62e827da7ef59f65064c97233efb2313878e",
+  "repo_url": "https://github.com/zackriya-solutions/meetily",
+  "date": "2026-09-10T18:28:42",
+  "languages": {
+    "Rust": 1807556,
+    "TypeScript": 1114527,
+    "C++": 352628,
+    "PowerShell": 152786,
+    "Shell": 145574,
+    "Python": 109999,
+    "Batchfile": 57577,
+    "JavaScript": 27818,
+    "HTML": 8717,
+    "CSS": 4002,
+    "Swift": 557,
+    "CMake": 305
+  },
+  "size": 3782046
+}

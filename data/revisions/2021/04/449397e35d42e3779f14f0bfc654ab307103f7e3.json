@@ -1,0 +1,17 @@
+{
+  "commit": "449397e35d42e3779f14f0bfc654ab307103f7e3",
+  "repo_url": "https://github.com/amirhamza05/student-management-system",
+  "date": "2021-04-06T19:33:05",
+  "languages": {
+    "JavaScript": 2096441,
+    "PHP": 732917,
+    "CSS": 680873,
+    "HTML": 383752,
+    "SCSS": 190806,
+    "Hack": 80415,
+    "Less": 25544,
+    "CoffeeScript": 2913,
+    "Makefile": 234
+  },
+  "size": 4193895
+}

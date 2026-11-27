@@ -1,0 +1,14 @@
+{
+  "commit": "4d97bebc430ebbb6dd971b3258451f9db88bbe63",
+  "repo_url": "https://github.com/sc2in/pozeiden",
+  "date": "2026-07-03T20:38:58",
+  "languages": {
+    "Zig": 634866,
+    "Yacc": 22918,
+    "HTML": 16822,
+    "Nix": 12019,
+    "C": 1866,
+    "Shell": 1273
+  },
+  "size": 689764
+}

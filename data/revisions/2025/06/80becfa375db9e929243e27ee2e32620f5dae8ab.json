@@ -1,0 +1,14 @@
+{
+  "commit": "80becfa375db9e929243e27ee2e32620f5dae8ab",
+  "repo_url": "https://github.com/hiparker/opsli-boot",
+  "date": "2025-06-08T04:42:00",
+  "languages": {
+    "Java": 10620022,
+    "Dockerfile": 1649,
+    "Lua": 1168,
+    "FreeMarker": 987,
+    "Shell": 185,
+    "Batchfile": 175
+  },
+  "size": 10624186
+}

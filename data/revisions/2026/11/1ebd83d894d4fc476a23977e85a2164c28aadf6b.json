@@ -1,0 +1,14 @@
+{
+  "commit": "1ebd83d894d4fc476a23977e85a2164c28aadf6b",
+  "repo_url": "https://github.com/yaml/libyaml",
+  "date": "2026-11-23T23:54:05",
+  "languages": {
+    "C": 530225,
+    "CMake": 4815,
+    "Makefile": 4354,
+    "M4": 2279,
+    "Dockerfile": 2275,
+    "Shell": 534
+  },
+  "size": 544482
+}

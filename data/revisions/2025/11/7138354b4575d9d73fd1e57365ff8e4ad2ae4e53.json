@@ -1,0 +1,14 @@
+{
+  "commit": "7138354b4575d9d73fd1e57365ff8e4ad2ae4e53",
+  "repo_url": "https://github.com/muety/anchr",
+  "date": "2025-11-14T07:11:43",
+  "languages": {
+    "JavaScript": 171430,
+    "HTML": 82432,
+    "CSS": 7873,
+    "Shell": 1262,
+    "Dockerfile": 507,
+    "Batchfile": 49
+  },
+  "size": 263553
+}

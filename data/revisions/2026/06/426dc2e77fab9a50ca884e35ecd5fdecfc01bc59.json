@@ -1,0 +1,16 @@
+{
+  "commit": "426dc2e77fab9a50ca884e35ecd5fdecfc01bc59",
+  "repo_url": "https://github.com/nangohq/nango",
+  "date": "2026-06-19T09:44:11",
+  "languages": {
+    "TypeScript": 8988502,
+    "JavaScript": 329384,
+    "MDX": 25581,
+    "HTML": 13518,
+    "CSS": 10989,
+    "EJS": 6161,
+    "Dockerfile": 5799,
+    "Shell": 3808
+  },
+  "size": 9383742
+}

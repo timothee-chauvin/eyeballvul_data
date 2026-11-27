@@ -1,0 +1,14 @@
+{
+  "commit": "9010377486fbfec0c168ad72ad9d1fb6a09ad57d",
+  "repo_url": "https://github.com/basnijholt/compose-farm",
+  "date": "2026-07-01T18:37:19",
+  "languages": {
+    "Python": 626534,
+    "HTML": 60324,
+    "JavaScript": 54921,
+    "CSS": 3388,
+    "Just": 1624,
+    "Dockerfile": 1064
+  },
+  "size": 747855
+}

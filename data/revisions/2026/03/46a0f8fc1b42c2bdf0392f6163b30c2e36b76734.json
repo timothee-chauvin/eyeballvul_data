@@ -1,0 +1,20 @@
+{
+  "commit": "46a0f8fc1b42c2bdf0392f6163b30c2e36b76734",
+  "repo_url": "https://github.com/cockpit-project/cockpit",
+  "date": "2026-03-26T13:32:17",
+  "languages": {
+    "JavaScript": 2546371,
+    "Python": 2393311,
+    "C": 1348408,
+    "TypeScript": 594926,
+    "SCSS": 136973,
+    "Shell": 115266,
+    "HTML": 75638,
+    "CSS": 34670,
+    "Makefile": 31751,
+    "M4": 12459,
+    "Roff": 10508,
+    "Dockerfile": 1086
+  },
+  "size": 7301367
+}

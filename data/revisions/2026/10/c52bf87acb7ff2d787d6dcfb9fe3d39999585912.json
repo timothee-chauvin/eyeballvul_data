@@ -1,0 +1,14 @@
+{
+  "commit": "c52bf87acb7ff2d787d6dcfb9fe3d39999585912",
+  "repo_url": "https://github.com/dispatcharr/dispatcharr",
+  "date": "2026-10-07T01:22:53",
+  "languages": {
+    "Python": 5749228,
+    "JavaScript": 5528476,
+    "Shell": 253938,
+    "CSS": 11987,
+    "Dockerfile": 1613,
+    "HTML": 760
+  },
+  "size": 11546002
+}

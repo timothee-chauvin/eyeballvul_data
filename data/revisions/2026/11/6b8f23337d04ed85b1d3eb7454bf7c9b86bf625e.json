@@ -1,0 +1,14 @@
+{
+  "commit": "6b8f23337d04ed85b1d3eb7454bf7c9b86bf625e",
+  "repo_url": "https://github.com/adamspd/django-appointment",
+  "date": "2026-11-13T13:15:05",
+  "languages": {
+    "Python": 751050,
+    "HTML": 225206,
+    "CSS": 115741,
+    "JavaScript": 72195,
+    "Shell": 12741,
+    "Dockerfile": 618
+  },
+  "size": 1177551
+}

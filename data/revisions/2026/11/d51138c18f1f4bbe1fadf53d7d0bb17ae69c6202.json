@@ -1,0 +1,12 @@
+{
+  "commit": "d51138c18f1f4bbe1fadf53d7d0bb17ae69c6202",
+  "repo_url": "https://github.com/actix/actix-web",
+  "date": "2026-11-06T04:23:30",
+  "languages": {
+    "Rust": 2892905,
+    "Shell": 7166,
+    "Just": 5484,
+    "JavaScript": 23
+  },
+  "size": 2905578
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "dd132ff1df347607f006063b54bca6ceb746395a",
+  "repo_url": "https://github.com/enterprisedb/hdfs_fdw",
+  "date": "2025-09-30T05:28:41",
+  "languages": {
+    "C": 218023,
+    "PLpgSQL": 59530,
+    "Java": 23045,
+    "C++": 19011,
+    "Shell": 2860,
+    "Makefile": 2415
+  },
+  "size": 324884
+}

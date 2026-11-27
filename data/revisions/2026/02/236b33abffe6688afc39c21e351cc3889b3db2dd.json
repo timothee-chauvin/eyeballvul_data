@@ -1,0 +1,10 @@
+{
+  "commit": "236b33abffe6688afc39c21e351cc3889b3db2dd",
+  "repo_url": "https://github.com/openstack/ironic-python-agent",
+  "date": "2026-02-18T15:19:29",
+  "languages": {
+    "Python": 2202894,
+    "Shell": 2466
+  },
+  "size": 2205360
+}

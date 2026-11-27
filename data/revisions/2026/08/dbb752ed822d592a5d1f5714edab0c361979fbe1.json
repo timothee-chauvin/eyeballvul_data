@@ -1,0 +1,17 @@
+{
+  "commit": "dbb752ed822d592a5d1f5714edab0c361979fbe1",
+  "repo_url": "https://github.com/eclipse-apoapsis/ort-server",
+  "date": "2026-08-04T11:32:16",
+  "languages": {
+    "Kotlin": 7093817,
+    "TypeScript": 1896928,
+    "Shell": 54563,
+    "Dockerfile": 34492,
+    "CSS": 13182,
+    "PLpgSQL": 8486,
+    "JavaScript": 5962,
+    "HTML": 1075,
+    "Java": 454
+  },
+  "size": 9108959
+}

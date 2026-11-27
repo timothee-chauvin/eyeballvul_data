@@ -1,0 +1,12 @@
+{
+  "commit": "4aca57f1bc97c337213bcbaf98ebaac691c50013",
+  "repo_url": "https://github.com/enterprisedb/mysql_fdw",
+  "date": "2025-09-30T05:28:24",
+  "languages": {
+    "C": 273074,
+    "PLpgSQL": 60519,
+    "Shell": 8367,
+    "Makefile": 1503
+  },
+  "size": 343463
+}

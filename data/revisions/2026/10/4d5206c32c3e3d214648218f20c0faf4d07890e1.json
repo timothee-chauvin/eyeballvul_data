@@ -1,0 +1,12 @@
+{
+  "commit": "4d5206c32c3e3d214648218f20c0faf4d07890e1",
+  "repo_url": "https://github.com/awslabs/ssosync",
+  "date": "2026-10-28T05:31:41",
+  "languages": {
+    "Go": 343102,
+    "Shell": 29519,
+    "Python": 23066,
+    "Makefile": 10705
+  },
+  "size": 406392
+}

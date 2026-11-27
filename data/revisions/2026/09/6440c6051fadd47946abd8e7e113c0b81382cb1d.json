@@ -1,0 +1,18 @@
+{
+  "commit": "6440c6051fadd47946abd8e7e113c0b81382cb1d",
+  "repo_url": "https://github.com/uwaserver/uwas",
+  "date": "2026-09-15T08:15:36",
+  "languages": {
+    "Go": 6901814,
+    "TypeScript": 1266807,
+    "Shell": 51197,
+    "HTML": 18297,
+    "Makefile": 4517,
+    "Dockerfile": 3974,
+    "CSS": 1807,
+    "Ruby": 1591,
+    "JavaScript": 1260,
+    "PHP": 129
+  },
+  "size": 8251393
+}

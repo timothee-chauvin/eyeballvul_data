@@ -1,0 +1,20 @@
+{
+  "commit": "e478094a9ff433132b3cf1928e4143338ddaab20",
+  "repo_url": "https://github.com/eigent-ai/eigent",
+  "date": "2026-07-21T13:41:40",
+  "languages": {
+    "TypeScript": 4630267,
+    "Python": 3206164,
+    "JavaScript": 193780,
+    "CSS": 30558,
+    "Shell": 10819,
+    "PowerShell": 4499,
+    "Batchfile": 2986,
+    "Dockerfile": 2924,
+    "HTML": 2085,
+    "Mako": 718,
+    "Makefile": 634,
+    "NSIS": 108
+  },
+  "size": 8085542
+}

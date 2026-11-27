@@ -1,0 +1,14 @@
+{
+  "commit": "fae5ab924a47cbfe3fef45b5a97860841aa5a26b",
+  "repo_url": "https://github.com/bagisto/bagisto",
+  "date": "2026-03-23T09:14:53",
+  "languages": {
+    "PHP": 14769846,
+    "Blade": 4718242,
+    "TypeScript": 1134053,
+    "JavaScript": 78080,
+    "CSS": 25733,
+    "Hack": 411
+  },
+  "size": 20726365
+}

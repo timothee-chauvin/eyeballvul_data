@@ -1,0 +1,19 @@
+{
+  "commit": "6081fb70b2447119ccdac44519e9a587a134b1c2",
+  "repo_url": "https://github.com/budibase/budibase",
+  "date": "2026-09-03T14:42:06",
+  "languages": {
+    "TypeScript": 11024163,
+    "Svelte": 4157756,
+    "JavaScript": 477585,
+    "Shell": 94958,
+    "CSS": 89233,
+    "Handlebars": 22225,
+    "Dockerfile": 19391,
+    "HTML": 6835,
+    "Mustache": 4668,
+    "Smarty": 2199,
+    "TSQL": 1595
+  },
+  "size": 15900608
+}

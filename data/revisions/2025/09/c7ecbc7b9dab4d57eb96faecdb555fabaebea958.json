@@ -1,0 +1,13 @@
+{
+  "commit": "c7ecbc7b9dab4d57eb96faecdb555fabaebea958",
+  "repo_url": "https://github.com/valkey-io/valkey-json",
+  "date": "2025-09-08T21:05:24",
+  "languages": {
+    "C++": 885398,
+    "Python": 202178,
+    "CMake": 13685,
+    "C": 11218,
+    "Shell": 5940
+  },
+  "size": 1118419
+}

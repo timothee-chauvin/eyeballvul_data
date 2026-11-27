@@ -1,0 +1,16 @@
+{
+  "commit": "3f6307c65ee272f01fc1a768f286c0ed3769374f",
+  "repo_url": "https://github.com/snct-sportease/web",
+  "date": "2026-03-30T06:27:27",
+  "languages": {
+    "Go": 838597,
+    "Svelte": 601716,
+    "HTML": 515343,
+    "TeX": 110175,
+    "JavaScript": 51501,
+    "CSS": 1780,
+    "Shell": 1218,
+    "Dockerfile": 1007
+  },
+  "size": 2121337
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "3e530dadea721ef8d333d8a051a041a61de60d9c",
+  "repo_url": "https://github.com/podman-desktop/podman-desktop",
+  "date": "2026-03-16T14:42:11",
+  "languages": {
+    "TypeScript": 8990096,
+    "Svelte": 1723027,
+    "JavaScript": 141162,
+    "Shell": 14815,
+    "CSS": 10445,
+    "Mustache": 3488,
+    "Dockerfile": 2771,
+    "PowerShell": 2453,
+    "HTML": 470,
+    "NSIS": 266
+  },
+  "size": 10888993
+}

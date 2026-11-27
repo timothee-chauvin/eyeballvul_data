@@ -1,0 +1,17 @@
+{
+  "commit": "4eeb2cf47a88885155796f7c4dd7c9ec610913f5",
+  "repo_url": "https://github.com/endurain-project/endurain",
+  "date": "2026-10-18T12:24:58",
+  "languages": {
+    "Python": 5410873,
+    "TypeScript": 1636175,
+    "Vue": 906819,
+    "Shell": 10120,
+    "CSS": 6115,
+    "Dockerfile": 3337,
+    "HTML": 699,
+    "Mako": 635,
+    "JavaScript": 58
+  },
+  "size": 7974831
+}

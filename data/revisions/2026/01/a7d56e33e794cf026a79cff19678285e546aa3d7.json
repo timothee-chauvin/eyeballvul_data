@@ -1,0 +1,16 @@
+{
+  "commit": "a7d56e33e794cf026a79cff19678285e546aa3d7",
+  "repo_url": "https://github.com/ome/bioformats",
+  "date": "2026-01-14T15:47:29",
+  "languages": {
+    "Java": 8195284,
+    "PostScript": 4503321,
+    "MATLAB": 106612,
+    "HTML": 25019,
+    "Python": 12915,
+    "Shell": 10873,
+    "Batchfile": 8340,
+    "Dockerfile": 667
+  },
+  "size": 12863031
+}

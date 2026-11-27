@@ -1,0 +1,23 @@
+{
+  "commit": "1019e6a783a309dac8d8d61cb990967bec5ce8f9",
+  "repo_url": "https://github.com/openframeworks/openframeworks",
+  "date": "2025-05-02T17:19:27",
+  "languages": {
+    "C++": 8055825,
+    "C": 684807,
+    "Makefile": 379984,
+    "Objective-C++": 345210,
+    "Java": 280854,
+    "Shell": 267575,
+    "Objective-C": 225166,
+    "CMake": 81638,
+    "GLSL": 75000,
+    "QML": 58730,
+    "JavaScript": 45299,
+    "CSS": 24088,
+    "HTML": 8785,
+    "Batchfile": 7221,
+    "Python": 1609
+  },
+  "size": 10541791
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "088eaa3232f5d266e1e002c663797cdd2d8c77bb",
+  "repo_url": "https://github.com/beromir/servas",
+  "date": "2026-10-28T17:32:21",
+  "languages": {
+    "Svelte": 230417,
+    "PHP": 201804,
+    "Blade": 9907,
+    "JavaScript": 5306,
+    "CSS": 5043,
+    "Dockerfile": 1404,
+    "Shell": 304
+  },
+  "size": 454185
+}

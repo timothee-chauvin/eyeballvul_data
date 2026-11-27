@@ -1,0 +1,14 @@
+{
+  "commit": "ca9ded2902b2751d7ba89d65fe0be9fcb398e7be",
+  "repo_url": "https://github.com/earthians/marley",
+  "date": "2026-10-05T09:55:41",
+  "languages": {
+    "Python": 1135607,
+    "JavaScript": 522669,
+    "Vue": 54235,
+    "HTML": 38962,
+    "SCSS": 14417,
+    "CSS": 5708
+  },
+  "size": 1771598
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "04310a06fc78d3f711f60b635cc56fd899be6e1e",
+  "repo_url": "https://github.com/theforeman/foreman_kubevirt",
+  "date": "2026-01-28T12:25:18",
+  "languages": {
+    "JavaScript": 98102,
+    "Ruby": 39012,
+    "HTML": 7577,
+    "Makefile": 2340
+  },
+  "size": 147031
+}

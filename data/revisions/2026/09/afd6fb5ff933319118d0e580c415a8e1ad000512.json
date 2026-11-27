@@ -1,0 +1,25 @@
+{
+  "commit": "afd6fb5ff933319118d0e580c415a8e1ad000512",
+  "repo_url": "https://gitlab.com/wireshark/wireshark",
+  "date": "2026-09-23T20:58:22",
+  "languages": {
+    "C": 257059320,
+    "C++": 6512581,
+    "Python": 2938415,
+    "Perl": 885636,
+    "CMake": 755701,
+    "SourcePawn": 426643,
+    "Lua": 411855,
+    "Shell": 301179,
+    "NSIS": 137919,
+    "Lex": 123624,
+    "HTML": 34089,
+    "PowerShell": 12142,
+    "XSLT": 11560,
+    "PostScript": 6954,
+    "Makefile": 4259,
+    "Objective-C": 3844,
+    "Objective-C++": 1390
+  },
+  "size": 269627111
+}

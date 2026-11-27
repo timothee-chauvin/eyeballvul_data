@@ -1,0 +1,15 @@
+{
+  "commit": "b2b0c98acf20944766bb1365de04b3316da83078",
+  "repo_url": "https://github.com/openzipkin/zipkin",
+  "date": "2026-04-08T14:42:14",
+  "languages": {
+    "Java": 1967916,
+    "TypeScript": 228494,
+    "JavaScript": 226696,
+    "Shell": 58741,
+    "Dockerfile": 33203,
+    "HTML": 779,
+    "CSS": 126
+  },
+  "size": 2515955
+}

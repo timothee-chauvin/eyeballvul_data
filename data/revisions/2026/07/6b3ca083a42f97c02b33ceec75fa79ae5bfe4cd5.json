@@ -1,0 +1,12 @@
+{
+  "commit": "6b3ca083a42f97c02b33ceec75fa79ae5bfe4cd5",
+  "repo_url": "https://github.com/openresty/stream-lua-nginx-module",
+  "date": "2026-07-17T07:01:28",
+  "languages": {
+    "C": 1163251,
+    "Lua": 57005,
+    "Perl": 10255,
+    "Shell": 2635
+  },
+  "size": 1233146
+}

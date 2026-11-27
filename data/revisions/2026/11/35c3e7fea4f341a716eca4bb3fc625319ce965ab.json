@@ -1,0 +1,14 @@
+{
+  "commit": "35c3e7fea4f341a716eca4bb3fc625319ce965ab",
+  "repo_url": "https://github.com/imranr98/obtainium",
+  "date": "2026-11-01T05:56:39",
+  "languages": {
+    "Dart": 1639389,
+    "Kotlin": 24771,
+    "Shell": 23000,
+    "Dockerfile": 2724,
+    "JavaScript": 1716,
+    "Python": 1243
+  },
+  "size": 1692843
+}

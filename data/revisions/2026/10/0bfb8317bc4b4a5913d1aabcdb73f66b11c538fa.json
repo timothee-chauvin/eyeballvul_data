@@ -1,0 +1,20 @@
+{
+  "commit": "0bfb8317bc4b4a5913d1aabcdb73f66b11c538fa",
+  "repo_url": "https://github.com/skyvern-ai/skyvern",
+  "date": "2026-10-14T04:02:12",
+  "languages": {
+    "Python": 54276946,
+    "TypeScript": 13606034,
+    "JavaScript": 522974,
+    "Jinja": 360415,
+    "MDX": 289852,
+    "HTML": 57491,
+    "Shell": 44271,
+    "CSS": 36261,
+    "Dockerfile": 5209,
+    "PowerShell": 3876,
+    "Smarty": 1597,
+    "Mako": 635
+  },
+  "size": 69205561
+}

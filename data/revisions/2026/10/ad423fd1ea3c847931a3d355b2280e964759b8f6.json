@@ -1,0 +1,12 @@
+{
+  "commit": "ad423fd1ea3c847931a3d355b2280e964759b8f6",
+  "repo_url": "https://github.com/openairinterface/oai-cn5g-pcf",
+  "date": "2026-10-20T10:20:10",
+  "languages": {
+    "C++": 1446562,
+    "CMake": 151159,
+    "Groovy": 42324,
+    "Shell": 8545
+  },
+  "size": 1648590
+}

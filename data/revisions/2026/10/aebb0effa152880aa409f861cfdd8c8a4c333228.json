@@ -1,0 +1,16 @@
+{
+  "commit": "aebb0effa152880aa409f861cfdd8c8a4c333228",
+  "repo_url": "https://github.com/openspug/spug",
+  "date": "2026-10-10T11:54:30",
+  "languages": {
+    "JavaScript": 775366,
+    "Python": 480371,
+    "Less": 39029,
+    "Shell": 8466,
+    "CSS": 6744,
+    "Dockerfile": 3883,
+    "SCSS": 2440,
+    "HTML": 2061
+  },
+  "size": 1318360
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "a7f9aeb2ff72fdc2624d3e02a80e232d0234232e",
+  "repo_url": "https://github.com/pickles4evaaaa/mybibliotheca",
+  "date": "2026-11-13T14:57:57",
+  "languages": {
+    "Python": 4002972,
+    "HTML": 2568634,
+    "JavaScript": 20090,
+    "Shell": 15949,
+    "Dockerfile": 4371,
+    "Batchfile": 3348,
+    "Mustache": 1660
+  },
+  "size": 6617024
+}

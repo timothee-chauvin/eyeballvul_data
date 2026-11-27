@@ -1,0 +1,17 @@
+{
+  "commit": "fbc486652499ad1cef55b4d040ee00f6af3cc1fe",
+  "repo_url": "https://github.com/epicstaff/epicstaff",
+  "date": "2026-10-06T13:09:15",
+  "languages": {
+    "Python": 10010173,
+    "TypeScript": 5704363,
+    "HTML": 1670388,
+    "SCSS": 1095497,
+    "JavaScript": 93801,
+    "Shell": 20420,
+    "Dockerfile": 5410,
+    "Makefile": 3860,
+    "Roff": 1909
+  },
+  "size": 18605821
+}

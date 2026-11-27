@@ -1,0 +1,11 @@
+{
+  "commit": "c4b467064029facf80072be8912dd8922d508101",
+  "repo_url": "https://github.com/unpackerr/unpackerr",
+  "date": "2019-01-25T05:34:58",
+  "languages": {
+    "Go": 24420,
+    "Makefile": 1994,
+    "Shell": 475
+  },
+  "size": 26889
+}

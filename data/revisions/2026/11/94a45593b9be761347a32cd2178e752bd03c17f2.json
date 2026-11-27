@@ -1,0 +1,14 @@
+{
+  "commit": "94a45593b9be761347a32cd2178e752bd03c17f2",
+  "repo_url": "https://github.com/sendsmaily/smaily-wordpress-plugin",
+  "date": "2026-11-17T22:55:43",
+  "languages": {
+    "PHP": 4563809,
+    "TypeScript": 848742,
+    "JavaScript": 447621,
+    "Shell": 46703,
+    "CSS": 4725,
+    "SCSS": 2482
+  },
+  "size": 5914082
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "2a611756353c5e5425dcffd314d51946f57f49ce",
+  "repo_url": "https://github.com/mercurjs/mercur",
+  "date": "2026-08-25T15:24:17",
+  "languages": {
+    "TypeScript": 8250752,
+    "MDX": 922094,
+    "Shell": 30560,
+    "JavaScript": 20742,
+    "CSS": 10988,
+    "HTML": 1030
+  },
+  "size": 9236166
+}

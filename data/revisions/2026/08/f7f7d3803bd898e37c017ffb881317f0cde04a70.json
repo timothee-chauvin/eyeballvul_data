@@ -1,0 +1,17 @@
+{
+  "commit": "f7f7d3803bd898e37c017ffb881317f0cde04a70",
+  "repo_url": "https://github.com/highlightjs/highlight.js",
+  "date": "2026-08-12T04:03:54",
+  "languages": {
+    "JavaScript": 1515408,
+    "CSS": 816883,
+    "HTML": 17733,
+    "R": 7972,
+    "Groovy": 2694,
+    "Hy": 1822,
+    "Shell": 957,
+    "Scheme": 612,
+    "Dockerfile": 518
+  },
+  "size": 2364599
+}

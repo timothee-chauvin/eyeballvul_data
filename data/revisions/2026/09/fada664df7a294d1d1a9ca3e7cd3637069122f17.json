@@ -1,0 +1,24 @@
+{
+  "commit": "fada664df7a294d1d1a9ca3e7cd3637069122f17",
+  "repo_url": "https://github.com/rustdesk/rustdesk",
+  "date": "2026-09-30T15:50:12",
+  "languages": {
+    "Rust": 8238879,
+    "Dart": 2536764,
+    "Python": 211177,
+    "C++": 192018,
+    "C": 173520,
+    "Kotlin": 160125,
+    "CMake": 75674,
+    "Objective-C++": 39682,
+    "CSS": 31723,
+    "Shell": 29927,
+    "Swift": 15209,
+    "AppleScript": 4353,
+    "HTML": 3543,
+    "Ruby": 2742,
+    "Dockerfile": 1753,
+    "Objective-C": 68
+  },
+  "size": 11717157
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "2cc71890e65056b67fdb29d98bb407749c15bb08",
+  "repo_url": "https://github.com/browser-use/browser-use",
+  "date": "2026-10-26T22:00:16",
+  "languages": {
+    "Python": 3754363,
+    "Shell": 11350,
+    "Dockerfile": 11201,
+    "HTML": 7953
+  },
+  "size": 3784867
+}

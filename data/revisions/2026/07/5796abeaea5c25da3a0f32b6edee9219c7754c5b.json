@@ -1,0 +1,13 @@
+{
+  "commit": "5796abeaea5c25da3a0f32b6edee9219c7754c5b",
+  "repo_url": "https://github.com/apple/containerization",
+  "date": "2026-07-31T17:51:05",
+  "languages": {
+    "Swift": 3333177,
+    "C": 122859,
+    "Shell": 38456,
+    "Makefile": 30605,
+    "Dockerfile": 7471
+  },
+  "size": 3532568
+}

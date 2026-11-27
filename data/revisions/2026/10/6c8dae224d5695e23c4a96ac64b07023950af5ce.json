@@ -1,0 +1,13 @@
+{
+  "commit": "6c8dae224d5695e23c4a96ac64b07023950af5ce",
+  "repo_url": "https://github.com/cnpm/cnpmcore",
+  "date": "2026-10-14T15:30:43",
+  "languages": {
+    "TypeScript": 2223601,
+    "JavaScript": 26616,
+    "HTML": 22114,
+    "Shell": 7527,
+    "Dockerfile": 5146
+  },
+  "size": 2285004
+}

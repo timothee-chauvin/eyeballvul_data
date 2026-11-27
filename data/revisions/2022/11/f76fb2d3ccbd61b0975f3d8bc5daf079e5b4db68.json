@@ -1,0 +1,12 @@
+{
+  "commit": "f76fb2d3ccbd61b0975f3d8bc5daf079e5b4db68",
+  "repo_url": "https://github.com/lasp-lang/partisan",
+  "date": "2022-11-15T15:17:50",
+  "languages": {
+    "Erlang": 1562824,
+    "Shell": 19341,
+    "Makefile": 7578,
+    "Dockerfile": 974
+  },
+  "size": 1590717
+}

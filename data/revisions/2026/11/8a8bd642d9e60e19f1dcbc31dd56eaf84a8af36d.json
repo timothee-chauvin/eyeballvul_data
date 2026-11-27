@@ -1,0 +1,10 @@
+{
+  "commit": "8a8bd642d9e60e19f1dcbc31dd56eaf84a8af36d",
+  "repo_url": "https://github.com/shopify/async-memcached",
+  "date": "2026-11-06T18:02:34",
+  "languages": {
+    "Rust": 411121,
+    "Shell": 2869
+  },
+  "size": 413990
+}

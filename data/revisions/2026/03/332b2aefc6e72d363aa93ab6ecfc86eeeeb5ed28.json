@@ -1,0 +1,24 @@
+{
+  "commit": "332b2aefc6e72d363aa93ab6ecfc86eeeeb5ed28",
+  "repo_url": "https://github.com/ghostty-org/ghostty",
+  "date": "2026-03-13T16:00:30",
+  "languages": {
+    "Zig": 8305072,
+    "Swift": 1280005,
+    "C++": 321275,
+    "C": 261010,
+    "Shell": 71384,
+    "HTML": 49123,
+    "Nix": 33764,
+    "GLSL": 31433,
+    "Metal": 25257,
+    "Python": 23893,
+    "Nushell": 13719,
+    "Elvish": 6308,
+    "CSS": 4604,
+    "Objective-C": 2627,
+    "Dockerfile": 2360,
+    "Makefile": 731
+  },
+  "size": 10432565
+}

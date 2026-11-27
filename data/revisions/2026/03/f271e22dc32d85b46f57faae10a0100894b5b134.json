@@ -1,0 +1,15 @@
+{
+  "commit": "f271e22dc32d85b46f57faae10a0100894b5b134",
+  "repo_url": "https://github.com/pytables/pytables",
+  "date": "2026-03-01T10:55:12",
+  "languages": {
+    "Python": 3241035,
+    "Cython": 295813,
+    "C": 212949,
+    "Jupyter Notebook": 38579,
+    "Shell": 17485,
+    "Makefile": 3220,
+    "Gnuplot": 2102
+  },
+  "size": 3811183
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "38cb1b273171f89df5b0710b67a53f21956f3c8c",
+  "repo_url": "https://github.com/kartones/flask-calendar",
+  "date": "2020-07-17T23:22:48",
+  "languages": {
+    "Python": 59978,
+    "HTML": 31234,
+    "CSS": 4654,
+    "Makefile": 1254,
+    "Dockerfile": 970,
+    "Shell": 376
+  },
+  "size": 98466
+}

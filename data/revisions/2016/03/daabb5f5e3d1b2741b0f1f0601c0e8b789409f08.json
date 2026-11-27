@@ -1,0 +1,13 @@
+{
+  "commit": "daabb5f5e3d1b2741b0f1f0601c0e8b789409f08",
+  "repo_url": "https://github.com/gnome/gnome-keyring",
+  "date": "2016-03-25T08:08:27",
+  "languages": {
+    "C": 3059023,
+    "Makefile": 42574,
+    "Python": 19031,
+    "M4": 17873,
+    "Shell": 887
+  },
+  "size": 3139388
+}

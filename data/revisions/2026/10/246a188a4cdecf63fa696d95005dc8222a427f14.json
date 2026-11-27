@@ -1,0 +1,12 @@
+{
+  "commit": "246a188a4cdecf63fa696d95005dc8222a427f14",
+  "repo_url": "https://github.com/freedit-org/freedit",
+  "date": "2026-10-28T14:40:12",
+  "languages": {
+    "Rust": 297504,
+    "HTML": 185374,
+    "JavaScript": 12901,
+    "CSS": 2865
+  },
+  "size": 498644
+}

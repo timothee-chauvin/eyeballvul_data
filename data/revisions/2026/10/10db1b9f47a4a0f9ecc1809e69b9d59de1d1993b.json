@@ -1,0 +1,17 @@
+{
+  "commit": "10db1b9f47a4a0f9ecc1809e69b9d59de1d1993b",
+  "repo_url": "https://github.com/azuracast/azuracast",
+  "date": "2026-10-25T14:03:22",
+  "languages": {
+    "PHP": 6278655,
+    "Vue": 1359113,
+    "TypeScript": 295939,
+    "Shell": 66814,
+    "SCSS": 24672,
+    "HTML": 14681,
+    "JavaScript": 10776,
+    "Dockerfile": 5174,
+    "Makefile": 1420
+  },
+  "size": 8057244
+}

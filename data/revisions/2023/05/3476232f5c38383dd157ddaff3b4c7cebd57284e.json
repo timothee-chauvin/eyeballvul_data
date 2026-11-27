@@ -1,0 +1,19 @@
+{
+  "commit": "3476232f5c38383dd157ddaff3b4c7cebd57284e",
+  "repo_url": "https://github.com/chainguard-forks/ingress-nginx",
+  "date": "2023-05-30T18:39:50",
+  "languages": {
+    "Go": 2087732,
+    "Lua": 204644,
+    "Shell": 86029,
+    "Makefile": 28216,
+    "Dockerfile": 17432,
+    "Python": 8304,
+    "Mustache": 6357,
+    "JavaScript": 3156,
+    "Smarty": 3120,
+    "CMake": 2782,
+    "HTML": 84
+  },
+  "size": 2447856
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "bca385eda2990ed24d9779ede0b556d3226f1759",
+  "repo_url": "https://github.com/pretix/pretix",
+  "date": "2026-11-17T11:17:44",
+  "languages": {
+    "Python": 11894513,
+    "HTML": 1929361,
+    "JavaScript": 563910,
+    "SCSS": 493942,
+    "Vue": 122854,
+    "TypeScript": 68760,
+    "CSS": 6190,
+    "Dockerfile": 2509,
+    "Shell": 1785,
+    "Makefile": 984
+  },
+  "size": 15084808
+}

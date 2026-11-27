@@ -1,0 +1,25 @@
+{
+  "commit": "f0c9be19c5d74b84f418d807bfdce7b5d6a261ff",
+  "repo_url": "https://github.com/deusdata/codebase-memory-mcp",
+  "date": "2026-06-12T05:05:55",
+  "languages": {
+    "C": 30770019,
+    "C++": 3648145,
+    "Shell": 222317,
+    "TypeScript": 110832,
+    "Python": 51443,
+    "JavaScript": 23296,
+    "PowerShell": 17020,
+    "SourcePawn": 16671,
+    "Go": 7817,
+    "Roff": 3926,
+    "Objective-C": 3783,
+    "Dockerfile": 2058,
+    "Nix": 1976,
+    "Ruby": 1793,
+    "Assembly": 1291,
+    "CSS": 1109,
+    "HTML": 664
+  },
+  "size": 34884160
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "f64de341452c8998ebf64cd264e60ccad6a31631",
+  "repo_url": "https://github.com/nageoffer/ragent",
+  "date": "2026-08-11T01:22:28",
+  "languages": {
+    "Java": 2637910,
+    "TypeScript": 1010071,
+    "CSS": 76830,
+    "Smalltalk": 43171,
+    "StringTemplate": 14291,
+    "Shell": 9353,
+    "JavaScript": 4298,
+    "Lua": 2547,
+    "HTML": 721,
+    "Dockerfile": 528
+  },
+  "size": 3799720
+}

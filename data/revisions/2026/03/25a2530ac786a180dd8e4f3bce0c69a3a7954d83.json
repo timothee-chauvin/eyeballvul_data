@@ -1,0 +1,13 @@
+{
+  "commit": "25a2530ac786a180dd8e4f3bce0c69a3a7954d83",
+  "repo_url": "https://github.com/hynetworks/hysteria",
+  "date": "2026-03-30T19:21:04",
+  "languages": {
+    "Go": 643623,
+    "Python": 29076,
+    "Shell": 27285,
+    "Dockerfile": 1267,
+    "Assembly": 124
+  },
+  "size": 701375
+}

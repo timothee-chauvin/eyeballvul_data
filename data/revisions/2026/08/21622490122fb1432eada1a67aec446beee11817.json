@@ -1,0 +1,15 @@
+{
+  "commit": "21622490122fb1432eada1a67aec446beee11817",
+  "repo_url": "https://github.com/iceburgcrm/iceburgcrm",
+  "date": "2026-08-27T15:59:25",
+  "languages": {
+    "JavaScript": 6601571,
+    "PHP": 1060163,
+    "Vue": 249092,
+    "CSS": 168417,
+    "Blade": 52566,
+    "Shell": 3571,
+    "Dockerfile": 1882
+  },
+  "size": 8137262
+}

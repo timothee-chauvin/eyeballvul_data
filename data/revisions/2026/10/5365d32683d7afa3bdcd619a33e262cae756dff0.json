@@ -1,0 +1,22 @@
+{
+  "commit": "5365d32683d7afa3bdcd619a33e262cae756dff0",
+  "repo_url": "https://github.com/okou-ai/okou",
+  "date": "2026-10-21T09:06:35",
+  "languages": {
+    "TypeScript": 53141616,
+    "Rust": 26618190,
+    "Python": 7900912,
+    "Swift": 1867397,
+    "Shell": 862580,
+    "JavaScript": 549779,
+    "PLpgSQL": 535269,
+    "HTML": 115945,
+    "CSS": 101761,
+    "C": 75055,
+    "Smarty": 17355,
+    "Dockerfile": 17231,
+    "APL": 8574,
+    "Makefile": 423
+  },
+  "size": 91812087
+}

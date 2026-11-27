@@ -1,0 +1,12 @@
+{
+  "commit": "dc41916bf82e932d434f0c4bc2c3145232938476",
+  "repo_url": "https://github.com/zuke-build/zuke",
+  "date": "2026-09-10T08:59:35",
+  "languages": {
+    "TypeScript": 7006181,
+    "Shell": 7781,
+    "PowerShell": 7200,
+    "JavaScript": 452
+  },
+  "size": 7021614
+}

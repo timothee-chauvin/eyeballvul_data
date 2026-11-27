@@ -1,0 +1,17 @@
+{
+  "commit": "3bef92d92b6dfffac4ed99f3ba14ec86067ebbef",
+  "repo_url": "https://github.com/tabbycatdebate/tabbycat",
+  "date": "2024-08-27T03:09:50",
+  "languages": {
+    "Python": 2963366,
+    "HTML": 591959,
+    "JavaScript": 300343,
+    "Vue": 274721,
+    "SCSS": 66443,
+    "Shell": 5975,
+    "Dockerfile": 1005,
+    "Batchfile": 300,
+    "Procfile": 263
+  },
+  "size": 4204375
+}

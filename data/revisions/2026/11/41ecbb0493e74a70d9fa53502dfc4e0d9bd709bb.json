@@ -1,0 +1,15 @@
+{
+  "commit": "41ecbb0493e74a70d9fa53502dfc4e0d9bd709bb",
+  "repo_url": "https://github.com/voidauth/voidauth",
+  "date": "2026-11-10T21:59:40",
+  "languages": {
+    "TypeScript": 697316,
+    "HTML": 128616,
+    "EJS": 23024,
+    "SCSS": 16937,
+    "CSS": 12398,
+    "JavaScript": 1741,
+    "Dockerfile": 1734
+  },
+  "size": 881766
+}

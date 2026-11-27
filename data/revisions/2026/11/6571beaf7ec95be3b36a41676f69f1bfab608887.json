@@ -1,0 +1,14 @@
+{
+  "commit": "6571beaf7ec95be3b36a41676f69f1bfab608887",
+  "repo_url": "https://github.com/samsung/lwnode",
+  "date": "2026-11-24T01:37:21",
+  "languages": {
+    "C++": 4994337,
+    "C": 44561,
+    "Python": 38068,
+    "JavaScript": 11629,
+    "Shell": 4600,
+    "CMake": 3328
+  },
+  "size": 5096523
+}

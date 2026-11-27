@@ -1,0 +1,21 @@
+{
+  "commit": "a25a1b2f965f4f289ee2e234429cb42d1a35baca",
+  "repo_url": "https://github.com/ltplus-ag/ifc-lite",
+  "date": "2026-10-27T05:22:49",
+  "languages": {
+    "TypeScript": 88828749,
+    "Rust": 28419654,
+    "JavaScript": 8236462,
+    "C#": 3630953,
+    "Python": 619271,
+    "C++": 140051,
+    "HTML": 113334,
+    "Shell": 108392,
+    "CSS": 105033,
+    "PowerShell": 19131,
+    "C": 9754,
+    "Dockerfile": 6924,
+    "CMake": 6730
+  },
+  "size": 130244438
+}

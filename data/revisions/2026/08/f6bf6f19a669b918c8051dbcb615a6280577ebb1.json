@@ -1,0 +1,24 @@
+{
+  "commit": "f6bf6f19a669b918c8051dbcb615a6280577ebb1",
+  "repo_url": "https://github.com/zhblue/hustoj",
+  "date": "2026-08-19T08:17:10",
+  "languages": {
+    "JavaScript": 12656379,
+    "PHP": 3813257,
+    "CSS": 755490,
+    "C++": 399872,
+    "Shell": 324033,
+    "C": 174011,
+    "Lex": 37380,
+    "HTML": 29547,
+    "Python": 19674,
+    "TeX": 19088,
+    "Roff": 18557,
+    "Dockerfile": 15097,
+    "Makefile": 14326,
+    "PLSQL": 3649,
+    "Objective-J": 3306,
+    "Vim Snippet": 886
+  },
+  "size": 18284552
+}

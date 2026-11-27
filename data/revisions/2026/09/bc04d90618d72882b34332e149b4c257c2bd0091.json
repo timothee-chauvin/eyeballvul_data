@@ -1,0 +1,16 @@
+{
+  "commit": "bc04d90618d72882b34332e149b4c257c2bd0091",
+  "repo_url": "https://github.com/prismorsec/prismor",
+  "date": "2026-09-30T23:43:43",
+  "languages": {
+    "Python": 4771735,
+    "HTML": 391358,
+    "Shell": 85997,
+    "TypeScript": 21543,
+    "JavaScript": 17754,
+    "Dockerfile": 1308,
+    "Batchfile": 633,
+    "Standard ML": 89
+  },
+  "size": 5290417
+}

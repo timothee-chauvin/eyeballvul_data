@@ -1,0 +1,16 @@
+{
+  "commit": "b811b6056ff32b0d1f12dc53360808d9a52420ca",
+  "repo_url": "https://github.com/serveroshq/panel",
+  "date": "2026-11-19T00:07:19",
+  "languages": {
+    "PHP": 6007710,
+    "Vue": 3153541,
+    "TypeScript": 458759,
+    "CSS": 120524,
+    "Shell": 58633,
+    "Blade": 36971,
+    "JavaScript": 22741,
+    "Dockerfile": 10379
+  },
+  "size": 9869258
+}

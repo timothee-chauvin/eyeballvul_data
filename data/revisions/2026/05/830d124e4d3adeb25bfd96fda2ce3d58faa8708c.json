@@ -1,0 +1,17 @@
+{
+  "commit": "830d124e4d3adeb25bfd96fda2ce3d58faa8708c",
+  "repo_url": "https://github.com/librechat-ai/librechat",
+  "date": "2026-05-21T04:54:57",
+  "languages": {
+    "TypeScript": 14617417,
+    "JavaScript": 4306723,
+    "CSS": 77340,
+    "Handlebars": 57022,
+    "Shell": 26196,
+    "Dockerfile": 4732,
+    "Smarty": 3871,
+    "Python": 3487,
+    "HTML": 2052
+  },
+  "size": 19098840
+}

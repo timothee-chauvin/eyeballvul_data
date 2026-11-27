@@ -1,0 +1,12 @@
+{
+  "commit": "140fd7eea182d8d58718572f89a85fe3eec29741",
+  "repo_url": "https://github.com/rpm-software-management/rpm-sequoia",
+  "date": "2026-02-13T10:13:52",
+  "languages": {
+    "Rust": 116939,
+    "Shell": 1209,
+    "Makefile": 1077,
+    "Dockerfile": 193
+  },
+  "size": 119418
+}

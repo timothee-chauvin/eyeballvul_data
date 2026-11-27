@@ -1,0 +1,17 @@
+{
+  "commit": "8c25a6ca3f2a0895e3a246121e81d2e0c7f0a55a",
+  "repo_url": "https://github.com/formancehq/ledger",
+  "date": "2026-10-28T09:42:59",
+  "languages": {
+    "Go": 2953175,
+    "PLpgSQL": 79788,
+    "TypeScript": 8021,
+    "JavaScript": 6208,
+    "Just": 5352,
+    "Nix": 5198,
+    "ANTLR": 3964,
+    "Dockerfile": 1612,
+    "Shell": 396
+  },
+  "size": 3063714
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "849f9aafa552380c64eecc6059e357f6a1f5437a",
+  "repo_url": "https://github.com/caoqianming/django-vue-admin",
+  "date": "2026-03-16T13:06:20",
+  "languages": {
+    "Python": 1460181,
+    "JavaScript": 263955,
+    "CSS": 80434,
+    "SCSS": 21627,
+    "HTML": 2141,
+    "Dockerfile": 802,
+    "Shell": 319
+  },
+  "size": 1829459
+}

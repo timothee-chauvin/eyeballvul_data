@@ -1,0 +1,16 @@
+{
+  "commit": "4333f5d25dbe52f21ddd2c2084378aea3585bcfa",
+  "repo_url": "https://github.com/digitalfox/pydici",
+  "date": "2026-11-08T14:19:27",
+  "languages": {
+    "Python": 1120821,
+    "HTML": 457350,
+    "CSS": 20112,
+    "JavaScript": 14129,
+    "PostScript": 3003,
+    "PLpgSQL": 1552,
+    "Shell": 695,
+    "Dockerfile": 467
+  },
+  "size": 1618129
+}

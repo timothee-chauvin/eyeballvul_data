@@ -1,0 +1,13 @@
+{
+  "commit": "abc53ab8397dae1a70b883d7f5ecee019e595c03",
+  "repo_url": "https://github.com/xwp/stream",
+  "date": "2024-07-30T09:41:14",
+  "languages": {
+    "PHP": 904182,
+    "JavaScript": 89557,
+    "CSS": 31191,
+    "Shell": 1037,
+    "Dockerfile": 717
+  },
+  "size": 1026684
+}

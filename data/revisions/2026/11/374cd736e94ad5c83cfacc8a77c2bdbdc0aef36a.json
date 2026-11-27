@@ -1,0 +1,24 @@
+{
+  "commit": "374cd736e94ad5c83cfacc8a77c2bdbdc0aef36a",
+  "repo_url": "https://github.com/camunda/camunda",
+  "date": "2026-11-02T13:19:28",
+  "languages": {
+    "Java": 89533287,
+    "TypeScript": 17352528,
+    "JavaScript": 1874696,
+    "Go": 556773,
+    "Shell": 274031,
+    "Python": 160204,
+    "Kotlin": 119657,
+    "SCSS": 119329,
+    "FreeMarker": 94639,
+    "Makefile": 45061,
+    "Mustache": 37638,
+    "CSS": 33555,
+    "HTML": 19016,
+    "Dockerfile": 13286,
+    "Batchfile": 3877,
+    "Smarty": 3382
+  },
+  "size": 110240959
+}

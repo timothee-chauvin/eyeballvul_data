@@ -1,0 +1,11 @@
+{
+  "commit": "17e18ae09ad3038bc4a09e5026405d614eacd7b7",
+  "repo_url": "https://github.com/dvershinin/lastversion",
+  "date": "2026-10-03T15:06:48",
+  "languages": {
+    "Python": 365387,
+    "Dockerfile": 827,
+    "Makefile": 656
+  },
+  "size": 366870
+}

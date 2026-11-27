@@ -1,0 +1,17 @@
+{
+  "commit": "0657aee69dec8508a0011f47f3b69d7538e9d262",
+  "repo_url": "https://github.com/xiph/vorbis",
+  "date": "2020-07-04T06:12:30",
+  "languages": {
+    "C": 2274949,
+    "M4": 24059,
+    "Perl": 10775,
+    "CMake": 9813,
+    "Makefile": 5626,
+    "C++": 1175,
+    "Shell": 808,
+    "Python": 195,
+    "Ruby": 39
+  },
+  "size": 2327439
+}

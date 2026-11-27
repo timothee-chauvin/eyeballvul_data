@@ -1,0 +1,11 @@
+{
+  "commit": "419934a21e3dbd2d47dda2fbeaedf6020a13291c",
+  "repo_url": "https://github.com/gammapy/gammapy",
+  "date": "2024-11-12T14:43:29",
+  "languages": {
+    "Python": 3680522,
+    "Makefile": 4688,
+    "Cython": 3492
+  },
+  "size": 3688702
+}

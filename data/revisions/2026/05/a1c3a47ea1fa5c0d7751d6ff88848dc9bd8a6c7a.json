@@ -1,0 +1,10 @@
+{
+  "commit": "a1c3a47ea1fa5c0d7751d6ff88848dc9bd8a6c7a",
+  "repo_url": "https://github.com/nasa/lc",
+  "date": "2026-05-12T20:38:41",
+  "languages": {
+    "C": 892634,
+    "CMake": 4068
+  },
+  "size": 896702
+}

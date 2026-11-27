@@ -1,0 +1,11 @@
+{
+  "commit": "e65b01c27bc38f45760e7bb52ef021f1656b9846",
+  "repo_url": "https://github.com/ropensci/targets",
+  "date": "2026-02-09T16:20:36",
+  "languages": {
+    "R": 1924055,
+    "TeX": 4423,
+    "Shell": 3516
+  },
+  "size": 1931994
+}

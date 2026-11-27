@@ -1,0 +1,13 @@
+{
+  "commit": "cccccde0a686dc5c369bec16f092b064f132dce8",
+  "repo_url": "https://github.com/team-telnyx/telnyx-node",
+  "date": "2026-07-21T11:24:14",
+  "languages": {
+    "TypeScript": 4916122,
+    "JavaScript": 10697,
+    "Shell": 9670,
+    "Dockerfile": 2145,
+    "Ruby": 12
+  },
+  "size": 4938646
+}

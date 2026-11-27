@@ -1,0 +1,13 @@
+{
+  "commit": "0eebd1c7d6fc84fecb0939648410450005f48f00",
+  "repo_url": "https://github.com/erupts/erupt",
+  "date": "2026-06-28T07:20:12",
+  "languages": {
+    "Java": 3334348,
+    "HTML": 112417,
+    "Shell": 7815,
+    "FreeMarker": 7361,
+    "Dockerfile": 518
+  },
+  "size": 3462459
+}
