@@ -1,0 +1,21 @@
+{
+  "commit": "257740350592e9ff6943573410761c84e0027e70",
+  "repo_url": "https://github.com/osquery/osquery",
+  "date": "2026-12-03T01:46:12",
+  "languages": {
+    "C++": 9809857,
+    "C": 2977915,
+    "CMake": 766478,
+    "Objective-C++": 288084,
+    "Python": 239529,
+    "PowerShell": 47253,
+    "Shell": 44902,
+    "Assembly": 10278,
+    "Roff": 4267,
+    "Thrift": 3263,
+    "Makefile": 2971,
+    "Dockerfile": 2657,
+    "Objective-C": 866
+  },
+  "size": 14198320
+}

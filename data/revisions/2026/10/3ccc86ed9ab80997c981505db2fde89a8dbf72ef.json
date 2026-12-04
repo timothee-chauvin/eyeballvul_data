@@ -1,0 +1,12 @@
+{
+  "commit": "3ccc86ed9ab80997c981505db2fde89a8dbf72ef",
+  "repo_url": "https://github.com/mrolm/instrain",
+  "date": "2026-10-20T17:53:41",
+  "languages": {
+    "Python": 942258,
+    "Shell": 1587,
+    "Makefile": 1480,
+    "Dockerfile": 1366
+  },
+  "size": 946691
+}

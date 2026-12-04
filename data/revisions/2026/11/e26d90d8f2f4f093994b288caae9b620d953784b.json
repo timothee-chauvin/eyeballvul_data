@@ -1,0 +1,15 @@
+{
+  "commit": "e26d90d8f2f4f093994b288caae9b620d953784b",
+  "repo_url": "https://github.com/jez500/pricebuddy",
+  "date": "2026-11-28T04:59:45",
+  "languages": {
+    "PHP": 1664877,
+    "Blade": 142518,
+    "JavaScript": 33354,
+    "SCSS": 5147,
+    "Dockerfile": 4101,
+    "HTML": 2322,
+    "Shell": 1364
+  },
+  "size": 1853683
+}

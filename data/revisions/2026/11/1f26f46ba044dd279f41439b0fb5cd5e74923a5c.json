@@ -1,0 +1,16 @@
+{
+  "commit": "1f26f46ba044dd279f41439b0fb5cd5e74923a5c",
+  "repo_url": "https://github.com/bouncepaw/mycorrhiza",
+  "date": "2026-11-07T13:45:39",
+  "languages": {
+    "Go": 246304,
+    "HTML": 63372,
+    "CSS": 22429,
+    "JavaScript": 22346,
+    "Python": 3031,
+    "Roff": 2325,
+    "Makefile": 472,
+    "Dockerfile": 353
+  },
+  "size": 360632
+}

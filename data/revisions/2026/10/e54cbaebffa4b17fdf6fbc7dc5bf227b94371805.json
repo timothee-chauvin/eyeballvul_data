@@ -1,0 +1,19 @@
+{
+  "commit": "e54cbaebffa4b17fdf6fbc7dc5bf227b94371805",
+  "repo_url": "https://github.com/apache/unomi",
+  "date": "2026-10-04T07:20:13",
+  "languages": {
+    "Java": 8529050,
+    "Shell": 322236,
+    "CSS": 93336,
+    "Groovy": 86261,
+    "PowerShell": 34269,
+    "HTML": 19447,
+    "JavaScript": 10964,
+    "Batchfile": 5130,
+    "Dockerfile": 1613,
+    "Less": 274,
+    "Starlark": 96
+  },
+  "size": 9102676
+}

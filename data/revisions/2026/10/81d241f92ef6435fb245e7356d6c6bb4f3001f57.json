@@ -1,0 +1,15 @@
+{
+  "commit": "81d241f92ef6435fb245e7356d6c6bb4f3001f57",
+  "repo_url": "https://github.com/strands-agents/box",
+  "date": "2026-10-07T16:02:13",
+  "languages": {
+    "Rust": 8561222,
+    "Shell": 341898,
+    "Python": 83349,
+    "JavaScript": 21867,
+    "Just": 3244,
+    "TypeScript": 2775,
+    "C": 1121
+  },
+  "size": 9015476
+}

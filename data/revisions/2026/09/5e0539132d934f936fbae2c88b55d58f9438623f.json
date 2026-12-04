@@ -1,0 +1,15 @@
+{
+  "commit": "5e0539132d934f936fbae2c88b55d58f9438623f",
+  "repo_url": "https://github.com/ezyang/htmlpurifier",
+  "date": "2026-09-15T15:42:51",
+  "languages": {
+    "PHP": 1776723,
+    "HTML": 86091,
+    "XSLT": 9680,
+    "CSS": 4425,
+    "JavaScript": 2158,
+    "Dockerfile": 793,
+    "Shell": 666
+  },
+  "size": 1880536
+}

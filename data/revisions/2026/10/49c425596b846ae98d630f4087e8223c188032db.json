@@ -1,0 +1,16 @@
+{
+  "commit": "49c425596b846ae98d630f4087e8223c188032db",
+  "repo_url": "https://github.com/icereed/paperless-gpt",
+  "date": "2026-10-14T07:25:18",
+  "languages": {
+    "Go": 971336,
+    "TypeScript": 325182,
+    "CSS": 6074,
+    "Shell": 2775,
+    "JavaScript": 2587,
+    "Dockerfile": 2585,
+    "Python": 2108,
+    "HTML": 893
+  },
+  "size": 1313540
+}

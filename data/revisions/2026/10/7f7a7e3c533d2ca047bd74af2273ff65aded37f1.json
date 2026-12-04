@@ -1,0 +1,15 @@
+{
+  "commit": "7f7a7e3c533d2ca047bd74af2273ff65aded37f1",
+  "repo_url": "https://github.com/dgraph-io/dgraph",
+  "date": "2026-10-22T15:53:26",
+  "languages": {
+    "Go": 7476383,
+    "TeX": 62373,
+    "Shell": 59853,
+    "Makefile": 29106,
+    "JavaScript": 5566,
+    "Dockerfile": 3235,
+    "HCL": 121
+  },
+  "size": 7636637
+}

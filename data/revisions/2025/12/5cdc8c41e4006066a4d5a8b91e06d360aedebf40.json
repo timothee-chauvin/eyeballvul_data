@@ -1,0 +1,16 @@
+{
+  "commit": "5cdc8c41e4006066a4d5a8b91e06d360aedebf40",
+  "repo_url": "https://github.com/kyantech/palmr",
+  "date": "2025-12-10T05:37:20",
+  "languages": {
+    "TypeScript": 1989254,
+    "MDX": 317517,
+    "Python": 35628,
+    "JavaScript": 27386,
+    "Shell": 21730,
+    "CSS": 10924,
+    "Dockerfile": 8561,
+    "Makefile": 1964
+  },
+  "size": 2412964
+}

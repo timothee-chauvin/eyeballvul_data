@@ -1,0 +1,14 @@
+{
+  "commit": "dc5aa9c95ed04ac60e0c162fbf7326c4cb9a7bcb",
+  "repo_url": "https://github.com/alexander-torosh/yona-cms",
+  "date": "2016-11-13T22:06:58",
+  "languages": {
+    "PHP": 370758,
+    "Volt": 64439,
+    "JavaScript": 25147,
+    "HTML": 13744,
+    "Less": 9127,
+    "CSS": 157
+  },
+  "size": 483372
+}

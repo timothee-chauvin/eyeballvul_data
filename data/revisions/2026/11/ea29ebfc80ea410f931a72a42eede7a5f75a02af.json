@@ -1,0 +1,20 @@
+{
+  "commit": "ea29ebfc80ea410f931a72a42eede7a5f75a02af",
+  "repo_url": "https://github.com/kunagent/kun",
+  "date": "2026-11-09T03:13:20",
+  "languages": {
+    "TypeScript": 77506449,
+    "JavaScript": 3831767,
+    "CSS": 1318870,
+    "PowerShell": 184940,
+    "Python": 165367,
+    "NSIS": 68565,
+    "Swift": 32658,
+    "Shell": 28972,
+    "HTML": 20993,
+    "C++": 19943,
+    "Dockerfile": 1297,
+    "Smarty": 657
+  },
+  "size": 83180478
+}

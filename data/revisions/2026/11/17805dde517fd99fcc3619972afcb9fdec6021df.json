@@ -1,0 +1,12 @@
+{
+  "commit": "17805dde517fd99fcc3619972afcb9fdec6021df",
+  "repo_url": "https://github.com/leandrocp/mdex",
+  "date": "2026-11-25T13:12:40",
+  "languages": {
+    "Elixir": 861947,
+    "CSS": 4596,
+    "HTML": 690,
+    "Dockerfile": 356
+  },
+  "size": 867589
+}

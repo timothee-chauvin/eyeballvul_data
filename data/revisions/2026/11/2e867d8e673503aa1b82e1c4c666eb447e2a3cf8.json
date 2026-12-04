@@ -1,0 +1,16 @@
+{
+  "commit": "2e867d8e673503aa1b82e1c4c666eb447e2a3cf8",
+  "repo_url": "https://github.com/davidjurgens/potato",
+  "date": "2026-11-04T20:00:55",
+  "languages": {
+    "Python": 33232808,
+    "JavaScript": 4135434,
+    "HTML": 1060394,
+    "CSS": 788791,
+    "Shell": 16883,
+    "Jinja": 10314,
+    "Dockerfile": 6277,
+    "TypeScript": 4695
+  },
+  "size": 39255596
+}

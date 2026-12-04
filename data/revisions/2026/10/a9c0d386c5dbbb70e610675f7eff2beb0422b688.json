@@ -1,0 +1,14 @@
+{
+  "commit": "a9c0d386c5dbbb70e610675f7eff2beb0422b688",
+  "repo_url": "https://github.com/signoz/signoz-mcp-server",
+  "date": "2026-10-30T16:37:08",
+  "languages": {
+    "Go": 1736975,
+    "Python": 187932,
+    "Shell": 22620,
+    "HTML": 16542,
+    "Makefile": 9063,
+    "Dockerfile": 1470
+  },
+  "size": 1974602
+}

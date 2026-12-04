@@ -1,0 +1,15 @@
+{
+  "commit": "30128ca50ab24a0c65e556d78199309e8ecc3eae",
+  "repo_url": "https://github.com/cloud-cv/evalai",
+  "date": "2026-10-29T02:07:55",
+  "languages": {
+    "Python": 3520224,
+    "JavaScript": 803410,
+    "HTML": 378735,
+    "Shell": 77207,
+    "SCSS": 62717,
+    "Dockerfile": 60625,
+    "CSS": 35673
+  },
+  "size": 4938591
+}

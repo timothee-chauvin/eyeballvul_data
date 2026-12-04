@@ -1,0 +1,16 @@
+{
+  "commit": "0f268cbe6c1253fc13f4f2fc0613f032e8a502a5",
+  "repo_url": "https://github.com/consuldemocracy/consuldemocracy",
+  "date": "2026-10-08T14:16:47",
+  "languages": {
+    "Ruby": 3964490,
+    "HTML": 731465,
+    "SCSS": 243540,
+    "JavaScript": 97437,
+    "Python": 64261,
+    "CSS": 2036,
+    "Dockerfile": 2019,
+    "Shell": 1012
+  },
+  "size": 5106260
+}

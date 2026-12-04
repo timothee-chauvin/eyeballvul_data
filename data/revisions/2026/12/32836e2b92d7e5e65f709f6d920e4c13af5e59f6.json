@@ -1,0 +1,11 @@
+{
+  "commit": "32836e2b92d7e5e65f709f6d920e4c13af5e59f6",
+  "repo_url": "https://github.com/graphify-labs/graphify",
+  "date": "2026-12-03T21:34:22",
+  "languages": {
+    "Python": 13656909,
+    "TypeScript": 27943,
+    "Dockerfile": 881
+  },
+  "size": 13685733
+}

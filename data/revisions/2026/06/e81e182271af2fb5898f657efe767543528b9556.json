@@ -1,0 +1,20 @@
+{
+  "commit": "e81e182271af2fb5898f657efe767543528b9556",
+  "repo_url": "https://github.com/solidinvoice/solidinvoice",
+  "date": "2026-06-17T14:27:39",
+  "languages": {
+    "PHP": 4716342,
+    "HTML": 3505458,
+    "Twig": 1210491,
+    "SCSS": 370481,
+    "TypeScript": 68740,
+    "Shell": 60839,
+    "Go": 31744,
+    "Smarty": 12597,
+    "Dockerfile": 4430,
+    "HCL": 3674,
+    "JavaScript": 3542,
+    "PowerShell": 732
+  },
+  "size": 9989070
+}

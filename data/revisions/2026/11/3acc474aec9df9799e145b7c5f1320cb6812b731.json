@@ -1,0 +1,20 @@
+{
+  "commit": "3acc474aec9df9799e145b7c5f1320cb6812b731",
+  "repo_url": "https://github.com/featbit/featbit",
+  "date": "2026-11-17T03:50:16",
+  "languages": {
+    "C#": 4123248,
+    "TypeScript": 4050602,
+    "PowerShell": 641438,
+    "Python": 579040,
+    "JavaScript": 203865,
+    "HTML": 60301,
+    "Go": 59779,
+    "Java": 24002,
+    "Dockerfile": 21706,
+    "Kotlin": 14971,
+    "Shell": 9740,
+    "CSS": 6275
+  },
+  "size": 9794967
+}

@@ -1,0 +1,17 @@
+{
+  "commit": "a8b391157cf9e84a9f46a355bd9b532c7465258f",
+  "repo_url": "https://github.com/jt196/vanilla-cookbook",
+  "date": "2026-11-23T10:22:43",
+  "languages": {
+    "JavaScript": 1642258,
+    "Svelte": 383424,
+    "HTML": 19366,
+    "SCSS": 10722,
+    "Shell": 5672,
+    "Java": 4162,
+    "Dockerfile": 1716,
+    "CSS": 1375,
+    "TypeScript": 772
+  },
+  "size": 2069467
+}

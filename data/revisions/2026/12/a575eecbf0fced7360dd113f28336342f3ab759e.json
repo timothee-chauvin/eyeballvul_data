@@ -1,0 +1,15 @@
+{
+  "commit": "a575eecbf0fced7360dd113f28336342f3ab759e",
+  "repo_url": "https://github.com/jackett/jackett",
+  "date": "2026-12-02T04:23:09",
+  "languages": {
+    "C#": 2181140,
+    "HTML": 136573,
+    "JavaScript": 68814,
+    "Shell": 13848,
+    "CSS": 11314,
+    "Inno Setup": 3464,
+    "Batchfile": 388
+  },
+  "size": 2415541
+}

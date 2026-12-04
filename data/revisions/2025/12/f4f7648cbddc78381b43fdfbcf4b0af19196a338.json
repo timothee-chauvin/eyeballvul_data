@@ -1,0 +1,13 @@
+{
+  "commit": "f4f7648cbddc78381b43fdfbcf4b0af19196a338",
+  "repo_url": "https://github.com/wiedehopf/readsb",
+  "date": "2025-12-18T17:19:41",
+  "languages": {
+    "C": 1577402,
+    "Shell": 17890,
+    "Makefile": 6667,
+    "Dockerfile": 1862,
+    "Python": 503
+  },
+  "size": 1604324
+}

@@ -1,0 +1,16 @@
+{
+  "commit": "dcc3154173024e5c04e4e363811b8ad6cfb9151d",
+  "repo_url": "https://github.com/docker/mcp-gateway",
+  "date": "2026-06-12T17:44:49",
+  "languages": {
+    "Go": 2020570,
+    "Clojure": 22607,
+    "Dockerfile": 8999,
+    "HTML": 6234,
+    "Makefile": 3491,
+    "Nix": 2945,
+    "HCL": 2047,
+    "Shell": 405
+  },
+  "size": 2067298
+}

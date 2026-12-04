@@ -1,0 +1,13 @@
+{
+  "commit": "14c4d5e6fd103fad2b63d7e0c29926a1df9d3733",
+  "repo_url": "https://github.com/schneehertz/exhentai-manga-manager",
+  "date": "2026-07-11T14:07:03",
+  "languages": {
+    "Vue": 207565,
+    "JavaScript": 80890,
+    "Rust": 55589,
+    "Batchfile": 401,
+    "HTML": 360
+  },
+  "size": 344805
+}

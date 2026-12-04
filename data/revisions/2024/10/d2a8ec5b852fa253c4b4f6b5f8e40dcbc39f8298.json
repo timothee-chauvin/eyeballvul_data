@@ -1,0 +1,11 @@
+{
+  "commit": "d2a8ec5b852fa253c4b4f6b5f8e40dcbc39f8298",
+  "repo_url": "https://github.com/aws/postgresql-logfdw",
+  "date": "2024-10-14T03:15:25",
+  "languages": {
+    "C": 31437,
+    "PLpgSQL": 3085,
+    "Makefile": 693
+  },
+  "size": 35215
+}

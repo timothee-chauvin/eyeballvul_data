@@ -1,0 +1,15 @@
+{
+  "commit": "557fbb0785ff292a12d6509a0e251c9573b5a840",
+  "repo_url": "https://github.com/pgrouting/pgrouting",
+  "date": "2026-11-24T22:52:19",
+  "languages": {
+    "C++": 1193951,
+    "C": 405651,
+    "Standard ML": 161195,
+    "CMake": 77778,
+    "PLpgSQL": 57474,
+    "Perl": 53532,
+    "Shell": 48819
+  },
+  "size": 1998400
+}

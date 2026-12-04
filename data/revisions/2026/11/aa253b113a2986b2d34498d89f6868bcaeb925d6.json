@@ -1,0 +1,20 @@
+{
+  "commit": "aa253b113a2986b2d34498d89f6868bcaeb925d6",
+  "repo_url": "https://github.com/nnpdf/eko",
+  "date": "2026-11-10T15:46:17",
+  "languages": {
+    "Python": 2044860,
+    "Rust": 302250,
+    "Mathematica": 281088,
+    "MATLAB": 61199,
+    "Gnuplot": 42120,
+    "C": 21624,
+    "TeX": 21382,
+    "C++": 14097,
+    "Shell": 8953,
+    "HTML": 3305,
+    "Nix": 1190,
+    "Makefile": 198
+  },
+  "size": 2802266
+}

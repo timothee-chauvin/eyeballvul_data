@@ -1,0 +1,13 @@
+{
+  "commit": "b0bdc58ef795744b33750d22c7252cdf4eb7c0b2",
+  "repo_url": "https://github.com/durable-workflow/workflow",
+  "date": "2026-11-29T21:11:03",
+  "languages": {
+    "PHP": 21035005,
+    "Python": 257268,
+    "Shell": 100107,
+    "Dockerfile": 382,
+    "Gherkin": 302
+  },
+  "size": 21393064
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "1c142a007c10e881602690def96057c23a2baa12",
+  "repo_url": "https://github.com/moonshotai/kimi-code",
+  "date": "2026-11-06T07:41:11",
+  "languages": {
+    "TypeScript": 30489500,
+    "JavaScript": 649507,
+    "C": 36163,
+    "CSS": 11661,
+    "Shell": 10024,
+    "Nix": 8613,
+    "Objective-C": 5876,
+    "HTML": 2928,
+    "Dockerfile": 992,
+    "Makefile": 693
+  },
+  "size": 31215957
+}

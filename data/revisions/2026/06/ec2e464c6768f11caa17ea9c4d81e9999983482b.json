@@ -1,0 +1,12 @@
+{
+  "commit": "ec2e464c6768f11caa17ea9c4d81e9999983482b",
+  "repo_url": "https://github.com/awcodes/filament-curator",
+  "date": "2026-06-28T22:11:30",
+  "languages": {
+    "PHP": 284986,
+    "Blade": 57036,
+    "JavaScript": 11160,
+    "CSS": 2971
+  },
+  "size": 356153
+}

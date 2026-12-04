@@ -1,0 +1,13 @@
+{
+  "commit": "44054f542f64e9b9589dd26a595081b3d2cfd942",
+  "repo_url": "https://github.com/openfga/openfga",
+  "date": "2026-10-28T12:53:36",
+  "languages": {
+    "Go": 5553432,
+    "Makefile": 9244,
+    "Shell": 2763,
+    "Dockerfile": 1370,
+    "HTML": 379
+  },
+  "size": 5567188
+}

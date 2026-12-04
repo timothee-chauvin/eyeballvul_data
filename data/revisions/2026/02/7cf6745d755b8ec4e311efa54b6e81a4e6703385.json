@@ -1,0 +1,13 @@
+{
+  "commit": "7cf6745d755b8ec4e311efa54b6e81a4e6703385",
+  "repo_url": "https://github.com/vereinfacht/vereinfacht",
+  "date": "2026-02-10T12:10:55",
+  "languages": {
+    "TypeScript": 664349,
+    "PHP": 631604,
+    "Blade": 33074,
+    "CSS": 4966,
+    "JavaScript": 2099
+  },
+  "size": 1336092
+}

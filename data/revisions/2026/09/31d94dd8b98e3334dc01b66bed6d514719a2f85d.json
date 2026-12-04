@@ -1,0 +1,15 @@
+{
+  "commit": "31d94dd8b98e3334dc01b66bed6d514719a2f85d",
+  "repo_url": "https://github.com/bookstackapp/bookstack",
+  "date": "2026-09-29T14:22:59",
+  "languages": {
+    "PHP": 9522046,
+    "TypeScript": 2111323,
+    "Blade": 491993,
+    "JavaScript": 224384,
+    "SCSS": 149972,
+    "Dockerfile": 2327,
+    "Shell": 1799
+  },
+  "size": 12503844
+}

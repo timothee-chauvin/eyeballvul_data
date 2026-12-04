@@ -1,0 +1,15 @@
+{
+  "commit": "d5849706876e78bbbeecf96927a3e9989cd2fddb",
+  "repo_url": "https://github.com/mcp-use/mcp-use",
+  "date": "2026-07-08T16:08:40",
+  "languages": {
+    "TypeScript": 5031891,
+    "Python": 1026782,
+    "JavaScript": 245562,
+    "Shell": 41657,
+    "HTML": 23907,
+    "CSS": 12980,
+    "Dockerfile": 615
+  },
+  "size": 6383394
+}

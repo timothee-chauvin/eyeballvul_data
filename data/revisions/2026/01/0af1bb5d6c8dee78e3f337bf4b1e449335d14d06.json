@@ -1,0 +1,13 @@
+{
+  "commit": "0af1bb5d6c8dee78e3f337bf4b1e449335d14d06",
+  "repo_url": "https://github.com/in-toto/witness",
+  "date": "2026-01-13T19:46:06",
+  "languages": {
+    "Go": 142963,
+    "Shell": 11808,
+    "JavaScript": 8960,
+    "CSS": 4482,
+    "Makefile": 1065
+  },
+  "size": 169278
+}

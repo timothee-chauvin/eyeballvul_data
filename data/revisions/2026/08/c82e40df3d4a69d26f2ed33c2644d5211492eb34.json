@@ -1,0 +1,19 @@
+{
+  "commit": "c82e40df3d4a69d26f2ed33c2644d5211492eb34",
+  "repo_url": "https://github.com/leo-editor/leo-editor",
+  "date": "2026-08-17T14:39:08",
+  "languages": {
+    "Python": 11161238,
+    "HTML": 1080613,
+    "CSS": 178976,
+    "TypeScript": 115312,
+    "JavaScript": 9164,
+    "Batchfile": 5598,
+    "XSLT": 4795,
+    "Makefile": 3015,
+    "QML": 1629,
+    "Rust": 948,
+    "Shell": 643
+  },
+  "size": 12561931
+}

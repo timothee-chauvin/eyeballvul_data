@@ -1,0 +1,25 @@
+{
+  "commit": "9c034c47765fc448ba0ae3787285b48644b65e4d",
+  "repo_url": "https://github.com/freeunitorg/freeunit",
+  "date": "2026-10-29T14:39:29",
+  "languages": {
+    "C": 5459414,
+    "Python": 1753063,
+    "Java": 812975,
+    "Rust": 446902,
+    "Shell": 249608,
+    "JavaScript": 92256,
+    "Makefile": 77698,
+    "C++": 59189,
+    "Roff": 40375,
+    "Go": 25456,
+    "PHP": 15668,
+    "Ruby": 13125,
+    "Perl": 10710,
+    "Dockerfile": 8221,
+    "Mustache": 6463,
+    "HTML": 2775,
+    "Raku": 786
+  },
+  "size": 9074684
+}

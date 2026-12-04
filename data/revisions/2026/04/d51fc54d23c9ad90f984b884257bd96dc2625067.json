@@ -1,0 +1,12 @@
+{
+  "commit": "d51fc54d23c9ad90f984b884257bd96dc2625067",
+  "repo_url": "https://github.com/infracost/actions",
+  "date": "2026-04-08T07:26:35",
+  "languages": {
+    "Go": 129538,
+    "JavaScript": 8850,
+    "TypeScript": 5994,
+    "Makefile": 1098
+  },
+  "size": 145480
+}

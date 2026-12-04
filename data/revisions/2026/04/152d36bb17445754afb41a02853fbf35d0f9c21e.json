@@ -1,0 +1,22 @@
+{
+  "commit": "152d36bb17445754afb41a02853fbf35d0f9c21e",
+  "repo_url": "https://github.com/supabase/supabase",
+  "date": "2026-04-09T14:35:45",
+  "languages": {
+    "TypeScript": 24008064,
+    "MDX": 9520859,
+    "JavaScript": 993889,
+    "CSS": 152578,
+    "Shell": 114754,
+    "SCSS": 107729,
+    "Vue": 65038,
+    "PLpgSQL": 54978,
+    "Makefile": 8402,
+    "Dockerfile": 2926,
+    "Smarty": 2352,
+    "Mermaid": 1578,
+    "Elixir": 1068,
+    "HTML": 453
+  },
+  "size": 35034668
+}

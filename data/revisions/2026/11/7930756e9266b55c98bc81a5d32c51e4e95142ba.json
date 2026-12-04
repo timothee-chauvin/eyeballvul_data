@@ -1,0 +1,15 @@
+{
+  "commit": "7930756e9266b55c98bc81a5d32c51e4e95142ba",
+  "repo_url": "https://github.com/codeinwp/otter-blocks",
+  "date": "2026-11-13T09:21:40",
+  "languages": {
+    "PHP": 2748044,
+    "JavaScript": 2659880,
+    "TypeScript": 567746,
+    "HTML": 366087,
+    "SCSS": 288132,
+    "CSS": 21525,
+    "Shell": 8592
+  },
+  "size": 6660006
+}

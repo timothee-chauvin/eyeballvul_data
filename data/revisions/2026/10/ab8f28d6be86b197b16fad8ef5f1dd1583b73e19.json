@@ -1,0 +1,19 @@
+{
+  "commit": "ab8f28d6be86b197b16fad8ef5f1dd1583b73e19",
+  "repo_url": "https://github.com/afjcjsbx/picoclaw",
+  "date": "2026-10-29T22:36:02",
+  "languages": {
+    "Go": 9227641,
+    "TypeScript": 886190,
+    "Makefile": 28777,
+    "Shell": 23627,
+    "Python": 19933,
+    "CSS": 5248,
+    "Dockerfile": 3681,
+    "PowerShell": 2679,
+    "Inno Setup": 2647,
+    "JavaScript": 1931,
+    "HTML": 629
+  },
+  "size": 10202983
+}

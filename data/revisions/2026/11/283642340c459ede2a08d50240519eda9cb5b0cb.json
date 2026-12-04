@@ -1,0 +1,16 @@
+{
+  "commit": "283642340c459ede2a08d50240519eda9cb5b0cb",
+  "repo_url": "https://github.com/payloadcms/payload",
+  "date": "2026-11-20T14:32:44",
+  "languages": {
+    "TypeScript": 23572602,
+    "SCSS": 467867,
+    "JavaScript": 238288,
+    "CSS": 40698,
+    "Dockerfile": 17106,
+    "Shell": 10078,
+    "MDX": 2241,
+    "HTML": 17
+  },
+  "size": 24348897
+}

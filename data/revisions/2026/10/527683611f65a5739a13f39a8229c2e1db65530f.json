@@ -1,0 +1,16 @@
+{
+  "commit": "527683611f65a5739a13f39a8229c2e1db65530f",
+  "repo_url": "https://github.com/marcpope/borgbackupserver",
+  "date": "2026-10-26T13:43:28",
+  "languages": {
+    "PHP": 3235784,
+    "Python": 305968,
+    "Shell": 284661,
+    "JavaScript": 53523,
+    "CSS": 46554,
+    "PowerShell": 25733,
+    "Dockerfile": 14421,
+    "C": 1404
+  },
+  "size": 3968048
+}

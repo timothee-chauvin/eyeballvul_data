@@ -1,0 +1,21 @@
+{
+  "commit": "ecd2cdbce3a54dee0f424f021d0a144d9669685e",
+  "repo_url": "https://github.com/tencentcloud/octop",
+  "date": "2026-11-18T02:31:45",
+  "languages": {
+    "Python": 10439451,
+    "TypeScript": 7802835,
+    "Less": 943732,
+    "Shell": 432843,
+    "CSS": 57229,
+    "JavaScript": 51725,
+    "HTML": 25979,
+    "PowerShell": 22803,
+    "Dockerfile": 16535,
+    "Makefile": 15313,
+    "Batchfile": 12506,
+    "NSIS": 10948,
+    "Smarty": 1977
+  },
+  "size": 19833876
+}

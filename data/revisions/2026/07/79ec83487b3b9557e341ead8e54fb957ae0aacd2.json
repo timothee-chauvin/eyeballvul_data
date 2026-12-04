@@ -1,0 +1,11 @@
+{
+  "commit": "79ec83487b3b9557e341ead8e54fb957ae0aacd2",
+  "repo_url": "https://github.com/datagouv/datagouv-mcp",
+  "date": "2026-07-17T16:10:18",
+  "languages": {
+    "Python": 150777,
+    "Shell": 7551,
+    "Dockerfile": 389
+  },
+  "size": 158717
+}

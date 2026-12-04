@@ -1,0 +1,25 @@
+{
+  "commit": "ef516ecec4c79fd9fba6f1e8b226b52a4e8cf790",
+  "repo_url": "https://github.com/walt-id/waltid-identity",
+  "date": "2026-10-14T15:26:02",
+  "languages": {
+    "Kotlin": 21788398,
+    "Swift": 1890853,
+    "Vue": 656547,
+    "TypeScript": 290986,
+    "Python": 116290,
+    "Shell": 67302,
+    "Java": 33934,
+    "JavaScript": 19822,
+    "Dockerfile": 15719,
+    "Objective-C": 11356,
+    "CSS": 5161,
+    "HTML": 3744,
+    "Smarty": 3736,
+    "Objective-C++": 1885,
+    "C": 795,
+    "Batchfile": 408,
+    "HCL": 123
+  },
+  "size": 24907059
+}

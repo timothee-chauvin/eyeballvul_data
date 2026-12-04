@@ -1,0 +1,15 @@
+{
+  "commit": "80713167d17b3f2a3906efc3b14b3acab39766e4",
+  "repo_url": "https://github.com/chenhg5/cc-connect",
+  "date": "2026-08-28T00:04:22",
+  "languages": {
+    "Go": 6580840,
+    "TypeScript": 325548,
+    "JavaScript": 9854,
+    "Makefile": 6369,
+    "HTML": 4880,
+    "Shell": 4633,
+    "CSS": 1962
+  },
+  "size": 6934086
+}

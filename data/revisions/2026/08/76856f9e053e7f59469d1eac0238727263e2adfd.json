@@ -1,0 +1,15 @@
+{
+  "commit": "76856f9e053e7f59469d1eac0238727263e2adfd",
+  "repo_url": "https://github.com/fuzzygrim/yamtrack",
+  "date": "2026-08-23T21:16:28",
+  "languages": {
+    "Python": 1669086,
+    "HTML": 337910,
+    "CSS": 96891,
+    "JavaScript": 33280,
+    "Dockerfile": 2102,
+    "Shell": 327,
+    "Procfile": 254
+  },
+  "size": 2139850
+}

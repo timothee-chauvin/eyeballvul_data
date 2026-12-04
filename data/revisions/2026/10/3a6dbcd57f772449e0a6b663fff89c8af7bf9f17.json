@@ -1,0 +1,16 @@
+{
+  "commit": "3a6dbcd57f772449e0a6b663fff89c8af7bf9f17",
+  "repo_url": "https://github.com/zereight/gitlab-mcp",
+  "date": "2026-10-21T21:30:39",
+  "languages": {
+    "TypeScript": 2629044,
+    "JavaScript": 627759,
+    "Shell": 33036,
+    "Python": 6523,
+    "Nix": 1570,
+    "Makefile": 973,
+    "Dockerfile": 948,
+    "Ruby": 921
+  },
+  "size": 3300774
+}

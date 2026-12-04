@@ -1,0 +1,18 @@
+{
+  "commit": "ddb327ab19b29c64c1752cef26c460ca0b7064ec",
+  "repo_url": "https://github.com/kzalewski/openssl-1.1.1",
+  "date": "2026-06-16T05:33:01",
+  "languages": {
+    "C": 24045848,
+    "Perl": 5464574,
+    "Assembly": 191068,
+    "Shell": 77875,
+    "C++": 64955,
+    "M4": 46656,
+    "DIGITAL Command Language": 5681,
+    "eC": 5155,
+    "Python": 1363,
+    "sed": 393
+  },
+  "size": 29903568
+}

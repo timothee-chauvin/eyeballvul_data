@@ -1,0 +1,19 @@
+{
+  "commit": "5a85c7735464b9dd0aaf33718f29d4d67fa898a5",
+  "repo_url": "https://github.com/portabilis/i-diario",
+  "date": "2018-11-30T22:28:04",
+  "languages": {
+    "HTML": 2092550,
+    "Ruby": 1410260,
+    "JavaScript": 408273,
+    "EJS": 15565,
+    "CSS": 10733,
+    "Gherkin": 10359,
+    "Handlebars": 701,
+    "Dockerfile": 279,
+    "Shell": 220,
+    "Less": 190,
+    "Procfile": 61
+  },
+  "size": 3949191
+}

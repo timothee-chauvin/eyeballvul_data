@@ -1,0 +1,23 @@
+{
+  "commit": "0ad848ef3c3a22824cd9eb2ca14568385867702d",
+  "repo_url": "https://github.com/nextflow-io/nextflow",
+  "date": "2026-11-20T17:03:54",
+  "languages": {
+    "Groovy": 11772525,
+    "Java": 1312359,
+    "HTML": 278357,
+    "Nextflow": 178567,
+    "Shell": 138325,
+    "JavaScript": 78725,
+    "ANTLR": 73372,
+    "Go": 46527,
+    "Perl": 20974,
+    "TypeScript": 18400,
+    "CSS": 8768,
+    "Dockerfile": 6829,
+    "Makefile": 5937,
+    "PowerShell": 889,
+    "Smarty": 542
+  },
+  "size": 13941096
+}

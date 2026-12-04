@@ -1,0 +1,24 @@
+{
+  "commit": "671b5e46e228a45346dd82ff1b1517c3730435a7",
+  "repo_url": "https://github.com/voidzero-dev/vite-plus",
+  "date": "2026-11-04T04:00:53",
+  "languages": {
+    "TypeScript": 3599089,
+    "Rust": 3500720,
+    "JavaScript": 398462,
+    "Shell": 80496,
+    "PowerShell": 75087,
+    "Nushell": 11579,
+    "Ruby": 5641,
+    "Just": 5191,
+    "Dockerfile": 3725,
+    "HTML": 3292,
+    "Batchfile": 1669,
+    "Nix": 1526,
+    "Nu": 614,
+    "Vue": 108,
+    "Svelte": 79,
+    "CSS": 64
+  },
+  "size": 7687342
+}

@@ -1,0 +1,17 @@
+{
+  "commit": "8de4f93734dfc8682855dc9d85dd1294e0109f6c",
+  "repo_url": "https://github.com/discourse/discourse",
+  "date": "2026-11-10T17:21:36",
+  "languages": {
+    "Ruby": 50078843,
+    "JavaScript": 26165840,
+    "SCSS": 2060049,
+    "TypeScript": 1674207,
+    "HTML": 1512386,
+    "PLpgSQL": 768404,
+    "Mustache": 44287,
+    "CSS": 27595,
+    "Shell": 16416
+  },
+  "size": 82348027
+}

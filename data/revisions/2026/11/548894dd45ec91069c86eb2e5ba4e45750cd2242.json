@@ -1,0 +1,14 @@
+{
+  "commit": "548894dd45ec91069c86eb2e5ba4e45750cd2242",
+  "repo_url": "https://github.com/crowi/crowi",
+  "date": "2026-11-14T16:49:14",
+  "languages": {
+    "TypeScript": 14724607,
+    "MDX": 1051481,
+    "JavaScript": 870887,
+    "Shell": 271213,
+    "CSS": 44975,
+    "Dockerfile": 13809
+  },
+  "size": 16976972
+}

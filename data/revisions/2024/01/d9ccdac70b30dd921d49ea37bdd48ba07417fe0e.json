@@ -1,0 +1,14 @@
+{
+  "commit": "d9ccdac70b30dd921d49ea37bdd48ba07417fe0e",
+  "repo_url": "https://github.com/comet-ml/kangas",
+  "date": "2024-01-17T09:57:16",
+  "languages": {
+    "Jupyter Notebook": 3124114,
+    "Python": 561764,
+    "JavaScript": 236273,
+    "SCSS": 15259,
+    "CSS": 1592,
+    "Makefile": 696
+  },
+  "size": 3939698
+}

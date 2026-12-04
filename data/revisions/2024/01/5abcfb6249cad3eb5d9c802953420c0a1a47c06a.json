@@ -1,0 +1,16 @@
+{
+  "commit": "5abcfb6249cad3eb5d9c802953420c0a1a47c06a",
+  "repo_url": "https://github.com/terrastories/terrastories",
+  "date": "2024-01-15T17:37:18",
+  "languages": {
+    "Ruby": 231682,
+    "HTML": 164889,
+    "JavaScript": 60944,
+    "SCSS": 38625,
+    "Shell": 6589,
+    "Dockerfile": 2289,
+    "Gherkin": 194,
+    "Procfile": 67
+  },
+  "size": 505279
+}

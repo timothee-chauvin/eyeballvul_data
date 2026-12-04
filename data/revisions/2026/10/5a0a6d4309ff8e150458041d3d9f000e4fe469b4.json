@@ -1,0 +1,14 @@
+{
+  "commit": "5a0a6d4309ff8e150458041d3d9f000e4fe469b4",
+  "repo_url": "https://github.com/openairinterface/oai-cn5g-upf",
+  "date": "2026-10-26T08:42:56",
+  "languages": {
+    "C++": 1553677,
+    "C": 346718,
+    "CMake": 173168,
+    "Groovy": 43684,
+    "Shell": 17226,
+    "Makefile": 7146
+  },
+  "size": 2141619
+}

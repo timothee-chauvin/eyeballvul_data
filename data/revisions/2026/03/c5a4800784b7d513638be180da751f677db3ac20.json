@@ -1,0 +1,11 @@
+{
+  "commit": "c5a4800784b7d513638be180da751f677db3ac20",
+  "repo_url": "https://github.com/aladdin-r-d/lwext4",
+  "date": "2026-03-05T15:56:11",
+  "languages": {
+    "C": 757920,
+    "Makefile": 20721,
+    "CMake": 15058
+  },
+  "size": 793699
+}

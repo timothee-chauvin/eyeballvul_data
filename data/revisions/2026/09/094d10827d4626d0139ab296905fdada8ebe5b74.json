@@ -1,0 +1,17 @@
+{
+  "commit": "094d10827d4626d0139ab296905fdada8ebe5b74",
+  "repo_url": "https://github.com/plv8/plv8",
+  "date": "2026-09-21T00:56:54",
+  "languages": {
+    "C++": 172851,
+    "PLpgSQL": 39985,
+    "Makefile": 4527,
+    "Dockerfile": 3867,
+    "CSS": 3422,
+    "Shell": 1563,
+    "JavaScript": 1534,
+    "C": 916,
+    "Smarty": 363
+  },
+  "size": 229028
+}

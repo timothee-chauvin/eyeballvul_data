@@ -1,0 +1,13 @@
+{
+  "commit": "132859f32d854830ce44b509da87409c3ec10a77",
+  "repo_url": "https://github.com/gitroomhq/postiz-app",
+  "date": "2026-11-13T17:53:26",
+  "languages": {
+    "TypeScript": 4276374,
+    "JavaScript": 538853,
+    "CSS": 398701,
+    "SCSS": 23962,
+    "Shell": 496
+  },
+  "size": 5238386
+}

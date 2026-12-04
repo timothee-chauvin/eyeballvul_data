@@ -1,0 +1,15 @@
+{
+  "commit": "f3739bd6825515b8cbf61a9988d5d7ec21138a7e",
+  "repo_url": "https://github.com/youzan/zan-proxy",
+  "date": "2019-12-27T10:09:40",
+  "languages": {
+    "TypeScript": 172171,
+    "Vue": 93656,
+    "JavaScript": 17929,
+    "SCSS": 4388,
+    "CSS": 836,
+    "EJS": 797,
+    "HTML": 557
+  },
+  "size": 290334
+}

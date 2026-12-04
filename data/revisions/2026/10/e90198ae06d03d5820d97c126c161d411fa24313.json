@@ -1,0 +1,16 @@
+{
+  "commit": "e90198ae06d03d5820d97c126c161d411fa24313",
+  "repo_url": "https://github.com/0x2e/fusion",
+  "date": "2026-10-07T09:47:31",
+  "languages": {
+    "TypeScript": 386627,
+    "Go": 332805,
+    "CSS": 17633,
+    "Python": 5416,
+    "JavaScript": 5165,
+    "Shell": 3299,
+    "HTML": 1989,
+    "Dockerfile": 665
+  },
+  "size": 753599
+}

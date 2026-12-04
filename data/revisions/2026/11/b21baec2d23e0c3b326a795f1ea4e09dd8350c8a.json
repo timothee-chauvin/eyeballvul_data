@@ -1,0 +1,16 @@
+{
+  "commit": "b21baec2d23e0c3b326a795f1ea4e09dd8350c8a",
+  "repo_url": "https://github.com/bigcapitalhq/bigcapital",
+  "date": "2026-11-30T20:49:00",
+  "languages": {
+    "TypeScript": 16070510,
+    "SCSS": 237043,
+    "JavaScript": 57367,
+    "Shell": 56022,
+    "HTML": 41636,
+    "Dockerfile": 6095,
+    "CSS": 1499,
+    "Pug": 594
+  },
+  "size": 16470766
+}

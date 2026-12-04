@@ -1,0 +1,17 @@
+{
+  "commit": "26c7f68fece3a1d3cdab086763b493d04835ab7f",
+  "repo_url": "https://github.com/flare-collection/flare-redact",
+  "date": "2026-11-28T09:55:40",
+  "languages": {
+    "TypeScript": 599640,
+    "JavaScript": 381549,
+    "C#": 267518,
+    "Python": 255418,
+    "Java": 250168,
+    "Rust": 179105,
+    "Go": 170623,
+    "Shell": 3021,
+    "Dockerfile": 1829
+  },
+  "size": 2108871
+}

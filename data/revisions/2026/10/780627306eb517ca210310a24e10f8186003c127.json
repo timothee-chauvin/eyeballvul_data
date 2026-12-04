@@ -1,0 +1,16 @@
+{
+  "commit": "780627306eb517ca210310a24e10f8186003c127",
+  "repo_url": "https://github.com/twbs/bootstrap",
+  "date": "2026-10-08T16:37:03",
+  "languages": {
+    "MDX": 1306033,
+    "JavaScript": 1191113,
+    "Astro": 513659,
+    "CSS": 511881,
+    "SCSS": 443520,
+    "TypeScript": 400297,
+    "HTML": 182517,
+    "Shell": 4646
+  },
+  "size": 4553666
+}

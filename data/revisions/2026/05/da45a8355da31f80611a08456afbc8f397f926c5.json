@@ -1,0 +1,16 @@
+{
+  "commit": "da45a8355da31f80611a08456afbc8f397f926c5",
+  "repo_url": "https://github.com/playedu/playedu",
+  "date": "2026-05-19T22:56:27",
+  "languages": {
+    "Java": 1017378,
+    "TypeScript": 710176,
+    "SCSS": 55281,
+    "Less": 32580,
+    "CSS": 22089,
+    "JavaScript": 13038,
+    "Dockerfile": 2829,
+    "HTML": 2301
+  },
+  "size": 1855672
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "45a242ffce62c3e203f9a2c8a87fbb8ba106c7ab",
+  "repo_url": "https://github.com/0xerr0r/blocky",
+  "date": "2026-09-05T16:32:43",
+  "languages": {
+    "Go": 2343401,
+    "Makefile": 6966,
+    "Dockerfile": 2637,
+    "Shell": 1785,
+    "HTML": 1099
+  },
+  "size": 2355888
+}

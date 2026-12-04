@@ -1,0 +1,12 @@
+{
+  "commit": "ca2e87818f6569e43022db5001cfd3967f58038f",
+  "repo_url": "https://github.com/wilhelm-lab/dlomix",
+  "date": "2026-11-12T18:33:33",
+  "languages": {
+    "Python": 859885,
+    "Jupyter Notebook": 571915,
+    "Makefile": 2213,
+    "Dockerfile": 687
+  },
+  "size": 1434700
+}

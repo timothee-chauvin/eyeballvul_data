@@ -1,0 +1,18 @@
+{
+  "commit": "7848c0fbba31a7fe597eb93b11bde68115b34576",
+  "repo_url": "https://github.com/armur-ai/pentest-swarm-ai",
+  "date": "2026-10-30T06:22:38",
+  "languages": {
+    "Go": 2476171,
+    "HTML": 98918,
+    "TypeScript": 36692,
+    "Python": 35473,
+    "Dockerfile": 17877,
+    "Shell": 8172,
+    "JavaScript": 7793,
+    "CSS": 4456,
+    "Makefile": 3725,
+    "PLpgSQL": 3259
+  },
+  "size": 2692536
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "456f8690407c79f420fc87ac7881d7d2a0e422c8",
+  "repo_url": "https://github.com/redwoodjs/local-ci",
+  "date": "2026-05-22T16:46:29",
+  "languages": {
+    "TypeScript": 1059241,
+    "JavaScript": 60456,
+    "Shell": 25101,
+    "CSS": 4768
+  },
+  "size": 1149566
+}

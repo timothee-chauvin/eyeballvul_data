@@ -1,0 +1,18 @@
+{
+  "commit": "810e01652955283845626b5d188a2c67767f6a41",
+  "repo_url": "https://github.com/google/conscrypt",
+  "date": "2026-11-04T13:45:07",
+  "languages": {
+    "Java": 4883802,
+    "C++": 621941,
+    "Python": 67518,
+    "POV-Ray SDL": 37092,
+    "Kotlin": 35104,
+    "Shell": 8800,
+    "Awk": 4749,
+    "CSS": 2645,
+    "C": 2626,
+    "CMake": 1784
+  },
+  "size": 5666061
+}

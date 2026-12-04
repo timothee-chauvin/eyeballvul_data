@@ -1,0 +1,17 @@
+{
+  "commit": "7a5ad3d579308522da3960cab310f61df50034b6",
+  "repo_url": "https://github.com/devforth/adminforth",
+  "date": "2026-12-01T09:53:51",
+  "languages": {
+    "TypeScript": 1162378,
+    "Vue": 524317,
+    "HTML": 274516,
+    "JavaScript": 117473,
+    "Handlebars": 55671,
+    "Shell": 2819,
+    "Dockerfile": 1141,
+    "SCSS": 1059,
+    "CSS": 2
+  },
+  "size": 2139376
+}

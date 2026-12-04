@@ -1,0 +1,18 @@
+{
+  "commit": "d3d05391b6deea97fd71dcc4e3bdf75ab63bc7b6",
+  "repo_url": "https://github.com/uvwt/agentdock",
+  "date": "2026-10-25T08:18:14",
+  "languages": {
+    "Go": 4463650,
+    "Swift": 441079,
+    "PowerShell": 389739,
+    "C#": 292015,
+    "Shell": 115490,
+    "Inno Setup": 31911,
+    "Python": 28645,
+    "HTML": 21880,
+    "Dockerfile": 3846,
+    "Makefile": 2724
+  },
+  "size": 5790979
+}

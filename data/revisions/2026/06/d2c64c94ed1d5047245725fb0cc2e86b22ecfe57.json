@@ -1,0 +1,17 @@
+{
+  "commit": "d2c64c94ed1d5047245725fb0cc2e86b22ecfe57",
+  "repo_url": "https://github.com/hit9/bitproto",
+  "date": "2026-06-19T15:26:58",
+  "languages": {
+    "C": 4142393,
+    "Python": 421902,
+    "Go": 30332,
+    "Makefile": 25436,
+    "Assembly": 12643,
+    "C++": 3839,
+    "Vim Script": 2635,
+    "JavaScript": 2409,
+    "TypeScript": 1133
+  },
+  "size": 4642722
+}

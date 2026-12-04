@@ -1,0 +1,14 @@
+{
+  "commit": "0c9a7dd1405f71fc46ea97f87b6c4ae67a423df3",
+  "repo_url": "https://github.com/monicahq/monica",
+  "date": "2025-04-21T22:36:49",
+  "languages": {
+    "PHP": 4417070,
+    "Vue": 1264612,
+    "Shell": 9973,
+    "Dockerfile": 5990,
+    "Blade": 2422,
+    "PLpgSQL": 417
+  },
+  "size": 5700484
+}

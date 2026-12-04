@@ -1,0 +1,14 @@
+{
+  "commit": "f71715c07fdebea873914769ab0a5571bcb6cdf4",
+  "repo_url": "https://github.com/holoviz/lumen",
+  "date": "2026-10-26T17:26:25",
+  "languages": {
+    "Python": 3683581,
+    "Jinja": 109694,
+    "TypeScript": 83190,
+    "HTML": 5388,
+    "JavaScript": 1776,
+    "Shell": 349
+  },
+  "size": 3883978
+}

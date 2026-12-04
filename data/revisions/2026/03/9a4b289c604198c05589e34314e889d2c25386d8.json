@@ -1,0 +1,15 @@
+{
+  "commit": "9a4b289c604198c05589e34314e889d2c25386d8",
+  "repo_url": "https://github.com/forceu/gokapi",
+  "date": "2026-03-10T15:33:50",
+  "languages": {
+    "Go": 926245,
+    "JavaScript": 228906,
+    "CSS": 29655,
+    "HTML": 10594,
+    "Makefile": 4349,
+    "Shell": 3124,
+    "Dockerfile": 1512
+  },
+  "size": 1204385
+}

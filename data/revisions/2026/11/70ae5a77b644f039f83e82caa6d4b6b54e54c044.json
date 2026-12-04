@@ -1,0 +1,15 @@
+{
+  "commit": "70ae5a77b644f039f83e82caa6d4b6b54e54c044",
+  "repo_url": "https://github.com/oaslananka/kicad-mcp-pro",
+  "date": "2026-11-18T17:16:53",
+  "languages": {
+    "Python": 13190305,
+    "TypeScript": 1650224,
+    "JavaScript": 164392,
+    "Shell": 94662,
+    "HTML": 35257,
+    "PLpgSQL": 29386,
+    "Dockerfile": 7311
+  },
+  "size": 15171537
+}

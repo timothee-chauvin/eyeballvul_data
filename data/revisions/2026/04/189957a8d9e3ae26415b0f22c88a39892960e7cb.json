@@ -1,0 +1,20 @@
+{
+  "commit": "189957a8d9e3ae26415b0f22c88a39892960e7cb",
+  "repo_url": "https://github.com/bitboxswiss/bitbox02-firmware",
+  "date": "2026-04-16T15:20:47",
+  "languages": {
+    "C": 5039620,
+    "Rust": 2158124,
+    "Python": 392915,
+    "HTML": 263365,
+    "CMake": 54100,
+    "C++": 53154,
+    "Go": 29127,
+    "Shell": 20410,
+    "Makefile": 10251,
+    "Dockerfile": 5836,
+    "CSS": 3665,
+    "GDB": 1429
+  },
+  "size": 8031996
+}

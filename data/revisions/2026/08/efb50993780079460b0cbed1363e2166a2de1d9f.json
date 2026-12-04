@@ -1,0 +1,17 @@
+{
+  "commit": "efb50993780079460b0cbed1363e2166a2de1d9f",
+  "repo_url": "https://github.com/hyprwm/hyprland",
+  "date": "2026-08-05T14:13:21",
+  "languages": {
+    "C++": 5841534,
+    "GLSL": 57439,
+    "Shell": 53544,
+    "CMake": 33651,
+    "Nix": 32569,
+    "Python": 31136,
+    "Lua": 31083,
+    "Makefile": 4778,
+    "C": 2415
+  },
+  "size": 6088149
+}

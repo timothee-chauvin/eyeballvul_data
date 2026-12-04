@@ -1,0 +1,14 @@
+{
+  "commit": "95c6a916e1d7f603d76c34ff0f3f69340adf6a7d",
+  "repo_url": "https://github.com/mozman/ezdxf",
+  "date": "2026-11-21T04:51:43",
+  "languages": {
+    "Python": 7553005,
+    "Prolog": 362555,
+    "Gnuplot": 247371,
+    "Cython": 125686,
+    "Common Lisp": 727,
+    "C": 244
+  },
+  "size": 8289588
+}

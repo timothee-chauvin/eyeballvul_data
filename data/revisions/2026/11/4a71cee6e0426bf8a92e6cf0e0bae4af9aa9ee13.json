@@ -1,0 +1,24 @@
+{
+  "commit": "4a71cee6e0426bf8a92e6cf0e0bae4af9aa9ee13",
+  "repo_url": "https://github.com/metadist/synaplan",
+  "date": "2026-11-03T16:05:04",
+  "languages": {
+    "PHP": 26533198,
+    "TypeScript": 4890896,
+    "Vue": 4411637,
+    "Shell": 663214,
+    "JavaScript": 552294,
+    "Go": 391532,
+    "CSS": 150696,
+    "Python": 69999,
+    "HTML": 61198,
+    "Makefile": 19615,
+    "Dockerfile": 15257,
+    "Lua": 10680,
+    "HCL": 7319,
+    "Twig": 6739,
+    "Smarty": 4695,
+    "Handlebars": 677
+  },
+  "size": 37789646
+}

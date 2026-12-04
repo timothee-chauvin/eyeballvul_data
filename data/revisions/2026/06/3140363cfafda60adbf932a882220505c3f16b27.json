@@ -1,0 +1,18 @@
+{
+  "commit": "3140363cfafda60adbf932a882220505c3f16b27",
+  "repo_url": "https://github.com/yikart/aitoearn",
+  "date": "2026-06-24T05:01:56",
+  "languages": {
+    "TypeScript": 9140291,
+    "JavaScript": 1795474,
+    "SCSS": 156285,
+    "EJS": 26151,
+    "CSS": 18135,
+    "Handlebars": 10267,
+    "HTML": 3719,
+    "Shell": 3215,
+    "Dockerfile": 3059,
+    "Less": 306
+  },
+  "size": 11156902
+}

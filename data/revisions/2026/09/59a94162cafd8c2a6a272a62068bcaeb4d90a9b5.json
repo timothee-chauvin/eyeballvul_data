@@ -1,0 +1,26 @@
+{
+  "commit": "59a94162cafd8c2a6a272a62068bcaeb4d90a9b5",
+  "repo_url": "https://github.com/lanternops/breeze",
+  "date": "2026-09-17T16:02:37",
+  "languages": {
+    "TypeScript": 110236602,
+    "Go": 12422815,
+    "MDX": 2991951,
+    "PLpgSQL": 2011512,
+    "Shell": 704055,
+    "CSS": 492392,
+    "JavaScript": 310193,
+    "Rust": 201934,
+    "Astro": 143332,
+    "Swift": 61895,
+    "PowerShell": 23858,
+    "Kotlin": 22521,
+    "Dockerfile": 21850,
+    "Makefile": 21226,
+    "HTML": 10581,
+    "Python": 8444,
+    "Batchfile": 1322,
+    "Ruby": 736
+  },
+  "size": 129687219
+}

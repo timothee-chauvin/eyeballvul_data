@@ -1,0 +1,12 @@
+{
+  "commit": "8ec8432981ec5e88c0cfab3d3a1eed31cf0bb904",
+  "repo_url": "https://github.com/openairinterface/oai-cn5g-udr",
+  "date": "2026-09-22T11:15:13",
+  "languages": {
+    "C++": 1281288,
+    "Groovy": 42324,
+    "CMake": 16528,
+    "Shell": 7931
+  },
+  "size": 1348071
+}

@@ -1,0 +1,11 @@
+{
+  "commit": "2c33691a1b87dbe05190df69971c8053da32ac3f",
+  "repo_url": "https://github.com/pdm-project/pdm",
+  "date": "2026-11-06T03:36:49",
+  "languages": {
+    "Python": 1628436,
+    "Shell": 16972,
+    "PowerShell": 12332
+  },
+  "size": 1657740
+}

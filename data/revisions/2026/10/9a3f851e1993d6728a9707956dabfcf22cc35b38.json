@@ -1,0 +1,13 @@
+{
+  "commit": "9a3f851e1993d6728a9707956dabfcf22cc35b38",
+  "repo_url": "https://github.com/ossc-db/pg_hint_plan",
+  "date": "2026-10-14T05:28:36",
+  "languages": {
+    "C": 201264,
+    "PLpgSQL": 59610,
+    "Lex": 27518,
+    "Perl": 9170,
+    "Makefile": 2860
+  },
+  "size": 300422
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "8d23195faae77e3caf925965a68c5d5b962c81a9",
+  "repo_url": "https://github.com/twigpine/zero",
+  "date": "2026-11-17T06:56:00",
+  "languages": {
+    "Go": 16646761,
+    "JavaScript": 47685,
+    "Shell": 17633,
+    "PowerShell": 5822,
+    "Makefile": 3193,
+    "Ruby": 2419
+  },
+  "size": 16723513
+}

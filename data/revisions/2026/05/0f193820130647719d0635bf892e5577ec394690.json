@@ -1,0 +1,13 @@
+{
+  "commit": "0f193820130647719d0635bf892e5577ec394690",
+  "repo_url": "https://github.com/privasys/enclave-os-mini",
+  "date": "2026-05-19T23:02:21",
+  "languages": {
+    "Rust": 1094036,
+    "CMake": 20337,
+    "Python": 11323,
+    "Shell": 5856,
+    "C": 3173
+  },
+  "size": 1134725
+}

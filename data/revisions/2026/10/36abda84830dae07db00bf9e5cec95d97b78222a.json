@@ -1,0 +1,12 @@
+{
+  "commit": "36abda84830dae07db00bf9e5cec95d97b78222a",
+  "repo_url": "https://github.com/regclient/regclient",
+  "date": "2026-10-21T00:20:23",
+  "languages": {
+    "Go": 1792087,
+    "Shell": 13274,
+    "Makefile": 11756,
+    "Assembly": 600
+  },
+  "size": 1817717
+}

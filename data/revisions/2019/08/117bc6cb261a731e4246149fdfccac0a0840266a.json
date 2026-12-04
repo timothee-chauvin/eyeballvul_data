@@ -1,0 +1,12 @@
+{
+  "commit": "117bc6cb261a731e4246149fdfccac0a0840266a",
+  "repo_url": "https://github.com/marketplacekit/marketplacekit",
+  "date": "2019-08-13T14:43:44",
+  "languages": {
+    "PHP": 1339133,
+    "Twig": 287619,
+    "Blade": 157029,
+    "Vue": 565
+  },
+  "size": 1784346
+}

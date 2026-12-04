@@ -1,0 +1,13 @@
+{
+  "commit": "42fe4ccf8ea0204773bc13c590e6265866c348ce",
+  "repo_url": "https://github.com/saigontechnology/agentcrew",
+  "date": "2026-11-25T09:18:56",
+  "languages": {
+    "Python": 6198997,
+    "JavaScript": 95376,
+    "CSS": 11226,
+    "Dockerfile": 5011,
+    "HTML": 4063
+  },
+  "size": 6314673
+}

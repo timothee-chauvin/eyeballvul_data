@@ -1,0 +1,16 @@
+{
+  "commit": "346ba45dfd41f24f7582460caa56c9ef47dd9b4b",
+  "repo_url": "https://github.com/ebu/bmx",
+  "date": "2026-05-09T06:09:47",
+  "languages": {
+    "C++": 4327915,
+    "C": 291058,
+    "CMake": 221507,
+    "HTML": 7155,
+    "JavaScript": 5669,
+    "Shell": 2868,
+    "Dockerfile": 1569,
+    "CSS": 156
+  },
+  "size": 4857897
+}

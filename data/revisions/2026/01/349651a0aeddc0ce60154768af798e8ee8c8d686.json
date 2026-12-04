@@ -1,0 +1,29 @@
+{
+  "commit": "349651a0aeddc0ce60154768af798e8ee8c8d686",
+  "repo_url": "https://github.com/nasa/trick",
+  "date": "2026-01-23T19:41:39",
+  "languages": {
+    "C++": 6181261,
+    "Java": 2103057,
+    "Python": 1110603,
+    "C": 991641,
+    "Perl": 387875,
+    "Makefile": 251437,
+    "Roff": 113706,
+    "HTML": 76601,
+    "CMake": 75078,
+    "SWIG": 68257,
+    "JavaScript": 46594,
+    "Yacc": 26308,
+    "Shell": 25015,
+    "M4": 23116,
+    "Lex": 21227,
+    "Assembly": 9508,
+    "D": 4649,
+    "Haskell": 3754,
+    "CSS": 1598,
+    "QMake": 1395,
+    "Batchfile": 330
+  },
+  "size": 11523010
+}

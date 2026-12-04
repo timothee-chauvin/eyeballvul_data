@@ -1,0 +1,16 @@
+{
+  "commit": "4e60b23353286f654dbd0c6a24c50c7f25249323",
+  "repo_url": "https://github.com/tryzealot/zealot",
+  "date": "2026-07-25T13:10:39",
+  "languages": {
+    "Ruby": 521541,
+    "Slim": 172835,
+    "HTML": 71300,
+    "JavaScript": 39073,
+    "SCSS": 16590,
+    "Dockerfile": 4327,
+    "Procfile": 124,
+    "Shell": 27
+  },
+  "size": 825817
+}

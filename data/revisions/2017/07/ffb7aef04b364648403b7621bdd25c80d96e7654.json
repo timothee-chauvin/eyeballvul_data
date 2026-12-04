@@ -1,0 +1,17 @@
+{
+  "commit": "ffb7aef04b364648403b7621bdd25c80d96e7654",
+  "repo_url": "https://github.com/jodogne/orthancmirror",
+  "date": "2017-07-17T09:49:54",
+  "languages": {
+    "C++": 2620277,
+    "C": 256859,
+    "JavaScript": 112835,
+    "CMake": 109177,
+    "Python": 83292,
+    "HTML": 21301,
+    "Lua": 16502,
+    "CSS": 7525,
+    "Shell": 1214
+  },
+  "size": 3228982
+}

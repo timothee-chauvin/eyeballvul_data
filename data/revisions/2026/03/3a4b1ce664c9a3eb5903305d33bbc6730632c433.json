@@ -1,0 +1,14 @@
+{
+  "commit": "3a4b1ce664c9a3eb5903305d33bbc6730632c433",
+  "repo_url": "https://github.com/veriteknik/pluggedin-app",
+  "date": "2026-03-09T12:09:20",
+  "languages": {
+    "TypeScript": 6399282,
+    "JavaScript": 3611489,
+    "PLpgSQL": 31761,
+    "Shell": 17221,
+    "CSS": 5589,
+    "Dockerfile": 2080
+  },
+  "size": 10067422
+}

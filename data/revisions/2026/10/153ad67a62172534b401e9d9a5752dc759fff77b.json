@@ -1,0 +1,33 @@
+{
+  "commit": "153ad67a62172534b401e9d9a5752dc759fff77b",
+  "repo_url": "https://github.com/mediaarea/mediainfolib",
+  "date": "2026-10-06T06:32:05",
+  "languages": {
+    "C++": 13739266,
+    "Java": 118271,
+    "C#": 108285,
+    "C": 107834,
+    "M4": 91705,
+    "Shell": 55819,
+    "Python": 54732,
+    "Rust": 47195,
+    "CMake": 36592,
+    "QMake": 29448,
+    "Makefile": 24880,
+    "Visual Basic .NET": 24066,
+    "Batchfile": 23148,
+    "PowerShell": 21118,
+    "NSIS": 19166,
+    "Visual Basic 6.0": 13855,
+    "Pascal": 13620,
+    "PureBasic": 13384,
+    "HTML": 12031,
+    "ASP.NET": 7723,
+    "VBA": 6262,
+    "AutoIt": 5982,
+    "JavaScript": 5140,
+    "Kotlin": 4606,
+    "VBScript": 2771
+  },
+  "size": 14586899
+}

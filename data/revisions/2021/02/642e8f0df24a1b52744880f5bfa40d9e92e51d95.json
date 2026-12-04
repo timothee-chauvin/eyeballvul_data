@@ -1,0 +1,14 @@
+{
+  "commit": "642e8f0df24a1b52744880f5bfa40d9e92e51d95",
+  "repo_url": "https://github.com/wonderunit/storyboarder",
+  "date": "2021-02-16T21:43:04",
+  "languages": {
+    "JavaScript": 2960850,
+    "CSS": 129076,
+    "HTML": 85801,
+    "SCSS": 3792,
+    "GLSL": 871,
+    "Shell": 855
+  },
+  "size": 3181245
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "3307c3e033ef3489705dfa5075553b5452baa7d9",
+  "repo_url": "https://github.com/nanocoai/nanoclaw",
+  "date": "2026-11-20T16:33:44",
+  "languages": {
+    "TypeScript": 8691402,
+    "Shell": 175811,
+    "JavaScript": 164778,
+    "Go": 56750,
+    "CSS": 18475,
+    "Dockerfile": 9205,
+    "Swift": 5262,
+    "Python": 5244,
+    "Rust": 2336,
+    "HTML": 1921
+  },
+  "size": 9131184
+}

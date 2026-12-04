@@ -1,0 +1,13 @@
+{
+  "commit": "d4bbbc33d367f8f5226b013fa622abef48da51c0",
+  "repo_url": "https://github.com/opendatalab/labelu",
+  "date": "2026-06-08T03:57:51",
+  "languages": {
+    "Python": 527494,
+    "JavaScript": 3627,
+    "Dockerfile": 1866,
+    "Shell": 1848,
+    "Mako": 510
+  },
+  "size": 535345
+}

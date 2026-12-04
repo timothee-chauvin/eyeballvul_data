@@ -1,0 +1,11 @@
+{
+  "commit": "4cf6891f25c7373d84f1606e525ba6cce938e64b",
+  "repo_url": "https://github.com/joinly-ai/joinly",
+  "date": "2025-08-07T23:22:12",
+  "languages": {
+    "Python": 252877,
+    "Dockerfile": 2922,
+    "Shell": 434
+  },
+  "size": 256233
+}

@@ -1,0 +1,25 @@
+{
+  "commit": "16059fa93d834242a0aaed9bb54952d76b143fac",
+  "repo_url": "https://github.com/khronosgroup/ktx-software",
+  "date": "2026-08-17T07:14:21",
+  "languages": {
+    "C++": 4945546,
+    "C": 3801519,
+    "JavaScript": 360385,
+    "CMake": 254985,
+    "Java": 174910,
+    "Python": 145915,
+    "Shell": 74162,
+    "HTML": 25342,
+    "PowerShell": 18077,
+    "GLSL": 16947,
+    "Awk": 15039,
+    "Rich Text Format": 4237,
+    "Ruby": 4209,
+    "Objective-C++": 1913,
+    "Batchfile": 857,
+    "Makefile": 725,
+    "CSS": 174
+  },
+  "size": 9844942
+}

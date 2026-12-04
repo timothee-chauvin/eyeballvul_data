@@ -1,0 +1,17 @@
+{
+  "commit": "1b4d4a779b257079ba5dbd44f83b1cbd4dcd3693",
+  "repo_url": "https://github.com/schmollerlab/cell_acdc",
+  "date": "2026-11-10T16:44:34",
+  "languages": {
+    "Python": 51011796,
+    "Jupyter Notebook": 1530029,
+    "Cython": 27205,
+    "TeX": 24731,
+    "ImageJ Macro": 20390,
+    "Batchfile": 765,
+    "Makefile": 665,
+    "HTML": 472,
+    "CSS": 320
+  },
+  "size": 52616373
+}

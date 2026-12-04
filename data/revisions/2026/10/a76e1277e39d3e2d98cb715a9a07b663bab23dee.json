@@ -1,0 +1,15 @@
+{
+  "commit": "a76e1277e39d3e2d98cb715a9a07b663bab23dee",
+  "repo_url": "https://github.com/cmintey/wishlist",
+  "date": "2026-10-23T19:44:34",
+  "languages": {
+    "TypeScript": 390895,
+    "Svelte": 317252,
+    "CSS": 24087,
+    "HTML": 16013,
+    "Dockerfile": 2650,
+    "JavaScript": 2590,
+    "Shell": 365
+  },
+  "size": 753852
+}

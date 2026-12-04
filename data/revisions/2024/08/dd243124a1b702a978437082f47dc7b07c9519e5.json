@@ -1,0 +1,14 @@
+{
+  "commit": "dd243124a1b702a978437082f47dc7b07c9519e5",
+  "repo_url": "https://gitlab.com/sstp-project/sstp-client",
+  "date": "2024-08-02T16:38:07",
+  "languages": {
+    "C": 316539,
+    "M4": 21943,
+    "Roff": 5452,
+    "Makefile": 3961,
+    "Tcl": 1281,
+    "Shell": 488
+  },
+  "size": 349664
+}

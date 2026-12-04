@@ -1,0 +1,14 @@
+{
+  "commit": "9b81ff1009d547af2f9fd9063e190df6aac916ed",
+  "repo_url": "https://github.com/openairinterface/oai-cn5g-nrf",
+  "date": "2026-04-10T11:53:53",
+  "languages": {
+    "C++": 398140,
+    "Groovy": 26531,
+    "CMake": 17977,
+    "Shell": 10095,
+    "Python": 5307,
+    "C": 1155
+  },
+  "size": 459205
+}

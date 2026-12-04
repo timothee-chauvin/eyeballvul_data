@@ -1,0 +1,14 @@
+{
+  "commit": "8c66a2a35865ea872102588a1725cb45a2df757b",
+  "repo_url": "https://github.com/badchoice/handesk",
+  "date": "2019-12-23T08:53:43",
+  "languages": {
+    "PHP": 942640,
+    "Blade": 98210,
+    "Less": 21326,
+    "Shell": 2252,
+    "Dockerfile": 1517,
+    "Vue": 563
+  },
+  "size": 1066508
+}

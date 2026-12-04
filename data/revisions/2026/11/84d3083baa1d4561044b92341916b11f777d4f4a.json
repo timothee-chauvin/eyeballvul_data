@@ -1,0 +1,13 @@
+{
+  "commit": "84d3083baa1d4561044b92341916b11f777d4f4a",
+  "repo_url": "https://github.com/streetwriters/notesnook-sync-server",
+  "date": "2026-11-08T12:52:05",
+  "languages": {
+    "C#": 1083649,
+    "HTML": 151130,
+    "TypeScript": 20339,
+    "Dockerfile": 5084,
+    "Shell": 733
+  },
+  "size": 1260935
+}

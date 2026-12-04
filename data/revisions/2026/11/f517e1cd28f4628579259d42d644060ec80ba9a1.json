@@ -1,0 +1,17 @@
+{
+  "commit": "f517e1cd28f4628579259d42d644060ec80ba9a1",
+  "repo_url": "https://github.com/anil-matcha/suparagent",
+  "date": "2026-11-02T11:14:41",
+  "languages": {
+    "Python": 4819150,
+    "TypeScript": 1268207,
+    "JavaScript": 474228,
+    "Shell": 16492,
+    "Dockerfile": 5980,
+    "CSS": 5638,
+    "Mako": 704,
+    "HTML": 574,
+    "Batchfile": 70
+  },
+  "size": 6591043
+}

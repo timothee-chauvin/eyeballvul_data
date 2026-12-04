@@ -1,0 +1,12 @@
+{
+  "commit": "ae03f3702678b76a2500746e1a5a7ccd1d7f6302",
+  "repo_url": "https://github.com/lexiforest/curl_cffi",
+  "date": "2026-10-26T00:51:54",
+  "languages": {
+    "Python": 965418,
+    "C": 5961,
+    "Makefile": 2189,
+    "Shell": 923
+  },
+  "size": 974491
+}

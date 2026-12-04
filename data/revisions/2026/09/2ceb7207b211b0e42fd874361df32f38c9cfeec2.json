@@ -1,0 +1,18 @@
+{
+  "commit": "2ceb7207b211b0e42fd874361df32f38c9cfeec2",
+  "repo_url": "https://github.com/starlink/ast",
+  "date": "2026-09-22T18:35:51",
+  "languages": {
+    "C": 22632755,
+    "Fortran": 1052438,
+    "TeX": 892250,
+    "CMake": 125211,
+    "Shell": 77115,
+    "Makefile": 69894,
+    "Python": 40842,
+    "M4": 29357,
+    "Perl": 22773,
+    "Awk": 2374
+  },
+  "size": 24945009
+}

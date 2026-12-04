@@ -1,0 +1,14 @@
+{
+  "commit": "a9eba5f9062afbf639829b4992e90a986924f519",
+  "repo_url": "https://github.com/mayday-wpf/snow-cli",
+  "date": "2026-11-02T11:18:18",
+  "languages": {
+    "TypeScript": 6015268,
+    "JavaScript": 228620,
+    "Kotlin": 212904,
+    "Rust": 34562,
+    "CSS": 24371,
+    "HTML": 6860
+  },
+  "size": 6522585
+}

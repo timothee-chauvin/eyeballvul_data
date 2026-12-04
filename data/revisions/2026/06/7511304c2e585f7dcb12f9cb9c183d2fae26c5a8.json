@@ -1,0 +1,23 @@
+{
+  "commit": "7511304c2e585f7dcb12f9cb9c183d2fae26c5a8",
+  "repo_url": "https://github.com/samsung/credsweeper",
+  "date": "2026-06-29T07:48:11",
+  "languages": {
+    "Python": 1302430,
+    "HTML": 35378,
+    "Shell": 13869,
+    "Java": 4308,
+    "Rich Text Format": 3044,
+    "Go": 1601,
+    "Roff": 1270,
+    "Haskell": 987,
+    "JavaScript": 853,
+    "eC": 241,
+    "C": 199,
+    "Groovy": 188,
+    "Ruby": 169,
+    "PHP": 153,
+    "HCL": 28
+  },
+  "size": 1364718
+}

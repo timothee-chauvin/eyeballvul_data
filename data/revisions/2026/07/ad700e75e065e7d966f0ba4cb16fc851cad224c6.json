@@ -1,0 +1,15 @@
+{
+  "commit": "ad700e75e065e7d966f0ba4cb16fc851cad224c6",
+  "repo_url": "https://github.com/tinyauthapp/tinyauth",
+  "date": "2026-07-30T16:36:24",
+  "languages": {
+    "Go": 535780,
+    "TypeScript": 105129,
+    "CSS": 5104,
+    "Makefile": 2837,
+    "Dockerfile": 1750,
+    "JavaScript": 885,
+    "HTML": 879
+  },
+  "size": 652364
+}

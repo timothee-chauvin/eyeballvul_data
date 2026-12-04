@@ -1,0 +1,16 @@
+{
+  "commit": "edb76b0e867790132c2e51f3f34027b950463086",
+  "repo_url": "https://github.com/browserbase/stagehand",
+  "date": "2026-10-29T18:59:02",
+  "languages": {
+    "TypeScript": 7662526,
+    "MDX": 1573963,
+    "Python": 929482,
+    "JavaScript": 47255,
+    "Mermaid": 11089,
+    "HTML": 5804,
+    "Just": 4069,
+    "Dockerfile": 299
+  },
+  "size": 10234487
+}

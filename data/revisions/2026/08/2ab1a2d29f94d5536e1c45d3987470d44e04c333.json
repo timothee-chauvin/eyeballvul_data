@@ -1,0 +1,16 @@
+{
+  "commit": "2ab1a2d29f94d5536e1c45d3987470d44e04c333",
+  "repo_url": "https://github.com/cshum/imagor-studio",
+  "date": "2026-08-02T18:00:48",
+  "languages": {
+    "TypeScript": 2775858,
+    "Go": 1584422,
+    "Makefile": 14149,
+    "CSS": 7072,
+    "JavaScript": 4656,
+    "Dockerfile": 3150,
+    "Shell": 752,
+    "HTML": 450
+  },
+  "size": 4390509
+}

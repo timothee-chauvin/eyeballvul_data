@@ -1,0 +1,15 @@
+{
+  "commit": "27cd1392f58f5b4597ea5141104aa6cdcb30a351",
+  "repo_url": "https://github.com/graygnuorg/pound",
+  "date": "2026-05-26T11:12:37",
+  "languages": {
+    "C": 886859,
+    "Perl": 86206,
+    "M4": 40341,
+    "Emacs Lisp": 16254,
+    "Makefile": 7625,
+    "BitBake": 897,
+    "Shell": 884
+  },
+  "size": 1039066
+}

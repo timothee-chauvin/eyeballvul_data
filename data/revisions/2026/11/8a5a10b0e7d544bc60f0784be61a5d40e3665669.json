@@ -1,0 +1,19 @@
+{
+  "commit": "8a5a10b0e7d544bc60f0784be61a5d40e3665669",
+  "repo_url": "https://github.com/nextlevelbuilder/goclaw",
+  "date": "2026-11-05T22:17:36",
+  "languages": {
+    "Go": 18360904,
+    "TypeScript": 4683665,
+    "Python": 312126,
+    "HTML": 57538,
+    "JavaScript": 42852,
+    "PLpgSQL": 40402,
+    "Shell": 38734,
+    "CSS": 19081,
+    "Dockerfile": 8850,
+    "Makefile": 5538,
+    "PowerShell": 3321
+  },
+  "size": 23573011
+}

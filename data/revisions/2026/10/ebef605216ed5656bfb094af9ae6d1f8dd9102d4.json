@@ -1,0 +1,18 @@
+{
+  "commit": "ebef605216ed5656bfb094af9ae6d1f8dd9102d4",
+  "repo_url": "https://github.com/edbrowse/edbrowse",
+  "date": "2026-10-16T17:00:21",
+  "languages": {
+    "C": 1573856,
+    "JavaScript": 1163971,
+    "HTML": 264987,
+    "Perl": 238995,
+    "CSS": 54279,
+    "eC": 40830,
+    "Shell": 17497,
+    "Makefile": 6979,
+    "C++": 3762,
+    "Python": 1345
+  },
+  "size": 3366501
+}

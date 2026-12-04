@@ -1,0 +1,16 @@
+{
+  "commit": "007bd8579298d7dc3ff2a43c378e27a284902f22",
+  "repo_url": "https://github.com/massgen/massgen",
+  "date": "2026-06-12T17:54:24",
+  "languages": {
+    "Python": 16855177,
+    "TypeScript": 1530411,
+    "HTML": 483121,
+    "Shell": 48267,
+    "CSS": 25373,
+    "Dockerfile": 8896,
+    "JavaScript": 7190,
+    "Makefile": 4226
+  },
+  "size": 18962661
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "007b92a220a55390ccd6e1e2c9ccdfd2c6f197f7",
+  "repo_url": "https://github.com/micronaut-projects/micronaut-core",
+  "date": "2026-11-11T14:26:10",
+  "languages": {
+    "Java": 14610121,
+    "Groovy": 8474476,
+    "Kotlin": 2531544,
+    "HTML": 143,
+    "Shell": 14
+  },
+  "size": 25616298
+}

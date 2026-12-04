@@ -1,0 +1,14 @@
+{
+  "commit": "589d4889eca4b9b5ead53e78fb0c16d0ecc44dff",
+  "repo_url": "https://github.com/adventdevinc/kudu",
+  "date": "2026-07-27T10:40:12",
+  "languages": {
+    "TypeScript": 3416700,
+    "JavaScript": 50344,
+    "Shell": 12590,
+    "CSS": 11774,
+    "PowerShell": 1314,
+    "HTML": 612
+  },
+  "size": 3493334
+}

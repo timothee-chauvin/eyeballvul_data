@@ -1,0 +1,21 @@
+{
+  "commit": "9bc3cfa07aab98852de432fa24079f4b4b6b7eed",
+  "repo_url": "https://github.com/bacnet-stack/bacnet-stack",
+  "date": "2026-07-13T13:47:22",
+  "languages": {
+    "C": 14173776,
+    "CMake": 369013,
+    "Makefile": 194326,
+    "Python": 72937,
+    "Perl": 33968,
+    "Shell": 27240,
+    "Assembly": 19081,
+    "C++": 18265,
+    "Lua": 11643,
+    "HTML": 4820,
+    "Batchfile": 3456,
+    "Dockerfile": 1666,
+    "GDB": 535
+  },
+  "size": 14930726
+}

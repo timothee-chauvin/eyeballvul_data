@@ -1,0 +1,15 @@
+{
+  "commit": "a8a597ae80f531fdceb3c38771c0b9333fe8b4e8",
+  "repo_url": "https://github.com/synzen/monitorss",
+  "date": "2026-10-24T22:04:01",
+  "languages": {
+    "TypeScript": 9416404,
+    "HTML": 69078,
+    "JavaScript": 49433,
+    "CSS": 27509,
+    "Dockerfile": 5854,
+    "Shell": 2985,
+    "PowerShell": 47
+  },
+  "size": 9571310
+}

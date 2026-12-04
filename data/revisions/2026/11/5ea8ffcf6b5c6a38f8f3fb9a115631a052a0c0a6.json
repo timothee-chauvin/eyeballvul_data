@@ -1,0 +1,15 @@
+{
+  "commit": "5ea8ffcf6b5c6a38f8f3fb9a115631a052a0c0a6",
+  "repo_url": "https://github.com/letta-ai/letta-code",
+  "date": "2026-11-26T06:44:15",
+  "languages": {
+    "TypeScript": 15464848,
+    "JavaScript": 189082,
+    "Nix": 153620,
+    "Python": 66700,
+    "MDX": 45579,
+    "Shell": 7523,
+    "Dockerfile": 1057
+  },
+  "size": 15928409
+}

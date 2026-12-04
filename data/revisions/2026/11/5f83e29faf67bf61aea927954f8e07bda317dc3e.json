@@ -1,0 +1,16 @@
+{
+  "commit": "5f83e29faf67bf61aea927954f8e07bda317dc3e",
+  "repo_url": "https://gitlab.com/flightgear/simgear",
+  "date": "2026-11-14T15:49:46",
+  "languages": {
+    "C++": 6477496,
+    "C": 996901,
+    "CMake": 122301,
+    "Nasal": 24707,
+    "Vim Script": 4344,
+    "Emacs Lisp": 3250,
+    "Objective-C++": 980,
+    "PowerShell": 358
+  },
+  "size": 7630337
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "33e3a873ac1788afeb16ba27339ffb24afe1cb54",
+  "repo_url": "https://github.com/skierpage/catdoc",
+  "date": "2025-07-09T08:44:54",
+  "languages": {
+    "C": 136377,
+    "Shell": 12586,
+    "Makefile": 9430,
+    "Tcl": 9133,
+    "PLSQL": 240
+  },
+  "size": 167766
+}

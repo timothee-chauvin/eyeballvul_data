@@ -1,0 +1,11 @@
+{
+  "commit": "e2c15f5d6b4971770caf1f80a99c48d530e50ab4",
+  "repo_url": "https://github.com/hyperspy/hyperspy",
+  "date": "2015-04-07T20:33:41",
+  "languages": {
+    "Python": 1955711,
+    "Jupyter Notebook": 93120,
+    "Batchfile": 244
+  },
+  "size": 2049075
+}

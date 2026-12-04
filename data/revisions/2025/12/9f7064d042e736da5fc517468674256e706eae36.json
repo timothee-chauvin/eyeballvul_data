@@ -1,0 +1,17 @@
+{
+  "commit": "9f7064d042e736da5fc517468674256e706eae36",
+  "repo_url": "https://github.com/jarun/buku",
+  "date": "2025-12-07T15:02:42",
+  "languages": {
+    "Python": 507269,
+    "Roff": 34629,
+    "HTML": 33303,
+    "Shell": 6373,
+    "JavaScript": 4661,
+    "CSS": 2907,
+    "Dockerfile": 680,
+    "Makefile": 508,
+    "Batchfile": 63
+  },
+  "size": 590393
+}

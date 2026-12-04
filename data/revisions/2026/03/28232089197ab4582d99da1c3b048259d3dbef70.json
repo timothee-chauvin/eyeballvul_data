@@ -1,0 +1,14 @@
+{
+  "commit": "28232089197ab4582d99da1c3b048259d3dbef70",
+  "repo_url": "https://github.com/bgp/bgpq4",
+  "date": "2026-03-15T16:38:12",
+  "languages": {
+    "C": 209278,
+    "Roff": 11961,
+    "Shell": 5414,
+    "M4": 3415,
+    "Makefile": 1295,
+    "C++": 333
+  },
+  "size": 231696
+}

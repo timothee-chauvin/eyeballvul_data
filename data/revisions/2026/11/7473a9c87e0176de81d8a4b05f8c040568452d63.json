@@ -1,0 +1,12 @@
+{
+  "commit": "7473a9c87e0176de81d8a4b05f8c040568452d63",
+  "repo_url": "https://github.com/isaacs/node-glob",
+  "date": "2026-11-11T18:11:27",
+  "languages": {
+    "TypeScript": 148496,
+    "JavaScript": 19848,
+    "Shell": 11303,
+    "Dockerfile": 719
+  },
+  "size": 180366
+}

@@ -1,0 +1,20 @@
+{
+  "commit": "b9c4b2f23e56ef11fbdbd28603c871d1b0fc9deb",
+  "repo_url": "https://github.com/orchardcms/orchardcore",
+  "date": "2026-07-09T23:39:29",
+  "languages": {
+    "C#": 10760409,
+    "HTML": 2042103,
+    "JavaScript": 1748276,
+    "CSS": 1474334,
+    "SCSS": 240230,
+    "TypeScript": 99663,
+    "Pug": 56076,
+    "Liquid": 45510,
+    "PowerShell": 5456,
+    "Shell": 4838,
+    "Dockerfile": 873,
+    "Batchfile": 176
+  },
+  "size": 16477944
+}

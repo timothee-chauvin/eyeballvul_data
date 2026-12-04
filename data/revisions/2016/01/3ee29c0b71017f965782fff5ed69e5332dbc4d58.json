@@ -1,0 +1,21 @@
+{
+  "commit": "3ee29c0b71017f965782fff5ed69e5332dbc4d58",
+  "repo_url": "https://github.com/alinto/sogo",
+  "date": "2016-01-25T16:19:20",
+  "languages": {
+    "Objective-C": 5192915,
+    "JavaScript": 650807,
+    "Java": 453705,
+    "Python": 284200,
+    "CSS": 173559,
+    "Rich Text Format": 55938,
+    "Makefile": 54892,
+    "C": 52198,
+    "HTML": 50694,
+    "Shell": 41800,
+    "Perl": 39163,
+    "PHP": 3047,
+    "PLSQL": 1055
+  },
+  "size": 7053973
+}

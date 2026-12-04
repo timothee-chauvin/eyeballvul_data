@@ -1,0 +1,17 @@
+{
+  "commit": "5f1430ebbec30747efe0d0e5e041fb7be36d782e",
+  "repo_url": "https://github.com/openhands/software-agent-sdk",
+  "date": "2026-11-25T12:05:56",
+  "languages": {
+    "Python": 18425472,
+    "TypeScript": 1790835,
+    "JavaScript": 113337,
+    "Dockerfile": 41020,
+    "HTML": 40449,
+    "CSS": 32556,
+    "Shell": 18418,
+    "Makefile": 4523,
+    "Jinja": 2715
+  },
+  "size": 20469325
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "40ae3815b60dc368872ef7a181fdad26b9b3df8c",
+  "repo_url": "https://github.com/kd2org/opodsync",
+  "date": "2026-09-11T23:28:53",
+  "languages": {
+    "PHP": 123187,
+    "Smarty": 9948,
+    "CSS": 5625,
+    "JavaScript": 4482,
+    "Shell": 1350,
+    "Makefile": 75
+  },
+  "size": 144667
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "cbf218a1da2b5961cf187f4cbfa2da4a1c5cc6ba",
+  "repo_url": "https://github.com/jobovy/galpy",
+  "date": "2026-12-01T14:49:54",
+  "languages": {
+    "Python": 8087661,
+    "C": 976466,
+    "C++": 179529,
+    "Shell": 3647,
+    "Batchfile": 479,
+    "Makefile": 423
+  },
+  "size": 9248205
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "2575a2a569a38814daef89a83051f9e300574409",
+  "repo_url": "https://gitlab.com/hermine-project/hermine",
+  "date": "2026-10-29T11:24:26",
+  "languages": {
+    "Python": 833687,
+    "HTML": 248464,
+    "SCSS": 17973,
+    "JavaScript": 3002,
+    "CSS": 2113,
+    "Dockerfile": 2061,
+    "Shell": 606
+  },
+  "size": 1107906
+}

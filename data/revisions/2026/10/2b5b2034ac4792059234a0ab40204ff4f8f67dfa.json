@@ -1,0 +1,14 @@
+{
+  "commit": "2b5b2034ac4792059234a0ab40204ff4f8f67dfa",
+  "repo_url": "https://github.com/typemill/typemill",
+  "date": "2026-10-23T11:38:07",
+  "languages": {
+    "JavaScript": 995201,
+    "PHP": 769939,
+    "Twig": 119617,
+    "CSS": 72692,
+    "Dockerfile": 1990,
+    "Shell": 1125
+  },
+  "size": 1960564
+}

@@ -1,0 +1,16 @@
+{
+  "commit": "fa9cc9ddea5fa714641cc24b5904b69512f7e218",
+  "repo_url": "https://github.com/fraunhoferhhi/vvdec",
+  "date": "2026-11-20T13:00:02",
+  "languages": {
+    "C++": 4226852,
+    "CMake": 73470,
+    "C": 30820,
+    "Makefile": 11325,
+    "JavaScript": 7922,
+    "Dockerfile": 3805,
+    "Python": 2694,
+    "HTML": 1064
+  },
+  "size": 4357952
+}

@@ -1,0 +1,19 @@
+{
+  "commit": "b1a45c4cb2b4625983a2f936e7e495f43f73e318",
+  "repo_url": "https://github.com/engigu/baihu-panel",
+  "date": "2026-11-04T16:01:52",
+  "languages": {
+    "Go": 1840459,
+    "Vue": 1540161,
+    "TypeScript": 128523,
+    "Shell": 31915,
+    "JavaScript": 26227,
+    "Inno Setup": 24870,
+    "Python": 19100,
+    "CSS": 18483,
+    "Makefile": 9906,
+    "Dockerfile": 4736,
+    "HTML": 1498
+  },
+  "size": 3645878
+}

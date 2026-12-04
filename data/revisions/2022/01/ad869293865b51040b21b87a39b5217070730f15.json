@@ -1,0 +1,17 @@
+{
+  "commit": "ad869293865b51040b21b87a39b5217070730f15",
+  "repo_url": "https://github.com/armatiek/xslweb",
+  "date": "2022-01-11T10:53:59",
+  "languages": {
+    "JavaScript": 2446469,
+    "Java": 1177029,
+    "HTML": 578710,
+    "XSLT": 473681,
+    "CSS": 163572,
+    "XQuery": 94678,
+    "Dockerfile": 1582,
+    "Shell": 443,
+    "Batchfile": 37
+  },
+  "size": 4936201
+}

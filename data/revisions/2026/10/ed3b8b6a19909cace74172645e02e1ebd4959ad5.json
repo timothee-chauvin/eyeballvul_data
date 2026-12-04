@@ -1,0 +1,14 @@
+{
+  "commit": "ed3b8b6a19909cace74172645e02e1ebd4959ad5",
+  "repo_url": "https://github.com/argoproj-labs/argocd-image-updater",
+  "date": "2026-10-22T00:20:19",
+  "languages": {
+    "Go": 2389344,
+    "Shell": 29361,
+    "Makefile": 26009,
+    "HCL": 5530,
+    "Dockerfile": 2892,
+    "Procfile": 225
+  },
+  "size": 2453361
+}

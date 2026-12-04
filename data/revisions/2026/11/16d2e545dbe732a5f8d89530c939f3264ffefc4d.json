@@ -1,0 +1,24 @@
+{
+  "commit": "16d2e545dbe732a5f8d89530c939f3264ffefc4d",
+  "repo_url": "https://github.com/wrensecurity/wrenam",
+  "date": "2026-11-22T10:25:32",
+  "languages": {
+    "Java": 82394534,
+    "JavaScript": 1761515,
+    "CSS": 983265,
+    "HTML": 494561,
+    "C#": 376107,
+    "C": 149088,
+    "Less": 65680,
+    "Shell": 52140,
+    "ASP.NET": 49465,
+    "XSLT": 33871,
+    "Perl": 28015,
+    "Batchfile": 26196,
+    "FreeMarker": 22702,
+    "Groovy": 11144,
+    "Dockerfile": 2470,
+    "Makefile": 727
+  },
+  "size": 86451480
+}

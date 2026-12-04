@@ -1,0 +1,11 @@
+{
+  "commit": "61dfc177ab7a13444dc94161b6874de98b4ac56f",
+  "repo_url": "https://github.com/guimatheus92/mcp-video-analyzer",
+  "date": "2026-08-19T20:14:59",
+  "languages": {
+    "TypeScript": 641975,
+    "Dockerfile": 1804,
+    "JavaScript": 1616
+  },
+  "size": 645395
+}

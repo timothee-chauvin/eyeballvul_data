@@ -1,0 +1,21 @@
+{
+  "commit": "dbc128e1b2c78a08387b8325680e7876dd9137f8",
+  "repo_url": "https://github.com/clidey/whodb",
+  "date": "2026-09-18T20:52:28",
+  "languages": {
+    "Go": 6198218,
+    "JavaScript": 3546402,
+    "TypeScript": 1795120,
+    "Python": 264895,
+    "Shell": 148437,
+    "Rust": 129710,
+    "Java": 123754,
+    "PLpgSQL": 24181,
+    "CSS": 14560,
+    "Dockerfile": 9332,
+    "Makefile": 6840,
+    "PowerShell": 4725,
+    "HTML": 3120
+  },
+  "size": 12269294
+}

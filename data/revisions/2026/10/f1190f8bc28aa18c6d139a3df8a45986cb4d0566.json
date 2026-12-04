@@ -1,0 +1,12 @@
+{
+  "commit": "f1190f8bc28aa18c6d139a3df8a45986cb4d0566",
+  "repo_url": "https://github.com/droidrun/mobilerun",
+  "date": "2026-10-27T08:40:31",
+  "languages": {
+    "Python": 1705844,
+    "Jinja": 32464,
+    "Dockerfile": 579,
+    "Shell": 513
+  },
+  "size": 1739400
+}

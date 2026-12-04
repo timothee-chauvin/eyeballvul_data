@@ -1,0 +1,16 @@
+{
+  "commit": "e6052c485529611758b61d1442ca26c187efd595",
+  "repo_url": "https://github.com/kanbn/kan",
+  "date": "2026-11-04T16:11:07",
+  "languages": {
+    "TypeScript": 2553507,
+    "MDX": 29012,
+    "JavaScript": 16510,
+    "PLpgSQL": 7470,
+    "Dockerfile": 4472,
+    "CSS": 1317,
+    "Handlebars": 1003,
+    "Shell": 603
+  },
+  "size": 2613894
+}

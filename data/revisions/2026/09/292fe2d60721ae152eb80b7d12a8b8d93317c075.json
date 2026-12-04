@@ -1,0 +1,15 @@
+{
+  "commit": "292fe2d60721ae152eb80b7d12a8b8d93317c075",
+  "repo_url": "https://github.com/alexta69/metube",
+  "date": "2026-09-23T18:01:15",
+  "languages": {
+    "Python": 529000,
+    "TypeScript": 137041,
+    "HTML": 58388,
+    "Sass": 5195,
+    "Dockerfile": 3877,
+    "Shell": 2850,
+    "JavaScript": 2328
+  },
+  "size": 738679
+}

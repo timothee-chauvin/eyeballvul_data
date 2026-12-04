@@ -1,0 +1,13 @@
+{
+  "commit": "2f6e2b5ff256862a081d9e74bed18a42ebf795e3",
+  "repo_url": "https://github.com/umami-software/umami",
+  "date": "2026-06-24T18:28:11",
+  "languages": {
+    "TypeScript": 1781957,
+    "JavaScript": 50445,
+    "CSS": 11653,
+    "Dockerfile": 2290,
+    "Shell": 244
+  },
+  "size": 1846589
+}

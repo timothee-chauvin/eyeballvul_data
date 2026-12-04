@@ -1,0 +1,15 @@
+{
+  "commit": "b531bc95ea9faedf68c5b3987f2744df0960384d",
+  "repo_url": "https://github.com/binwiederhier/ntfy",
+  "date": "2025-11-16T18:43:18",
+  "languages": {
+    "Go": 1292363,
+    "JavaScript": 618911,
+    "Makefile": 12387,
+    "Shell": 4774,
+    "HTML": 2475,
+    "CSS": 993,
+    "Dockerfile": 638
+  },
+  "size": 1932541
+}

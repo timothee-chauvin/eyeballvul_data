@@ -1,0 +1,13 @@
+{
+  "commit": "a11ee0317cab5c619df1cb5d0c4fc39d1b6e30b4",
+  "repo_url": "https://github.com/scisharp/botsharp",
+  "date": "2025-10-17T19:37:23",
+  "languages": {
+    "C#": 2576839,
+    "Liquid": 45789,
+    "Dockerfile": 3849,
+    "Python": 474,
+    "PowerShell": 324
+  },
+  "size": 2627275
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "550c46d266a2583883eccfe09b10c44f47e27d1b",
+  "repo_url": "https://github.com/sylphxai/anymd",
+  "date": "2026-08-03T02:07:05",
+  "languages": {
+    "TypeScript": 5340075,
+    "Rust": 1283640,
+    "Shell": 291117,
+    "JavaScript": 19732,
+    "Dockerfile": 1104
+  },
+  "size": 6935668
+}

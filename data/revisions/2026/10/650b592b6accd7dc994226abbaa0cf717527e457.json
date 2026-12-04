@@ -1,0 +1,15 @@
+{
+  "commit": "650b592b6accd7dc994226abbaa0cf717527e457",
+  "repo_url": "https://github.com/vstorm-co/pydantic-deepagents",
+  "date": "2026-10-06T10:47:34",
+  "languages": {
+    "Python": 3257042,
+    "JavaScript": 134208,
+    "CSS": 64892,
+    "HTML": 10365,
+    "Shell": 6387,
+    "Makefile": 3850,
+    "Dockerfile": 1495
+  },
+  "size": 3478239
+}

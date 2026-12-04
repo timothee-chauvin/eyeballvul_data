@@ -1,0 +1,15 @@
+{
+  "commit": "073d4b6bc249b19fa1cfce0d38c99b7202f73e55",
+  "repo_url": "https://github.com/maxplanck-ie/parkour2",
+  "date": "2026-10-05T08:30:17",
+  "languages": {
+    "Python": 1390777,
+    "Vue": 1036017,
+    "JavaScript": 262129,
+    "HTML": 75667,
+    "CSS": 41357,
+    "Makefile": 29598,
+    "Dockerfile": 8134
+  },
+  "size": 2843679
+}

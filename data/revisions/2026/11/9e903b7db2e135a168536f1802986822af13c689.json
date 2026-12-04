@@ -1,0 +1,17 @@
+{
+  "commit": "9e903b7db2e135a168536f1802986822af13c689",
+  "repo_url": "https://github.com/eole-nlp/eole",
+  "date": "2026-11-24T15:37:43",
+  "languages": {
+    "Python": 3538020,
+    "C++": 140627,
+    "Cuda": 125496,
+    "JavaScript": 121089,
+    "CSS": 46566,
+    "Shell": 45374,
+    "HTML": 44820,
+    "Dockerfile": 2737,
+    "C": 1631
+  },
+  "size": 4066360
+}

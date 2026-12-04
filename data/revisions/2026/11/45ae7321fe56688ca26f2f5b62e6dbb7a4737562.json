@@ -1,0 +1,12 @@
+{
+  "commit": "45ae7321fe56688ca26f2f5b62e6dbb7a4737562",
+  "repo_url": "https://github.com/traccar/traccar",
+  "date": "2026-11-01T14:54:46",
+  "languages": {
+    "Java": 5844673,
+    "Python": 29549,
+    "Shell": 11927,
+    "Inno Setup": 519
+  },
+  "size": 5886668
+}

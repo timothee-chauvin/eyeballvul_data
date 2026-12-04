@@ -1,0 +1,16 @@
+{
+  "commit": "e398702c5ca38b964846f3b7a833801dc9e5d0ae",
+  "repo_url": "https://github.com/veops/cmdb",
+  "date": "2026-07-25T10:03:46",
+  "languages": {
+    "Python": 3658421,
+    "HTML": 882561,
+    "JavaScript": 507197,
+    "Less": 295899,
+    "CSS": 62401,
+    "Shell": 3446,
+    "Makefile": 2548,
+    "Mako": 494
+  },
+  "size": 5412967
+}

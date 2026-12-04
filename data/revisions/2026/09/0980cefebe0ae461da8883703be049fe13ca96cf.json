@@ -1,0 +1,12 @@
+{
+  "commit": "0980cefebe0ae461da8883703be049fe13ca96cf",
+  "repo_url": "https://github.com/brianc/node-postgres",
+  "date": "2026-09-30T15:36:10",
+  "languages": {
+    "JavaScript": 557621,
+    "TypeScript": 122302,
+    "Dockerfile": 3206,
+    "Makefile": 3026
+  },
+  "size": 686155
+}

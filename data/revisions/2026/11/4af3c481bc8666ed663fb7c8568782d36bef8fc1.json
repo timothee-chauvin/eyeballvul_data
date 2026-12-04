@@ -1,0 +1,15 @@
+{
+  "commit": "4af3c481bc8666ed663fb7c8568782d36bef8fc1",
+  "repo_url": "https://github.com/mgeurts/genealogy",
+  "date": "2026-11-23T08:16:32",
+  "languages": {
+    "PHP": 1899501,
+    "Blade": 542830,
+    "Hack": 10747,
+    "CSS": 8953,
+    "Dockerfile": 3588,
+    "JavaScript": 794,
+    "Shell": 714
+  },
+  "size": 2467127
+}

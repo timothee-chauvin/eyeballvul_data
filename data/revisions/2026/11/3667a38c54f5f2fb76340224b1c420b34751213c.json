@@ -1,0 +1,11 @@
+{
+  "commit": "3667a38c54f5f2fb76340224b1c420b34751213c",
+  "repo_url": "https://github.com/tus/tusd",
+  "date": "2026-11-19T22:15:17",
+  "languages": {
+    "Go": 585970,
+    "Shell": 4724,
+    "Dockerfile": 1693
+  },
+  "size": 592387
+}

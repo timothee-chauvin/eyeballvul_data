@@ -1,0 +1,18 @@
+{
+  "commit": "624ae32a0eefd5ac3861091531e5b6c144d1cb32",
+  "repo_url": "https://github.com/signalapp/signal-android",
+  "date": "2025-09-06T04:02:21",
+  "languages": {
+    "Kotlin": 14290868,
+    "Java": 9612394,
+    "Handlebars": 21747,
+    "JavaScript": 12362,
+    "HTML": 4109,
+    "Python": 3199,
+    "CSS": 2532,
+    "Dockerfile": 1676,
+    "C++": 1020,
+    "Makefile": 446
+  },
+  "size": 23950353
+}

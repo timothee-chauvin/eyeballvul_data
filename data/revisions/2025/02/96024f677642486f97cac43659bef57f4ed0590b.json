@@ -1,0 +1,18 @@
+{
+  "commit": "96024f677642486f97cac43659bef57f4ed0590b",
+  "repo_url": "https://github.com/osgeo/libgeotiff",
+  "date": "2025-02-18T14:18:21",
+  "languages": {
+    "HTML": 934013,
+    "Rich Text Format": 505414,
+    "C": 408322,
+    "M4": 25086,
+    "CMake": 24351,
+    "CSS": 9755,
+    "Pawn": 7944,
+    "Makefile": 6317,
+    "Roff": 5947,
+    "Shell": 1647
+  },
+  "size": 1928796
+}
