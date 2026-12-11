@@ -1,0 +1,15 @@
+{
+  "commit": "bf2b710f4c962aed00c00529fd567a5f8a02fa5a",
+  "repo_url": "https://github.com/mqvpn/mqvpn",
+  "date": "2026-07-17T04:01:20",
+  "languages": {
+    "C": 2307678,
+    "Shell": 867266,
+    "Kotlin": 150212,
+    "Python": 92235,
+    "CMake": 44270,
+    "TypeScript": 11603,
+    "CSS": 119
+  },
+  "size": 3473383
+}

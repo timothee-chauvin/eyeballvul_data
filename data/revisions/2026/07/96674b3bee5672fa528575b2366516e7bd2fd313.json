@@ -1,0 +1,13 @@
+{
+  "commit": "96674b3bee5672fa528575b2366516e7bd2fd313",
+  "repo_url": "https://github.com/kwhorne/elyrasql",
+  "date": "2026-07-14T07:40:06",
+  "languages": {
+    "Rust": 1573112,
+    "Python": 19628,
+    "PHP": 10345,
+    "Shell": 1903,
+    "Dockerfile": 780
+  },
+  "size": 1605768
+}

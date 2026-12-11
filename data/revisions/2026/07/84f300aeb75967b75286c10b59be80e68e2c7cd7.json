@@ -1,0 +1,14 @@
+{
+  "commit": "84f300aeb75967b75286c10b59be80e68e2c7cd7",
+  "repo_url": "https://github.com/fromchat-messenger/backend",
+  "date": "2026-07-19T21:00:04",
+  "languages": {
+    "Python": 688288,
+    "Shell": 13167,
+    "CSS": 5947,
+    "Dockerfile": 3967,
+    "JavaScript": 3612,
+    "Mako": 704
+  },
+  "size": 715685
+}

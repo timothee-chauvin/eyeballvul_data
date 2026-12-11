@@ -1,0 +1,24 @@
+{
+  "commit": "484ee17cd8f3d174e08d4892f5d5edf288eb43b9",
+  "repo_url": "https://github.com/p7zip-project/p7zip",
+  "date": "2020-05-13T02:37:35",
+  "languages": {
+    "C++": 5565264,
+    "C": 3123218,
+    "HTML": 195910,
+    "Makefile": 78165,
+    "Python": 63316,
+    "CMake": 53494,
+    "Assembly": 30762,
+    "Prolog": 29361,
+    "Shell": 29056,
+    "CSS": 20944,
+    "Roff": 13544,
+    "Lua": 11970,
+    "QMake": 11023,
+    "Pawn": 1301,
+    "Logos": 1111,
+    "BitBake": 606
+  },
+  "size": 9229045
+}

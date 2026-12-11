@@ -1,0 +1,21 @@
+{
+  "commit": "05caacfde54a10957a1e9ef9614664d4aa57db39",
+  "repo_url": "https://github.com/nfs-ganesha/nfs-ganesha",
+  "date": "2026-12-05T00:03:08",
+  "languages": {
+    "C": 9130137,
+    "CMake": 386225,
+    "Python": 302846,
+    "Perl": 230078,
+    "RPC": 160877,
+    "C++": 153434,
+    "Shell": 85735,
+    "Lex": 21350,
+    "Yacc": 11947,
+    "Roff": 5257,
+    "Emacs Lisp": 1471,
+    "Awk": 654,
+    "Dockerfile": 453
+  },
+  "size": 10490464
+}

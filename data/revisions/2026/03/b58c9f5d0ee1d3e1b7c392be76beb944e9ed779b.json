@@ -1,0 +1,18 @@
+{
+  "commit": "b58c9f5d0ee1d3e1b7c392be76beb944e9ed779b",
+  "repo_url": "https://github.com/kochava-studios/witsy",
+  "date": "2026-03-04T23:37:36",
+  "languages": {
+    "TypeScript": 3935406,
+    "Vue": 1305739,
+    "CSS": 92107,
+    "JavaScript": 37194,
+    "Shell": 18632,
+    "HTML": 9018,
+    "Makefile": 4565,
+    "PowerShell": 3922,
+    "Batchfile": 930,
+    "Nix": 562
+  },
+  "size": 5408075
+}

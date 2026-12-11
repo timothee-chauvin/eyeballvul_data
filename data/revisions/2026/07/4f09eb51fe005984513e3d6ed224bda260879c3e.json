@@ -1,0 +1,15 @@
+{
+  "commit": "4f09eb51fe005984513e3d6ed224bda260879c3e",
+  "repo_url": "https://github.com/astercommunity/asterdrive",
+  "date": "2026-07-15T21:04:12",
+  "languages": {
+    "Rust": 7583148,
+    "TypeScript": 3413190,
+    "HTML": 28997,
+    "JavaScript": 12228,
+    "CSS": 11656,
+    "Dockerfile": 1983,
+    "Shell": 1166
+  },
+  "size": 11052368
+}

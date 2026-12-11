@@ -1,0 +1,18 @@
+{
+  "commit": "b9e9f97eb368ecdbf93fb57b11a5b9de53961b0b",
+  "repo_url": "https://github.com/repowise-dev/repowise",
+  "date": "2026-11-22T16:32:58",
+  "languages": {
+    "Python": 54377531,
+    "TypeScript": 11935830,
+    "Scheme": 201342,
+    "Jinja": 82563,
+    "JavaScript": 75843,
+    "CSS": 53123,
+    "Shell": 16760,
+    "Makefile": 4049,
+    "Dockerfile": 3833,
+    "Mako": 671
+  },
+  "size": 66751545
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "60f9dcc9011175c172b0432e36a078a93370ec40",
+  "repo_url": "https://github.com/sap/cloud-sdk-js",
+  "date": "2026-08-25T09:47:08",
+  "languages": {
+    "TypeScript": 3511688,
+    "JavaScript": 51402,
+    "CAP CDS": 4517,
+    "Dockerfile": 972
+  },
+  "size": 3568579
+}

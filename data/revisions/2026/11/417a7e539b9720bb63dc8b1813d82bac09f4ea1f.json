@@ -1,0 +1,14 @@
+{
+  "commit": "417a7e539b9720bb63dc8b1813d82bac09f4ea1f",
+  "repo_url": "https://github.com/eclipse-basyx/basyx-go-components",
+  "date": "2026-11-20T14:44:13",
+  "languages": {
+    "Go": 9744403,
+    "PLpgSQL": 83179,
+    "Python": 33534,
+    "Dockerfile": 24362,
+    "JavaScript": 8717,
+    "Shell": 6366
+  },
+  "size": 9900561
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "9540cb6c1d9f1e9351fcc4ded3afc249ffff22bc",
+  "repo_url": "https://github.com/bluenviron/mediamtx",
+  "date": "2026-10-25T10:58:54",
+  "languages": {
+    "Go": 2390537,
+    "JavaScript": 91898,
+    "HTML": 42697,
+    "Dockerfile": 8279,
+    "Makefile": 7806,
+    "C": 2501,
+    "Shell": 414
+  },
+  "size": 2544132
+}

@@ -1,0 +1,17 @@
+{
+  "commit": "013dd6e998f2a9eea80ff22483493d0326dc0eff",
+  "repo_url": "https://github.com/requarks/wiki",
+  "date": "2026-11-08T04:16:08",
+  "languages": {
+    "TypeScript": 3903798,
+    "Vue": 3576836,
+    "JavaScript": 1553357,
+    "SCSS": 227216,
+    "CSS": 41670,
+    "Shell": 11286,
+    "Smarty": 9896,
+    "Dockerfile": 8980,
+    "HTML": 7064
+  },
+  "size": 9340103
+}

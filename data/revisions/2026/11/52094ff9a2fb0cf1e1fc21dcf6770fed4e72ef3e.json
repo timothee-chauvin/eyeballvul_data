@@ -1,0 +1,11 @@
+{
+  "commit": "52094ff9a2fb0cf1e1fc21dcf6770fed4e72ef3e",
+  "repo_url": "https://github.com/openspout/openspout",
+  "date": "2026-11-26T15:03:06",
+  "languages": {
+    "PHP": 1237992,
+    "Makefile": 2026,
+    "Dockerfile": 476
+  },
+  "size": 1240494
+}

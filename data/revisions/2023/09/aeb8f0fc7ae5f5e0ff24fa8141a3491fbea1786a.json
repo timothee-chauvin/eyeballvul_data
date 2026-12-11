@@ -1,0 +1,17 @@
+{
+  "commit": "aeb8f0fc7ae5f5e0ff24fa8141a3491fbea1786a",
+  "repo_url": "https://github.com/rush86999/atom",
+  "date": "2023-09-24T17:26:41",
+  "languages": {
+    "TypeScript": 6108633,
+    "PLpgSQL": 48235,
+    "Dockerfile": 20270,
+    "JavaScript": 17781,
+    "CSS": 14861,
+    "SCSS": 9635,
+    "HTML": 2557,
+    "Shell": 1323,
+    "Python": 135
+  },
+  "size": 6223430
+}

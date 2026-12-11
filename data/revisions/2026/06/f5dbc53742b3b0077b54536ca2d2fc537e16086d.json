@@ -1,0 +1,14 @@
+{
+  "commit": "f5dbc53742b3b0077b54536ca2d2fc537e16086d",
+  "repo_url": "https://github.com/conda/menuinst",
+  "date": "2026-06-10T14:21:03",
+  "languages": {
+    "Python": 269568,
+    "C++": 7276,
+    "Swift": 5910,
+    "C": 4026,
+    "Xonsh": 902,
+    "Shell": 357
+  },
+  "size": 288039
+}

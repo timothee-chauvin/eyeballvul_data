@@ -1,0 +1,13 @@
+{
+  "commit": "c0fbdf8f086f538e02fc2d1ea01219b86b79e4cb",
+  "repo_url": "https://github.com/fantomas42/django-blog-zinnia",
+  "date": "2018-03-10T21:17:51",
+  "languages": {
+    "Python": 543479,
+    "JavaScript": 87448,
+    "HTML": 78415,
+    "SCSS": 24255,
+    "Makefile": 1774
+  },
+  "size": 735371
+}

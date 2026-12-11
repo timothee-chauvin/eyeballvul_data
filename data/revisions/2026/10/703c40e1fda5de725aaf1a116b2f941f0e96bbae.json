@@ -1,0 +1,20 @@
+{
+  "commit": "703c40e1fda5de725aaf1a116b2f941f0e96bbae",
+  "repo_url": "https://github.com/mx-space/core",
+  "date": "2026-10-23T15:25:11",
+  "languages": {
+    "TypeScript": 11674315,
+    "JavaScript": 371089,
+    "Swift": 332702,
+    "Rust": 118207,
+    "EJS": 58678,
+    "Shell": 36934,
+    "HTML": 14920,
+    "CSS": 11628,
+    "Python": 8974,
+    "PLpgSQL": 1795,
+    "Makefile": 1446,
+    "Dockerfile": 604
+  },
+  "size": 12631292
+}

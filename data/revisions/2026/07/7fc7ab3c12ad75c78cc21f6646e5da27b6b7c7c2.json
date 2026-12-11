@@ -1,0 +1,13 @@
+{
+  "commit": "7fc7ab3c12ad75c78cc21f6646e5da27b6b7c7c2",
+  "repo_url": "https://github.com/vshulcz/deja-vu",
+  "date": "2026-07-17T09:35:49",
+  "languages": {
+    "Go": 632310,
+    "Shell": 5779,
+    "JavaScript": 3406,
+    "Makefile": 567,
+    "Dockerfile": 490
+  },
+  "size": 642552
+}

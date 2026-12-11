@@ -1,0 +1,16 @@
+{
+  "commit": "757e822ca98c0d3c5fe2f43a15be5dc7165198f8",
+  "repo_url": "https://github.com/stormkit-io/stormkit-io",
+  "date": "2026-12-05T07:35:03",
+  "languages": {
+    "Go": 4404775,
+    "TypeScript": 1937694,
+    "JavaScript": 53667,
+    "Shell": 26862,
+    "CSS": 12051,
+    "Makefile": 10563,
+    "HTML": 1982,
+    "Procfile": 291
+  },
+  "size": 6447885
+}

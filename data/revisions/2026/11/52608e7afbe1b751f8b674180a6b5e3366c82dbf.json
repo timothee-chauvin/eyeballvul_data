@@ -1,0 +1,19 @@
+{
+  "commit": "52608e7afbe1b751f8b674180a6b5e3366c82dbf",
+  "repo_url": "https://github.com/shopex/oms",
+  "date": "2026-11-27T09:38:03",
+  "languages": {
+    "PHP": 45481749,
+    "HTML": 11540287,
+    "JavaScript": 1197573,
+    "CSS": 658138,
+    "Hack": 34584,
+    "Vue": 23576,
+    "Lua": 14744,
+    "Dockerfile": 2495,
+    "Smarty": 624,
+    "Shell": 325,
+    "Batchfile": 222
+  },
+  "size": 58954317
+}

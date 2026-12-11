@@ -1,0 +1,14 @@
+{
+  "commit": "06ac4ffd4d91c33dee0b5c74169635f165bebb4b",
+  "repo_url": "https://github.com/bitcart/bitcart",
+  "date": "2026-11-07T23:00:54",
+  "languages": {
+    "Python": 1435636,
+    "Rust": 71302,
+    "Just": 3266,
+    "Shell": 2630,
+    "Jinja": 2199,
+    "Mako": 548
+  },
+  "size": 1515581
+}

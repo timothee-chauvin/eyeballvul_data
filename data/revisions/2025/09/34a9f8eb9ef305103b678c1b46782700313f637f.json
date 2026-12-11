@@ -1,0 +1,17 @@
+{
+  "commit": "34a9f8eb9ef305103b678c1b46782700313f637f",
+  "repo_url": "https://github.com/moghtech/komodo",
+  "date": "2025-09-27T20:29:16",
+  "languages": {
+    "Rust": 2129643,
+    "TypeScript": 1468615,
+    "JavaScript": 63333,
+    "MDX": 17493,
+    "Dockerfile": 13888,
+    "Python": 6537,
+    "CSS": 4233,
+    "Shell": 1351,
+    "HTML": 782
+  },
+  "size": 3705875
+}

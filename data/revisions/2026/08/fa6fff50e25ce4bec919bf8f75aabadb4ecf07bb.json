@@ -1,0 +1,20 @@
+{
+  "commit": "fa6fff50e25ce4bec919bf8f75aabadb4ecf07bb",
+  "repo_url": "https://github.com/openl-tablets/openl-tablets",
+  "date": "2026-08-19T15:36:40",
+  "languages": {
+    "Java": 15793477,
+    "TypeScript": 3237311,
+    "JavaScript": 741781,
+    "HTML": 503595,
+    "Groovy": 301281,
+    "CSS": 72075,
+    "Shell": 14595,
+    "PowerShell": 14379,
+    "Dockerfile": 12041,
+    "PLSQL": 1968,
+    "Batchfile": 1421,
+    "TSQL": 974
+  },
+  "size": 20694898
+}

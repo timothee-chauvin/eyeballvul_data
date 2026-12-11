@@ -1,0 +1,24 @@
+{
+  "commit": "e8c028f7817e7792fa634215f1ae86d32b3c7541",
+  "repo_url": "https://github.com/drytrix/timetracker",
+  "date": "2026-11-25T09:17:17",
+  "languages": {
+    "Python": 11844930,
+    "HTML": 6110968,
+    "JavaScript": 1316775,
+    "Dart": 582292,
+    "Shell": 215163,
+    "CSS": 143771,
+    "Batchfile": 67481,
+    "PowerShell": 16666,
+    "Dockerfile": 7848,
+    "Makefile": 6416,
+    "PLpgSQL": 4207,
+    "Java": 2743,
+    "Objective-C": 2601,
+    "Ruby": 1353,
+    "Mako": 494,
+    "Kotlin": 127
+  },
+  "size": 20323835
+}

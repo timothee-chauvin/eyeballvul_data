@@ -1,0 +1,17 @@
+{
+  "commit": "4a7a6a8e7a78354b889002a4db118a8e2f2d6d79",
+  "repo_url": "https://github.com/postgresml/pgcat",
+  "date": "2024-08-30T13:30:16",
+  "languages": {
+    "Rust": 494804,
+    "Ruby": 112605,
+    "Python": 12916,
+    "Shell": 9967,
+    "CSS": 5379,
+    "Go": 3138,
+    "Dockerfile": 2534,
+    "Smarty": 1808,
+    "PLpgSQL": 938
+  },
+  "size": 644089
+}

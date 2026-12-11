@@ -1,0 +1,12 @@
+{
+  "commit": "be848fd60996d2765b532f224637418f0c24599e",
+  "repo_url": "https://github.com/pretix/pretix-withdrawal",
+  "date": "2026-11-27T16:54:45",
+  "languages": {
+    "Python": 54001,
+    "HTML": 29672,
+    "Shell": 1113,
+    "Makefile": 276
+  },
+  "size": 85062
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "974e2fabe4694d3b613d281e6e4e8d2fa3f6da74",
+  "repo_url": "https://github.com/mcpjungle/mcpjungle",
+  "date": "2026-10-30T18:47:53",
+  "languages": {
+    "Go": 987220,
+    "TypeScript": 108040,
+    "Shell": 50792,
+    "CSS": 22068,
+    "Dockerfile": 1420,
+    "HTML": 308
+  },
+  "size": 1169848
+}

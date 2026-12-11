@@ -1,0 +1,12 @@
+{
+  "commit": "ef3c772de3346db20e8c1ff7f8c70c689715f8e2",
+  "repo_url": "https://github.com/rogerbinns/apsw",
+  "date": "2026-10-18T23:34:08",
+  "languages": {
+    "C": 9066773,
+    "Python": 2097224,
+    "Makefile": 16876,
+    "Shell": 3474
+  },
+  "size": 11184347
+}

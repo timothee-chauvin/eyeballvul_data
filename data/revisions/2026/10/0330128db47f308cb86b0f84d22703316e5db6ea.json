@@ -1,0 +1,14 @@
+{
+  "commit": "0330128db47f308cb86b0f84d22703316e5db6ea",
+  "repo_url": "https://github.com/pixelfed/pixelfed",
+  "date": "2026-10-13T13:44:36",
+  "languages": {
+    "PHP": 7902007,
+    "Vue": 2484578,
+    "Blade": 1034742,
+    "HTML": 11466,
+    "Dockerfile": 7851,
+    "Shell": 5545
+  },
+  "size": 11446189
+}

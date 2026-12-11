@@ -1,0 +1,12 @@
+{
+  "commit": "5c33725d7cf8d01a30465fd0db63bf1dbba5f326",
+  "repo_url": "https://github.com/semihalev/sdns",
+  "date": "2026-06-25T21:32:06",
+  "languages": {
+    "Go": 1351721,
+    "Shell": 2307,
+    "Dockerfile": 534,
+    "Makefile": 320
+  },
+  "size": 1354882
+}

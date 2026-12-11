@@ -1,0 +1,15 @@
+{
+  "commit": "698653b9456a4ccdae4a3193c728febd27ea60d3",
+  "repo_url": "https://github.com/kyma-project/api-gateway",
+  "date": "2026-10-12T11:23:01",
+  "languages": {
+    "Go": 2341533,
+    "Gherkin": 127382,
+    "Shell": 41264,
+    "Makefile": 23324,
+    "Smarty": 8354,
+    "JavaScript": 3768,
+    "Dockerfile": 1535
+  },
+  "size": 2547160
+}

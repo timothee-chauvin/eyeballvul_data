@@ -1,0 +1,13 @@
+{
+  "commit": "bf01c4c819718eac9d38cf61efd610562d159e50",
+  "repo_url": "https://github.com/scopefoundry/scopefoundry",
+  "date": "2026-12-03T18:57:10",
+  "languages": {
+    "Python": 1314344,
+    "Shell": 1809,
+    "Jupyter Notebook": 1459,
+    "HTML": 652,
+    "Batchfile": 293
+  },
+  "size": 1318557
+}

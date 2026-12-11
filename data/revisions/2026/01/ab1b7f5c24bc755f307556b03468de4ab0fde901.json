@@ -1,0 +1,18 @@
+{
+  "commit": "ab1b7f5c24bc755f307556b03468de4ab0fde901",
+  "repo_url": "https://github.com/flowsint/flowsint",
+  "date": "2026-01-25T15:02:07",
+  "languages": {
+    "TypeScript": 1302829,
+    "Python": 970010,
+    "CSS": 30749,
+    "JavaScript": 15442,
+    "Cypher": 4421,
+    "Makefile": 3421,
+    "Dockerfile": 1657,
+    "HTML": 1105,
+    "Mako": 689,
+    "Shell": 325
+  },
+  "size": 2330648
+}

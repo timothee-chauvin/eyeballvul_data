@@ -1,0 +1,10 @@
+{
+  "commit": "ad58de51e859f458384fe4759eabdff478a6b133",
+  "repo_url": "https://github.com/mullvad/gotatun",
+  "date": "2026-08-31T07:00:54",
+  "languages": {
+    "Rust": 690495,
+    "Nix": 2513
+  },
+  "size": 693008
+}

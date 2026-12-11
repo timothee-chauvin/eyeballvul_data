@@ -1,0 +1,16 @@
+{
+  "commit": "b6496a74a087257ef5e6da1c5b29a447a60f5bd7",
+  "repo_url": "https://github.com/sparkle-project/sparkle",
+  "date": "2026-07-02T03:38:14",
+  "languages": {
+    "Objective-C": 708849,
+    "Swift": 297247,
+    "Shell": 17155,
+    "Ruby": 1311,
+    "Python": 1295,
+    "Makefile": 1268,
+    "HTML": 740,
+    "CSS": 231
+  },
+  "size": 1028096
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "66f792b007bdd6e9c824037e059b0d83207142e3",
+  "repo_url": "https://github.com/macarooni-man/auto-mcs",
+  "date": "2026-04-23T22:55:36",
+  "languages": {
+    "Python": 2950944,
+    "Shell": 18262,
+    "PowerShell": 6467,
+    "Dockerfile": 793
+  },
+  "size": 2976466
+}

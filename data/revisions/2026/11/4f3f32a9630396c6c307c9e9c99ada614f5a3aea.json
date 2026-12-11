@@ -1,0 +1,14 @@
+{
+  "commit": "4f3f32a9630396c6c307c9e9c99ada614f5a3aea",
+  "repo_url": "https://github.com/cern-fts/fts-rest-flask",
+  "date": "2026-11-13T16:20:05",
+  "languages": {
+    "Python": 820062,
+    "JavaScript": 66547,
+    "HTML": 63084,
+    "Shell": 16030,
+    "Dockerfile": 3676,
+    "CSS": 341
+  },
+  "size": 969740
+}

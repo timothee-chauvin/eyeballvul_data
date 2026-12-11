@@ -1,0 +1,11 @@
+{
+  "commit": "761b72ef697005b71e88375a77ad2153b37c4d63",
+  "repo_url": "https://github.com/micronaut-projects/micronaut-grpc",
+  "date": "2026-05-18T05:31:18",
+  "languages": {
+    "Java": 183762,
+    "Groovy": 120212,
+    "Kotlin": 7853
+  },
+  "size": 311827
+}

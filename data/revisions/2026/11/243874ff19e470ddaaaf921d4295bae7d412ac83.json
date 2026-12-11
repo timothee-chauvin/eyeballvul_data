@@ -1,0 +1,18 @@
+{
+  "commit": "243874ff19e470ddaaaf921d4295bae7d412ac83",
+  "repo_url": "https://github.com/tbphp/gpt-load",
+  "date": "2026-11-08T14:53:16",
+  "languages": {
+    "Go": 11676342,
+    "Vue": 3462412,
+    "TypeScript": 1993927,
+    "Python": 62719,
+    "CSS": 43703,
+    "Inno Setup": 33278,
+    "JavaScript": 11434,
+    "Dockerfile": 3211,
+    "Makefile": 1803,
+    "HTML": 485
+  },
+  "size": 17289314
+}

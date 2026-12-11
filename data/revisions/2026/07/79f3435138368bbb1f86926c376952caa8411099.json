@@ -1,0 +1,17 @@
+{
+  "commit": "79f3435138368bbb1f86926c376952caa8411099",
+  "repo_url": "https://github.com/mysql/mysql-connector-python",
+  "date": "2026-07-10T18:36:23",
+  "languages": {
+    "Python": 4973592,
+    "C": 173952,
+    "C++": 37573,
+    "Shell": 20773,
+    "HTML": 20319,
+    "Makefile": 9053,
+    "Batchfile": 8952,
+    "Dockerfile": 7416,
+    "PLpgSQL": 3044
+  },
+  "size": 5254674
+}

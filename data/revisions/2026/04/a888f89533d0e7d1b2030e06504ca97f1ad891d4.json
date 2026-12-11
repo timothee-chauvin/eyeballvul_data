@@ -1,0 +1,18 @@
+{
+  "commit": "a888f89533d0e7d1b2030e06504ca97f1ad891d4",
+  "repo_url": "https://github.com/wukongim/wukongim",
+  "date": "2026-04-22T10:40:05",
+  "languages": {
+    "Go": 2980266,
+    "MDX": 263993,
+    "Vue": 215304,
+    "TypeScript": 40241,
+    "JavaScript": 13101,
+    "Makefile": 2537,
+    "Shell": 2168,
+    "Dockerfile": 1854,
+    "CSS": 495,
+    "HTML": 334
+  },
+  "size": 3520293
+}

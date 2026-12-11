@@ -1,0 +1,25 @@
+{
+  "commit": "f17e8c21b6c37d67a8ecf77f717b03b2db61829b",
+  "repo_url": "https://github.com/apache/hbase",
+  "date": "2026-03-16T00:54:46",
+  "languages": {
+    "Java": 42427418,
+    "Ruby": 776137,
+    "Perl": 383739,
+    "Shell": 297755,
+    "Python": 112275,
+    "Thrift": 55594,
+    "Batchfile": 26366,
+    "C++": 19726,
+    "HTML": 18155,
+    "Dockerfile": 18064,
+    "JavaScript": 15089,
+    "CSS": 8563,
+    "PHP": 8385,
+    "C": 4041,
+    "XSLT": 3924,
+    "CMake": 1437,
+    "Makefile": 1359
+  },
+  "size": 44178027
+}

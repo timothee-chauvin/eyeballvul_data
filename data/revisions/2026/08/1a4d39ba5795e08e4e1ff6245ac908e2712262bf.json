@@ -1,0 +1,17 @@
+{
+  "commit": "1a4d39ba5795e08e4e1ff6245ac908e2712262bf",
+  "repo_url": "https://github.com/tuxedocomputers/tuxedo-control-center",
+  "date": "2026-08-10T16:16:20",
+  "languages": {
+    "TypeScript": 1237243,
+    "HTML": 545179,
+    "Python": 99441,
+    "SCSS": 87809,
+    "C++": 36768,
+    "C": 4155,
+    "Shell": 2795,
+    "JavaScript": 1167,
+    "CSS": 637
+  },
+  "size": 2015194
+}

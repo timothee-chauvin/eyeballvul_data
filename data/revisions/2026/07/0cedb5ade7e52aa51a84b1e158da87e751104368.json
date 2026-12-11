@@ -1,0 +1,16 @@
+{
+  "commit": "0cedb5ade7e52aa51a84b1e158da87e751104368",
+  "repo_url": "https://github.com/samwafgo/samwaf",
+  "date": "2026-07-02T14:29:31",
+  "languages": {
+    "Go": 3013421,
+    "JavaScript": 160798,
+    "HTML": 91313,
+    "Roff": 43268,
+    "Batchfile": 7835,
+    "Shell": 6722,
+    "CSS": 1560,
+    "Dockerfile": 1250
+  },
+  "size": 3326167
+}

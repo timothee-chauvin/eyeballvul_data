@@ -1,0 +1,14 @@
+{
+  "commit": "2abc9bec8526d9dcbd9074035884c2af3f6b5953",
+  "repo_url": "https://github.com/lookyloo/lookyloo",
+  "date": "2026-11-27T18:20:51",
+  "languages": {
+    "Python": 861765,
+    "HTML": 301119,
+    "JavaScript": 170338,
+    "CSS": 116721,
+    "Shell": 1808,
+    "Dockerfile": 1067
+  },
+  "size": 1452818
+}

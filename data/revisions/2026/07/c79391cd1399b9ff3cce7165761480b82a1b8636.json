@@ -1,0 +1,14 @@
+{
+  "commit": "c79391cd1399b9ff3cce7165761480b82a1b8636",
+  "repo_url": "https://github.com/taylanbakircioglu/haproxy-openmanager",
+  "date": "2026-07-13T21:27:11",
+  "languages": {
+    "Python": 3515958,
+    "JavaScript": 1563778,
+    "Shell": 430624,
+    "CSS": 16786,
+    "Dockerfile": 4078,
+    "HTML": 531
+  },
+  "size": 5531755
+}

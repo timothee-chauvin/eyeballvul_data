@@ -1,0 +1,17 @@
+{
+  "commit": "2f7048fc121d9965c97bf2717263ece1a8cbddd7",
+  "repo_url": "https://github.com/pydantic/pydantic-ai",
+  "date": "2026-12-04T20:51:23",
+  "languages": {
+    "Python": 67331094,
+    "TypeScript": 402360,
+    "Shell": 116721,
+    "PLpgSQL": 90807,
+    "CSS": 77278,
+    "JavaScript": 51759,
+    "Makefile": 9832,
+    "Dockerfile": 1534,
+    "HTML": 1238
+  },
+  "size": 68082623
+}

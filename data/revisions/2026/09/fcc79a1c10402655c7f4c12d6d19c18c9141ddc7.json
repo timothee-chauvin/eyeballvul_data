@@ -1,0 +1,12 @@
+{
+  "commit": "fcc79a1c10402655c7f4c12d6d19c18c9141ddc7",
+  "repo_url": "https://github.com/zarr-developers/numcodecs",
+  "date": "2026-09-17T18:03:43",
+  "languages": {
+    "Python": 180988,
+    "Cython": 68568,
+    "Jupyter Notebook": 16846,
+    "Meson": 9421
+  },
+  "size": 275823
+}

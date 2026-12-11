@@ -1,0 +1,19 @@
+{
+  "commit": "476216455f986f31a16d2b78f9ca227615bc05a9",
+  "repo_url": "https://gitlab.com/esaqa/psono/psono-app",
+  "date": "2026-08-29T15:39:41",
+  "languages": {
+    "Dart": 3248176,
+    "Swift": 147876,
+    "Kotlin": 47326,
+    "C++": 46206,
+    "PowerShell": 24864,
+    "CMake": 23629,
+    "Ruby": 14796,
+    "Shell": 11153,
+    "Python": 11110,
+    "C": 1425,
+    "Objective-C": 37
+  },
+  "size": 3576598
+}

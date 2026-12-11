@@ -1,0 +1,23 @@
+{
+  "commit": "a12cafc095b78fbba7978d26c6ad33dc0ce6cfae",
+  "repo_url": "https://github.com/apache/ofbiz-framework",
+  "date": "2026-10-21T18:31:04",
+  "languages": {
+    "Java": 15753623,
+    "FreeMarker": 3543654,
+    "Groovy": 2648383,
+    "JavaScript": 757290,
+    "CSS": 470614,
+    "Less": 91923,
+    "Shell": 33181,
+    "Makefile": 17830,
+    "HTML": 14126,
+    "PowerShell": 8774,
+    "Dockerfile": 5204,
+    "Batchfile": 4109,
+    "XSLT": 3054,
+    "Ruby": 2533,
+    "Clojure": 1965
+  },
+  "size": 23356263
+}

@@ -1,0 +1,23 @@
+{
+  "commit": "26f5aebe99a36a037fe54f8080a608aca5547e15",
+  "repo_url": "https://github.com/agentgateway/agentgateway",
+  "date": "2026-10-27T16:26:24",
+  "languages": {
+    "Rust": 8590407,
+    "Go": 2990169,
+    "TypeScript": 1208144,
+    "CSS": 110636,
+    "Shell": 94688,
+    "Makefile": 42420,
+    "Smarty": 21555,
+    "Python": 20049,
+    "jq": 11623,
+    "Starlark": 7141,
+    "ANTLR": 5191,
+    "Dockerfile": 5051,
+    "JavaScript": 2658,
+    "PowerShell": 1388,
+    "HTML": 1297
+  },
+  "size": 13112417
+}

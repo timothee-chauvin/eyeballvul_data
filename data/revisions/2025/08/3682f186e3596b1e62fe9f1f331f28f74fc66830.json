@@ -1,0 +1,18 @@
+{
+  "commit": "3682f186e3596b1e62fe9f1f331f28f74fc66830",
+  "repo_url": "https://github.com/microsoft/powertoys",
+  "date": "2025-08-12T02:55:24",
+  "languages": {
+    "C#": 9350997,
+    "C++": 6146126,
+    "C": 142255,
+    "PowerShell": 138272,
+    "JavaScript": 11105,
+    "HTML": 9959,
+    "Rich Text Format": 9666,
+    "HLSL": 3261,
+    "Batchfile": 2484,
+    "Makefile": 1408
+  },
+  "size": 15815533
+}

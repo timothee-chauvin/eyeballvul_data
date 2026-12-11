@@ -1,0 +1,19 @@
+{
+  "commit": "7209fe474ce6229c303170be35e76d21619e302a",
+  "repo_url": "https://github.com/istio/istio",
+  "date": "2026-10-22T00:11:38",
+  "languages": {
+    "Go": 17579827,
+    "Shell": 129145,
+    "Makefile": 52356,
+    "CSS": 47647,
+    "Jsonnet": 34866,
+    "HTML": 28430,
+    "Smarty": 12903,
+    "Python": 12110,
+    "Dockerfile": 1149,
+    "Java": 1080,
+    "JavaScript": 13
+  },
+  "size": 17899526
+}

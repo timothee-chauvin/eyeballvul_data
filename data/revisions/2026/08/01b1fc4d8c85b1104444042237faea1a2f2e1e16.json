@@ -1,0 +1,15 @@
+{
+  "commit": "01b1fc4d8c85b1104444042237faea1a2f2e1e16",
+  "repo_url": "https://github.com/fastcrw/crw",
+  "date": "2026-08-04T15:15:30",
+  "languages": {
+    "Rust": 3434455,
+    "Python": 295387,
+    "Shell": 88394,
+    "TypeScript": 57525,
+    "JavaScript": 43254,
+    "Dockerfile": 6890,
+    "Makefile": 577
+  },
+  "size": 3926482
+}

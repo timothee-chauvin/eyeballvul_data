@@ -1,0 +1,17 @@
+{
+  "commit": "e67374f4b3fed01bbf08f18672add944062fcb49",
+  "repo_url": "https://github.com/chaptarr/chaptarr",
+  "date": "2026-09-27T18:10:00",
+  "languages": {
+    "C#": 17041664,
+    "JavaScript": 3718874,
+    "CSS": 264959,
+    "TypeScript": 136018,
+    "Shell": 18083,
+    "HTML": 15769,
+    "Python": 12568,
+    "PowerShell": 4653,
+    "EJS": 2526
+  },
+  "size": 21215114
+}

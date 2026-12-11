@@ -1,0 +1,12 @@
+{
+  "commit": "11fc3b06a06a1050d95dbdb4c404c24b0f8639c6",
+  "repo_url": "https://github.com/supertokens/supertokens-golang",
+  "date": "2026-07-24T11:28:04",
+  "languages": {
+    "Go": 2342088,
+    "Shell": 38211,
+    "HTML": 2845,
+    "Dockerfile": 1708
+  },
+  "size": 2384852
+}

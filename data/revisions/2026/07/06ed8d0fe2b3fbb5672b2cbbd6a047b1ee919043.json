@@ -1,0 +1,14 @@
+{
+  "commit": "06ed8d0fe2b3fbb5672b2cbbd6a047b1ee919043",
+  "repo_url": "https://github.com/anthonygress/lab-dash",
+  "date": "2026-07-21T07:49:58",
+  "languages": {
+    "TypeScript": 1854547,
+    "JavaScript": 6754,
+    "CSS": 3043,
+    "Dockerfile": 1624,
+    "HTML": 612,
+    "Smarty": 368
+  },
+  "size": 1866948
+}

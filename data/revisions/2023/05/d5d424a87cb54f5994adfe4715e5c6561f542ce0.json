@@ -1,0 +1,14 @@
+{
+  "commit": "d5d424a87cb54f5994adfe4715e5c6561f542ce0",
+  "repo_url": "https://github.com/gluwa/creditcoin",
+  "date": "2023-05-03T23:16:14",
+  "languages": {
+    "TypeScript": 797549,
+    "Rust": 633381,
+    "JavaScript": 19436,
+    "Shell": 15116,
+    "Dockerfile": 1744,
+    "Nix": 1171
+  },
+  "size": 1468397
+}

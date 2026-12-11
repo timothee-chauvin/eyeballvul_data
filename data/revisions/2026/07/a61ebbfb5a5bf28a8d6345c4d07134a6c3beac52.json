@@ -1,0 +1,15 @@
+{
+  "commit": "a61ebbfb5a5bf28a8d6345c4d07134a6c3beac52",
+  "repo_url": "https://github.com/builderz-labs/mission-control",
+  "date": "2026-07-25T08:08:48",
+  "languages": {
+    "TypeScript": 4726482,
+    "JavaScript": 150125,
+    "Shell": 65767,
+    "CSS": 27989,
+    "PowerShell": 16486,
+    "Python": 7194,
+    "Dockerfile": 4712
+  },
+  "size": 4998755
+}

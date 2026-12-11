@@ -1,0 +1,14 @@
+{
+  "commit": "caa9fe5d566198815256fdde16e208493b9a1f4c",
+  "repo_url": "https://github.com/picpeak/picpeak",
+  "date": "2026-07-09T11:22:46",
+  "languages": {
+    "JavaScript": 4881990,
+    "TypeScript": 4129226,
+    "Shell": 73914,
+    "CSS": 51870,
+    "Dockerfile": 7876,
+    "HTML": 3906
+  },
+  "size": 9148782
+}

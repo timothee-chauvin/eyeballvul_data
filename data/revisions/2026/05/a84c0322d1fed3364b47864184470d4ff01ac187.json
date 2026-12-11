@@ -1,0 +1,12 @@
+{
+  "commit": "a84c0322d1fed3364b47864184470d4ff01ac187",
+  "repo_url": "https://github.com/lakasir/lakasir",
+  "date": "2026-05-28T09:14:41",
+  "languages": {
+    "PHP": 955704,
+    "Blade": 177576,
+    "Dockerfile": 3219,
+    "Shell": 1008
+  },
+  "size": 1137507
+}

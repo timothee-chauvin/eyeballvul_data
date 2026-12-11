@@ -1,0 +1,16 @@
+{
+  "commit": "ddd9dfb865f3a484ea743a1202f8cdf591d14081",
+  "repo_url": "https://github.com/vanpariyar/wordpress-plugins",
+  "date": "2026-12-02T06:39:50",
+  "languages": {
+    "PHP": 119248,
+    "JavaScript": 69127,
+    "Shell": 42041,
+    "Python": 11907,
+    "SCSS": 6078,
+    "TypeScript": 1049,
+    "CSS": 936,
+    "Dockerfile": 489
+  },
+  "size": 250875
+}

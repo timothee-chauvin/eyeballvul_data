@@ -1,0 +1,15 @@
+{
+  "commit": "3a798a8c91af2a47ec9668f8a58c1d3b05ec0697",
+  "repo_url": "https://github.com/apollographql/router",
+  "date": "2026-06-10T18:26:27",
+  "languages": {
+    "Rust": 17029982,
+    "JavaScript": 114317,
+    "HTML": 28542,
+    "TLA": 23302,
+    "Shell": 20244,
+    "Smarty": 3754,
+    "Handlebars": 1847
+  },
+  "size": 17221988
+}

@@ -1,0 +1,17 @@
+{
+  "commit": "02566453880e06bec97f5b8160fa6fe1e98397ca",
+  "repo_url": "https://github.com/raysan5/raylib",
+  "date": "2026-10-15T15:12:55",
+  "languages": {
+    "C": 2880070,
+    "Lua": 243492,
+    "Makefile": 77046,
+    "Zig": 46414,
+    "CMake": 33904,
+    "HTML": 18309,
+    "Shell": 17683,
+    "Batchfile": 9637,
+    "Meson": 1336
+  },
+  "size": 3327891
+}

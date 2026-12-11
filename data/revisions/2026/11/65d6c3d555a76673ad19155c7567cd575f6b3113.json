@@ -1,0 +1,17 @@
+{
+  "commit": "65d6c3d555a76673ad19155c7567cd575f6b3113",
+  "repo_url": "https://github.com/erugooss/erugo",
+  "date": "2026-11-30T11:29:51",
+  "languages": {
+    "PHP": 1214007,
+    "Vue": 615930,
+    "JavaScript": 115463,
+    "Python": 46182,
+    "SCSS": 42847,
+    "Shell": 19405,
+    "Blade": 15317,
+    "Twig": 8740,
+    "Dockerfile": 7851
+  },
+  "size": 2085742
+}

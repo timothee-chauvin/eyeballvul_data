@@ -1,0 +1,30 @@
+{
+  "commit": "c9e4bb1cbc3eb9d4e98ccaef53bf9db375feec86",
+  "repo_url": "https://github.com/uyuni-project/uyuni",
+  "date": "2026-07-03T13:44:37",
+  "languages": {
+    "Java": 27585888,
+    "Python": 6234626,
+    "PLpgSQL": 2488868,
+    "TypeScript": 1986321,
+    "Gherkin": 1040548,
+    "Ruby": 664370,
+    "Shell": 571785,
+    "PLSQL": 565390,
+    "Perl": 278423,
+    "SaltStack": 130564,
+    "JavaScript": 105377,
+    "SCSS": 91726,
+    "Dockerfile": 70295,
+    "Makefile": 58665,
+    "Pug": 51934,
+    "Roff": 18053,
+    "CSS": 12674,
+    "XSLT": 5951,
+    "Smarty": 5310,
+    "HTML": 3063,
+    "Awk": 1346,
+    "Jinja": 420
+  },
+  "size": 41971597
+}

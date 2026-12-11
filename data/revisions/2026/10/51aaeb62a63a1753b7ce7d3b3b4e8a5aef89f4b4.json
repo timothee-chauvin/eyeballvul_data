@@ -1,0 +1,18 @@
+{
+  "commit": "51aaeb62a63a1753b7ce7d3b3b4e8a5aef89f4b4",
+  "repo_url": "https://github.com/unleash/unleash",
+  "date": "2026-10-29T10:29:25",
+  "languages": {
+    "TypeScript": 15817759,
+    "JavaScript": 348352,
+    "Mustache": 89925,
+    "Shell": 8996,
+    "SCSS": 6001,
+    "Makefile": 5529,
+    "CSS": 2760,
+    "HTML": 2285,
+    "Dockerfile": 976,
+    "HCL": 233
+  },
+  "size": 16282816
+}

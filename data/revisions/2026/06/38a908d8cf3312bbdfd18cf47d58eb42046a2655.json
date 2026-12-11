@@ -1,0 +1,17 @@
+{
+  "commit": "38a908d8cf3312bbdfd18cf47d58eb42046a2655",
+  "repo_url": "https://github.com/asciinema/asciinema-server",
+  "date": "2026-06-26T08:23:48",
+  "languages": {
+    "Elixir": 1072535,
+    "HTML": 173502,
+    "CSS": 92145,
+    "Rust": 28770,
+    "JavaScript": 24201,
+    "Nix": 14583,
+    "Shell": 2377,
+    "Dockerfile": 1751,
+    "Just": 180
+  },
+  "size": 1410044
+}

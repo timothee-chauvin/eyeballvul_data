@@ -1,0 +1,16 @@
+{
+  "commit": "2f7cd3451810500e5799163a1843ca91a086b876",
+  "repo_url": "https://github.com/linuxmint/xreader",
+  "date": "2026-01-08T16:32:21",
+  "languages": {
+    "C": 2924276,
+    "C++": 108860,
+    "Meson": 42814,
+    "HTML": 16193,
+    "Python": 7611,
+    "Roff": 3421,
+    "CSS": 1320,
+    "Shell": 464
+  },
+  "size": 3104959
+}

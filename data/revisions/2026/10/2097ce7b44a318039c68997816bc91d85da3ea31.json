@@ -1,0 +1,16 @@
+{
+  "commit": "2097ce7b44a318039c68997816bc91d85da3ea31",
+  "repo_url": "https://github.com/librephotos/librephotos",
+  "date": "2026-10-31T16:06:08",
+  "languages": {
+    "Python": 9882581,
+    "TypeScript": 7603599,
+    "JavaScript": 157581,
+    "CSS": 105099,
+    "Shell": 11941,
+    "Dockerfile": 6004,
+    "PowerShell": 2976,
+    "HTML": 2035
+  },
+  "size": 17771816
+}

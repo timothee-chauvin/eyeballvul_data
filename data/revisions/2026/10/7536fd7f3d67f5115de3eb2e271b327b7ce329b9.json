@@ -1,0 +1,12 @@
+{
+  "commit": "7536fd7f3d67f5115de3eb2e271b327b7ce329b9",
+  "repo_url": "https://github.com/mongodb/mongo-tools",
+  "date": "2026-10-26T19:34:11",
+  "languages": {
+    "Go": 2430560,
+    "JavaScript": 749226,
+    "Python": 326127,
+    "Shell": 93909
+  },
+  "size": 3599822
+}

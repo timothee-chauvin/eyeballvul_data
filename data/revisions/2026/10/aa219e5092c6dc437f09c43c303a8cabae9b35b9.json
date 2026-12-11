@@ -1,0 +1,14 @@
+{
+  "commit": "aa219e5092c6dc437f09c43c303a8cabae9b35b9",
+  "repo_url": "https://github.com/sabre-io/baikal",
+  "date": "2026-10-18T17:54:31",
+  "languages": {
+    "PHP": 383801,
+    "Python": 34670,
+    "HTML": 18053,
+    "Makefile": 1360,
+    "CSS": 1298,
+    "JavaScript": 902
+  },
+  "size": 440084
+}

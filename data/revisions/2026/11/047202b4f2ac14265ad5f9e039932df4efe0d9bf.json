@@ -1,0 +1,11 @@
+{
+  "commit": "047202b4f2ac14265ad5f9e039932df4efe0d9bf",
+  "repo_url": "https://github.com/guzzle/guzzle",
+  "date": "2026-11-20T22:56:36",
+  "languages": {
+    "PHP": 2460013,
+    "Makefile": 2853,
+    "Dockerfile": 349
+  },
+  "size": 2463215
+}

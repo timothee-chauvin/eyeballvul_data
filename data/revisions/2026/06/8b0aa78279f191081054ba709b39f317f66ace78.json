@@ -1,0 +1,14 @@
+{
+  "commit": "8b0aa78279f191081054ba709b39f317f66ace78",
+  "repo_url": "https://github.com/imgproxy/imgproxy",
+  "date": "2026-06-09T15:06:31",
+  "languages": {
+    "Go": 518483,
+    "C": 31172,
+    "Shell": 10035,
+    "Makefile": 2728,
+    "Dockerfile": 2403,
+    "JavaScript": 1915
+  },
+  "size": 566736
+}

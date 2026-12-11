@@ -1,0 +1,14 @@
+{
+  "commit": "02c199dff8aba814beebe3ca417fd991058fe90c",
+  "repo_url": "https://github.com/covesa/vsomeip",
+  "date": "2023-11-29T14:24:23",
+  "languages": {
+    "C++": 4311596,
+    "CMake": 303154,
+    "Shell": 216799,
+    "Makefile": 10442,
+    "C": 5496,
+    "Python": 5037
+  },
+  "size": 4852524
+}

@@ -1,0 +1,29 @@
+{
+  "commit": "cca189475078181c402f210b56f494275a138be6",
+  "repo_url": "https://github.com/clay-good/openlore",
+  "date": "2026-07-26T22:24:58",
+  "languages": {
+    "TypeScript": 9083971,
+    "JavaScript": 229474,
+    "Nix": 3352,
+    "Shell": 3309,
+    "Bicep": 2380,
+    "Ruby": 1477,
+    "PowerShell": 1274,
+    "HCL": 847,
+    "Go": 719,
+    "HTML": 430,
+    "Python": 418,
+    "Dockerfile": 289,
+    "C#": 288,
+    "Lua": 265,
+    "PHP": 260,
+    "Kotlin": 216,
+    "C": 188,
+    "Scala": 184,
+    "Smarty": 171,
+    "Elixir": 168,
+    "Dart": 120
+  },
+  "size": 9329800
+}

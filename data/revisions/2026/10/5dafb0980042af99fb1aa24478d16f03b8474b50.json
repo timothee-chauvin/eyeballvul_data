@@ -1,0 +1,21 @@
+{
+  "commit": "5dafb0980042af99fb1aa24478d16f03b8474b50",
+  "repo_url": "https://github.com/pnpm/pnpm",
+  "date": "2026-10-03T20:13:02",
+  "languages": {
+    "Rust": 32129528,
+    "TypeScript": 14259340,
+    "JavaScript": 570561,
+    "Shell": 45198,
+    "Python": 24840,
+    "Just": 8145,
+    "NASL": 7567,
+    "MDX": 7486,
+    "HTML": 6548,
+    "PowerShell": 4184,
+    "Dockerfile": 3943,
+    "C": 2018,
+    "Batchfile": 516
+  },
+  "size": 47069874
+}

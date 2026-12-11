@@ -1,0 +1,12 @@
+{
+  "commit": "6693d9e6b04b12de7717acb9e55a357f2b483b74",
+  "repo_url": "https://github.com/edmogeor/strapi-plugin-oidc",
+  "date": "2026-10-25T20:35:07",
+  "languages": {
+    "TypeScript": 392727,
+    "JavaScript": 9386,
+    "HTML": 5833,
+    "CSS": 5394
+  },
+  "size": 413340
+}

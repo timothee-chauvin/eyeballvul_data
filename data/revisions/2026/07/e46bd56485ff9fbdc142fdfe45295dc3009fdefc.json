@@ -1,0 +1,13 @@
+{
+  "commit": "e46bd56485ff9fbdc142fdfe45295dc3009fdefc",
+  "repo_url": "https://github.com/temujincalidius/fedihome",
+  "date": "2026-07-07T01:26:56",
+  "languages": {
+    "TypeScript": 1027474,
+    "Shell": 26953,
+    "JavaScript": 23608,
+    "CSS": 5577,
+    "Dockerfile": 1390
+  },
+  "size": 1085002
+}

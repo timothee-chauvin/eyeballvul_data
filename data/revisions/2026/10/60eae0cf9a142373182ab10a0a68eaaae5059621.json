@@ -1,0 +1,16 @@
+{
+  "commit": "60eae0cf9a142373182ab10a0a68eaaae5059621",
+  "repo_url": "https://github.com/apache/camel-kamelets",
+  "date": "2026-10-20T07:47:17",
+  "languages": {
+    "Java": 129239,
+    "Go": 34658,
+    "Groovy": 24692,
+    "Shell": 11140,
+    "Python": 9016,
+    "Gherkin": 8112,
+    "Smarty": 2026,
+    "Makefile": 1092
+  },
+  "size": 219975
+}

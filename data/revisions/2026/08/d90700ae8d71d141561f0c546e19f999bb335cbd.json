@@ -1,0 +1,17 @@
+{
+  "commit": "d90700ae8d71d141561f0c546e19f999bb335cbd",
+  "repo_url": "https://github.com/argoproj/argo-rollouts",
+  "date": "2026-08-05T20:54:35",
+  "languages": {
+    "Go": 4061339,
+    "TypeScript": 544802,
+    "SCSS": 33213,
+    "Shell": 14471,
+    "Makefile": 13567,
+    "JavaScript": 4371,
+    "Dockerfile": 3727,
+    "HTML": 479,
+    "CSS": 22
+  },
+  "size": 4675991
+}

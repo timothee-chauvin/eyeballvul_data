@@ -1,0 +1,11 @@
+{
+  "commit": "d97bb42e9c26bb25b337c32b05b40c2a0776e76d",
+  "repo_url": "https://github.com/aptos-labs/aptos-go-sdk",
+  "date": "2026-10-09T19:15:40",
+  "languages": {
+    "Go": 2230837,
+    "Gherkin": 42306,
+    "Shell": 90
+  },
+  "size": 2273233
+}

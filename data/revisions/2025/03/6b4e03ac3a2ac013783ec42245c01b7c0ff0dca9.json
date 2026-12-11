@@ -1,0 +1,20 @@
+{
+  "commit": "6b4e03ac3a2ac013783ec42245c01b7c0ff0dca9",
+  "repo_url": "https://github.com/eikek/docspell",
+  "date": "2025-03-15T15:21:26",
+  "languages": {
+    "Elm": 2380631,
+    "Scala": 2230524,
+    "Nix": 119356,
+    "Java": 108927,
+    "Rich Text Format": 100605,
+    "Shell": 33353,
+    "HTML": 27992,
+    "CSS": 20777,
+    "JavaScript": 16635,
+    "Python": 1512,
+    "PLpgSQL": 292,
+    "Dockerfile": 148
+  },
+  "size": 5040752
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "16a1c8a8eccb6095d57767bbd5ada4105acbac8a",
+  "repo_url": "https://github.com/sync-in/desktop",
+  "date": "2026-05-22T08:27:32",
+  "languages": {
+    "TypeScript": 287893,
+    "JavaScript": 22958,
+    "SCSS": 22501,
+    "HTML": 14643,
+    "NSIS": 102,
+    "Dockerfile": 37
+  },
+  "size": 348134
+}

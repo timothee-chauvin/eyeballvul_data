@@ -1,0 +1,15 @@
+{
+  "commit": "af94e925f26d7324ef36787114c8f75ec562740d",
+  "repo_url": "https://github.com/chrisvel/tududi",
+  "date": "2026-09-17T12:53:14",
+  "languages": {
+    "TypeScript": 3657490,
+    "JavaScript": 3610949,
+    "EJS": 170767,
+    "Shell": 41880,
+    "CSS": 14234,
+    "HTML": 7856,
+    "Dockerfile": 3594
+  },
+  "size": 7506770
+}

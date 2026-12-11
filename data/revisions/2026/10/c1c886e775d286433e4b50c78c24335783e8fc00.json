@@ -1,0 +1,16 @@
+{
+  "commit": "c1c886e775d286433e4b50c78c24335783e8fc00",
+  "repo_url": "https://github.com/insforge/insforge",
+  "date": "2026-10-23T00:12:55",
+  "languages": {
+    "TypeScript": 6880697,
+    "Shell": 251207,
+    "PLpgSQL": 84910,
+    "JavaScript": 30458,
+    "CSS": 11526,
+    "Dockerfile": 9572,
+    "HTML": 3201,
+    "Python": 2292
+  },
+  "size": 7273863
+}

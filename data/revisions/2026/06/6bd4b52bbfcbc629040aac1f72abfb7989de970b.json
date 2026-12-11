@@ -1,0 +1,15 @@
+{
+  "commit": "6bd4b52bbfcbc629040aac1f72abfb7989de970b",
+  "repo_url": "https://github.com/agent-infra/sandbox",
+  "date": "2026-06-23T13:29:43",
+  "languages": {
+    "Python": 1457668,
+    "TypeScript": 971473,
+    "MDX": 160497,
+    "SCSS": 13187,
+    "JavaScript": 1007,
+    "HTML": 376,
+    "Shell": 80
+  },
+  "size": 2604288
+}

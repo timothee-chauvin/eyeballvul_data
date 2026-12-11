@@ -1,0 +1,15 @@
+{
+  "commit": "5743e54df8072bd107804974a3dcb334821b7e88",
+  "repo_url": "https://github.com/frappe/mail",
+  "date": "2026-06-11T19:52:28",
+  "languages": {
+    "Python": 771462,
+    "Vue": 395737,
+    "JavaScript": 87573,
+    "TypeScript": 79025,
+    "HTML": 11835,
+    "Shell": 5025,
+    "CSS": 1470
+  },
+  "size": 1352127
+}

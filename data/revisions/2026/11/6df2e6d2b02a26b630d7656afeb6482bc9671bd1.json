@@ -1,0 +1,15 @@
+{
+  "commit": "6df2e6d2b02a26b630d7656afeb6482bc9671bd1",
+  "repo_url": "https://github.com/dmellok/tesserae",
+  "date": "2026-11-15T05:56:57",
+  "languages": {
+    "Python": 11760118,
+    "JavaScript": 1742704,
+    "CSS": 1565569,
+    "HTML": 1031960,
+    "Shell": 31586,
+    "Dockerfile": 10332,
+    "PowerShell": 5920
+  },
+  "size": 16148189
+}

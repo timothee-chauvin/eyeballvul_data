@@ -1,0 +1,17 @@
+{
+  "commit": "d77eaf1c6eeff16bc8c258613746033e9bf567ca",
+  "repo_url": "https://github.com/smol-machines/smolvm",
+  "date": "2026-11-08T10:51:01",
+  "languages": {
+    "Rust": 11666789,
+    "Shell": 795044,
+    "Python": 92965,
+    "C": 31441,
+    "HTML": 24041,
+    "Nix": 13431,
+    "PowerShell": 9766,
+    "Dockerfile": 4033,
+    "CSS": 734
+  },
+  "size": 12638244
+}

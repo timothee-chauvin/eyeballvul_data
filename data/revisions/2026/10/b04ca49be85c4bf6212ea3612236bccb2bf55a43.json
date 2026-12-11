@@ -1,0 +1,12 @@
+{
+  "commit": "b04ca49be85c4bf6212ea3612236bccb2bf55a43",
+  "repo_url": "https://github.com/visavi/rotor",
+  "date": "2026-10-14T23:00:07",
+  "languages": {
+    "PHP": 1540229,
+    "Blade": 447749,
+    "Shell": 9112,
+    "JavaScript": 3488
+  },
+  "size": 2000578
+}

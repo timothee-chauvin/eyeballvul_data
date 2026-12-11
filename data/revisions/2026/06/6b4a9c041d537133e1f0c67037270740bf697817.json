@@ -1,0 +1,14 @@
+{
+  "commit": "6b4a9c041d537133e1f0c67037270740bf697817",
+  "repo_url": "https://github.com/c-icap/c-icap-server",
+  "date": "2026-06-08T14:15:12",
+  "languages": {
+    "C": 1202852,
+    "M4": 25688,
+    "Makefile": 11440,
+    "Perl": 7742,
+    "Shell": 2941,
+    "Awk": 257
+  },
+  "size": 1250920
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "7ce90d89529dd760488f20592a7cbff626672f6c",
+  "repo_url": "https://github.com/mikebrady/shairport-sync",
+  "date": "2026-11-10T09:57:07",
+  "languages": {
+    "C": 2124827,
+    "C++": 77106,
+    "Shell": 34283,
+    "M4": 30950,
+    "Makefile": 12884,
+    "Dockerfile": 11495,
+    "HCL": 2393
+  },
+  "size": 2293938
+}

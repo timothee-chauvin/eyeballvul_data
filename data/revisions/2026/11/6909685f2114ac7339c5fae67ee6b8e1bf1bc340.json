@@ -1,0 +1,16 @@
+{
+  "commit": "6909685f2114ac7339c5fae67ee6b8e1bf1bc340",
+  "repo_url": "https://github.com/buggregator/trap",
+  "date": "2026-11-27T12:27:17",
+  "languages": {
+    "PHP": 4547567,
+    "JavaScript": 18309,
+    "Makefile": 8603,
+    "CSS": 2957,
+    "Dockerfile": 1631,
+    "Shell": 1380,
+    "HTML": 891,
+    "Batchfile": 134
+  },
+  "size": 4581472
+}

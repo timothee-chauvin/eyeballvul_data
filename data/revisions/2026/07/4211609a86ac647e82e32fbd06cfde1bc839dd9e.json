@@ -1,0 +1,11 @@
+{
+  "commit": "4211609a86ac647e82e32fbd06cfde1bc839dd9e",
+  "repo_url": "https://github.com/amiable-dev/llm-council",
+  "date": "2026-07-09T22:53:51",
+  "languages": {
+    "Python": 3347964,
+    "Makefile": 3755,
+    "Dockerfile": 1398
+  },
+  "size": 3353117
+}

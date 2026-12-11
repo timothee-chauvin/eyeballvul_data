@@ -1,0 +1,11 @@
+{
+  "commit": "d215ed9e38c09cbab58115ae5e62219cf1ff6622",
+  "repo_url": "https://github.com/aaronjmars/web3-research-mcp",
+  "date": "2026-07-30T13:17:05",
+  "languages": {
+    "TypeScript": 73173,
+    "JavaScript": 1454,
+    "Dockerfile": 449
+  },
+  "size": 75076
+}

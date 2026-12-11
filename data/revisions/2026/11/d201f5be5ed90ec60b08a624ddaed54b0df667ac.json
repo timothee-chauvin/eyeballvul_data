@@ -1,0 +1,17 @@
+{
+  "commit": "d201f5be5ed90ec60b08a624ddaed54b0df667ac",
+  "repo_url": "https://github.com/nemerald-voip/fspbx",
+  "date": "2026-11-02T20:59:15",
+  "languages": {
+    "PHP": 9022287,
+    "Vue": 5481107,
+    "Blade": 1776079,
+    "Lua": 1362040,
+    "Shell": 195719,
+    "Python": 94542,
+    "JavaScript": 14267,
+    "Smarty": 9428,
+    "Clojure": 213
+  },
+  "size": 17955682
+}

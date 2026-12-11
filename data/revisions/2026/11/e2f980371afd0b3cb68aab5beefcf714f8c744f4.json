@@ -1,0 +1,14 @@
+{
+  "commit": "e2f980371afd0b3cb68aab5beefcf714f8c744f4",
+  "repo_url": "https://github.com/valkey-io/valkey-search",
+  "date": "2026-11-18T22:45:41",
+  "languages": {
+    "C++": 5074702,
+    "Python": 2284038,
+    "C": 221867,
+    "Shell": 106922,
+    "CMake": 103927,
+    "Dockerfile": 4161
+  },
+  "size": 7795617
+}

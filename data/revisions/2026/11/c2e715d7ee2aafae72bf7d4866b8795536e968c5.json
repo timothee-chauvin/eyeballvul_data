@@ -1,0 +1,16 @@
+{
+  "commit": "c2e715d7ee2aafae72bf7d4866b8795536e968c5",
+  "repo_url": "https://github.com/medusajs/medusa",
+  "date": "2026-11-26T14:57:19",
+  "languages": {
+    "TypeScript": 39468952,
+    "JavaScript": 5595419,
+    "Shell": 126931,
+    "Python": 15411,
+    "Handlebars": 14757,
+    "CSS": 6595,
+    "Dockerfile": 2241,
+    "HTML": 361
+  },
+  "size": 45230667
+}

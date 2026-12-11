@@ -1,0 +1,15 @@
+{
+  "commit": "883dd810a5331da6ffa554cf79f6e3d48b4822d9",
+  "repo_url": "https://github.com/usetrmnl/larapaper",
+  "date": "2026-10-21T18:12:13",
+  "languages": {
+    "PHP": 1266543,
+    "Blade": 570677,
+    "HTML": 25093,
+    "JavaScript": 16376,
+    "Liquid": 12099,
+    "Dockerfile": 4439,
+    "CSS": 3020
+  },
+  "size": 1898247
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "9da18d88c88f542671b24fc0433dd7d69dcb0132",
+  "repo_url": "https://github.com/alexpevzner/sane-airscan",
+  "date": "2026-07-21T17:59:23",
+  "languages": {
+    "C": 832215,
+    "Roff": 10350,
+    "Makefile": 6340,
+    "C++": 5402,
+    "Meson": 2449
+  },
+  "size": 856756
+}

@@ -1,0 +1,16 @@
+{
+  "commit": "62b5abb55e4ed197e20ff8f8cd1dee7ad43bbc76",
+  "repo_url": "https://github.com/codelitdev/courselit",
+  "date": "2026-07-22T19:31:13",
+  "languages": {
+    "TypeScript": 5441456,
+    "MDX": 204444,
+    "JavaScript": 156462,
+    "CSS": 34092,
+    "Astro": 27485,
+    "Shell": 5562,
+    "Pug": 5526,
+    "Dockerfile": 3357
+  },
+  "size": 5878384
+}

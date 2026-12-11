@@ -1,0 +1,15 @@
+{
+  "commit": "da69589f216de256975e63ab7aabfc570346e01a",
+  "repo_url": "https://github.com/edusoho/edusoho",
+  "date": "2017-12-25T11:30:45",
+  "languages": {
+    "JavaScript": 15134285,
+    "PHP": 9935624,
+    "Twig": 2838842,
+    "CSS": 2147593,
+    "Less": 1012357,
+    "HTML": 25218,
+    "Shell": 5106
+  },
+  "size": 31099025
+}

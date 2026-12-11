@@ -1,0 +1,17 @@
+{
+  "commit": "cb0aeee106ce4b1e1b0dab81b530405fd6dc88a1",
+  "repo_url": "https://github.com/kiwifs/kiwifs",
+  "date": "2026-09-29T01:37:38",
+  "languages": {
+    "Go": 3580554,
+    "TypeScript": 2144372,
+    "Python": 105327,
+    "CSS": 50691,
+    "JavaScript": 9756,
+    "HTML": 2887,
+    "Shell": 2179,
+    "Dockerfile": 1916,
+    "Makefile": 1351
+  },
+  "size": 5899033
+}

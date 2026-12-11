@@ -1,0 +1,14 @@
+{
+  "commit": "373ad6cac5fc69759a62d18d4b85d92413fc2695",
+  "repo_url": "https://github.com/giovantenne/lastsignal",
+  "date": "2026-12-05T14:35:29",
+  "languages": {
+    "Ruby": 300972,
+    "HTML": 195445,
+    "Dockerfile": 2606,
+    "Shell": 2596,
+    "JavaScript": 2135,
+    "CSS": 514
+  },
+  "size": 504268
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "0c131bb0d642fcdd1edb2c6fec02eccfe7f71a07",
+  "repo_url": "https://github.com/gptme/gptme",
+  "date": "2026-10-15T22:08:43",
+  "languages": {
+    "Python": 16827017,
+    "TypeScript": 2389505,
+    "JavaScript": 100810,
+    "Rust": 80776,
+    "Shell": 51039,
+    "HTML": 40801,
+    "CSS": 24742,
+    "Makefile": 19549,
+    "Kotlin": 5808,
+    "Dockerfile": 3319
+  },
+  "size": 19543366
+}

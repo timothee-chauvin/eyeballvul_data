@@ -1,0 +1,15 @@
+{
+  "commit": "9522ee82d26c1ea5a999d5cd3041cd0da3e29e82",
+  "repo_url": "https://github.com/cminyard/ser2net",
+  "date": "2026-07-30T11:50:11",
+  "languages": {
+    "C": 369041,
+    "Python": 106404,
+    "M4": 65093,
+    "Roff": 55933,
+    "Inno Setup": 3668,
+    "Makefile": 2140,
+    "Shell": 1954
+  },
+  "size": 604233
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "33740b7c61dbcaea2d85f3bfe3ea794d56132e27",
+  "repo_url": "https://github.com/hashicorp/packer",
+  "date": "2026-03-26T11:14:34",
+  "languages": {
+    "Go": 1659031,
+    "MDX": 518061,
+    "HCL": 80337,
+    "Shell": 20741,
+    "Makefile": 8306,
+    "JavaScript": 5227,
+    "Dockerfile": 3491,
+    "PowerShell": 3484,
+    "Python": 2218,
+    "Batchfile": 80
+  },
+  "size": 2300976
+}

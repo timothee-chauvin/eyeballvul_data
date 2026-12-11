@@ -1,0 +1,15 @@
+{
+  "commit": "b66174b8f7ea44efe8f1583b11361537f52a5c1a",
+  "repo_url": "https://github.com/timothepoznanski/poznote",
+  "date": "2026-12-07T10:23:59",
+  "languages": {
+    "JavaScript": 6917110,
+    "PHP": 6838264,
+    "CSS": 1720723,
+    "Python": 597501,
+    "Shell": 60081,
+    "HTML": 24236,
+    "Dockerfile": 10725
+  },
+  "size": 16168640
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "38ebbd4ac226c609d59a7bdb16afdb3eddcf8503",
+  "repo_url": "https://github.com/yunionio/cloudpods",
+  "date": "2026-11-14T01:15:59",
+  "languages": {
+    "Go": 26551416,
+    "Shell": 67904,
+    "Makefile": 14211,
+    "Python": 11014
+  },
+  "size": 26644545
+}

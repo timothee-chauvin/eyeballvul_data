@@ -1,0 +1,14 @@
+{
+  "commit": "937a24b1d6f5d5908a2af4e1524a8267756d9cef",
+  "repo_url": "https://github.com/szabodanika/microbin",
+  "date": "2026-03-08T20:36:07",
+  "languages": {
+    "Rust": 134943,
+    "HTML": 87325,
+    "JavaScript": 63732,
+    "CSS": 26764,
+    "Shell": 1138,
+    "Dockerfile": 749
+  },
+  "size": 314651
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "93be7d4abfd4233228f58ee1fbbcd76d91be66a4",
+  "repo_url": "https://github.com/ip7z/7zip",
+  "date": "2023-12-17T09:35:38",
+  "languages": {
+    "C++": 6111396,
+    "C": 1144967,
+    "Assembly": 126591,
+    "Makefile": 122562
+  },
+  "size": 7505516
+}

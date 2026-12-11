@@ -1,0 +1,14 @@
+{
+  "commit": "51a7391800ebd69fd53b28675a9ba0c8d0294400",
+  "repo_url": "https://github.com/django-import-export/django-import-export",
+  "date": "2026-11-09T22:29:24",
+  "languages": {
+    "Python": 658404,
+    "HTML": 13420,
+    "JavaScript": 2635,
+    "Makefile": 1806,
+    "Shell": 1384,
+    "CSS": 121
+  },
+  "size": 677770
+}

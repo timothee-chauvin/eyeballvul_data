@@ -1,0 +1,13 @@
+{
+  "commit": "8e7ece47f3c5a3908ef886d431c3dcc3feb56316",
+  "repo_url": "https://github.com/mongodb/mongo-python-driver",
+  "date": "2026-09-03T15:41:45",
+  "languages": {
+    "Python": 6666757,
+    "C": 202104,
+    "Shell": 36423,
+    "Just": 3945,
+    "Makefile": 103
+  },
+  "size": 6909332
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "55c5636f2b6022842d1827eae373c8e5f162a1a3",
+  "repo_url": "https://github.com/xorbitsai/inference",
+  "date": "2024-06-07T07:04:33",
+  "languages": {
+    "Python": 1272102,
+    "JavaScript": 170221,
+    "Dockerfile": 3346,
+    "CSS": 2223,
+    "HTML": 1722
+  },
+  "size": 1449614
+}

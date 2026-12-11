@@ -1,0 +1,12 @@
+{
+  "commit": "2ca36e4f1b0537a4c2d6aa861c76219810f47b26",
+  "repo_url": "https://github.com/eclipse-score/kyron",
+  "date": "2026-12-01T07:17:50",
+  "languages": {
+    "Rust": 964091,
+    "Python": 198883,
+    "Starlark": 27119,
+    "Shell": 9562
+  },
+  "size": 1199655
+}

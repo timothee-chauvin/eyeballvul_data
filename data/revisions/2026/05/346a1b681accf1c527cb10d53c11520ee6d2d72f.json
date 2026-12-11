@@ -1,0 +1,13 @@
+{
+  "commit": "346a1b681accf1c527cb10d53c11520ee6d2d72f",
+  "repo_url": "https://github.com/team-tea-time/laravel-forum",
+  "date": "2026-05-22T14:09:35",
+  "languages": {
+    "PHP": 417427,
+    "Blade": 291157,
+    "JavaScript": 10199,
+    "CSS": 3741,
+    "Dockerfile": 660
+  },
+  "size": 723184
+}

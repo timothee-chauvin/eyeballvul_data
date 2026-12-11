@@ -1,0 +1,11 @@
+{
+  "commit": "bbb75cef74190de3daf1d6344d9230c216bf1235",
+  "repo_url": "https://github.com/skilltrust/skill-detector",
+  "date": "2026-09-28T12:11:15",
+  "languages": {
+    "Go": 1175573,
+    "Shell": 7686,
+    "Makefile": 1582
+  },
+  "size": 1184841
+}

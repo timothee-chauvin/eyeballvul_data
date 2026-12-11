@@ -1,0 +1,13 @@
+{
+  "commit": "9b82aefb46da4c0f0a388d8f6656c39a62d7642c",
+  "repo_url": "https://github.com/supertokens/supertokens-node",
+  "date": "2026-07-24T09:26:44",
+  "languages": {
+    "JavaScript": 2578082,
+    "TypeScript": 2188319,
+    "Shell": 56141,
+    "HTML": 3051,
+    "Dockerfile": 586
+  },
+  "size": 4826179
+}

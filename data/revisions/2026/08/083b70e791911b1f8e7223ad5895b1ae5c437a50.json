@@ -1,0 +1,15 @@
+{
+  "commit": "083b70e791911b1f8e7223ad5895b1ae5c437a50",
+  "repo_url": "https://github.com/eduardolat/pgbackweb",
+  "date": "2026-08-28T06:29:47",
+  "languages": {
+    "Go": 437140,
+    "JavaScript": 24179,
+    "Dockerfile": 4473,
+    "Shell": 4373,
+    "CSS": 2245,
+    "TypeScript": 779,
+    "PLpgSQL": 416
+  },
+  "size": 473605
+}

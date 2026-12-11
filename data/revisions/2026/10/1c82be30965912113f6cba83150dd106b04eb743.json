@@ -1,0 +1,14 @@
+{
+  "commit": "1c82be30965912113f6cba83150dd106b04eb743",
+  "repo_url": "https://github.com/haxtheweb/haxcms-nodejs",
+  "date": "2026-10-10T03:42:39",
+  "languages": {
+    "JavaScript": 4174168,
+    "HTML": 67322,
+    "PHP": 52623,
+    "Dockerfile": 3180,
+    "CSS": 1028,
+    "Shell": 439
+  },
+  "size": 4298760
+}

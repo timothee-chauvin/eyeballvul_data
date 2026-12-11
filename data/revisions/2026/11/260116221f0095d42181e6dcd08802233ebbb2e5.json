@@ -1,0 +1,16 @@
+{
+  "commit": "260116221f0095d42181e6dcd08802233ebbb2e5",
+  "repo_url": "https://github.com/izaccavalheiro/anonyma",
+  "date": "2026-11-24T06:26:06",
+  "languages": {
+    "TypeScript": 1769221,
+    "Rust": 384475,
+    "JavaScript": 182153,
+    "Go": 49968,
+    "Python": 44090,
+    "CSS": 5136,
+    "C": 4422,
+    "Dockerfile": 1693
+  },
+  "size": 2441158
+}

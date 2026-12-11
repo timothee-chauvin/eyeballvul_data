@@ -1,0 +1,15 @@
+{
+  "commit": "35db9ab35b41af4c43a982807339e3720952446f",
+  "repo_url": "https://github.com/ocelot-collab/ocelot",
+  "date": "2026-06-08T12:29:45",
+  "languages": {
+    "Python": 3237312,
+    "C++": 64181,
+    "CSS": 26607,
+    "C": 7235,
+    "Makefile": 1357,
+    "Batchfile": 84,
+    "Shell": 58
+  },
+  "size": 3336834
+}

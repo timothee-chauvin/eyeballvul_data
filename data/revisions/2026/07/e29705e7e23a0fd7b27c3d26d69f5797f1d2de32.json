@@ -1,0 +1,18 @@
+{
+  "commit": "e29705e7e23a0fd7b27c3d26d69f5797f1d2de32",
+  "repo_url": "https://github.com/opena2a-org/agent-identity-management",
+  "date": "2026-07-06T18:35:56",
+  "languages": {
+    "Go": 5846067,
+    "TypeScript": 3251995,
+    "Python": 1237306,
+    "Java": 969694,
+    "Shell": 171221,
+    "PLpgSQL": 79481,
+    "JavaScript": 39974,
+    "HTML": 18339,
+    "Makefile": 8735,
+    "CSS": 2222
+  },
+  "size": 11625034
+}

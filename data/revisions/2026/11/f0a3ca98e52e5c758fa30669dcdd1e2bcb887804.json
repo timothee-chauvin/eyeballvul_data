@@ -1,0 +1,12 @@
+{
+  "commit": "f0a3ca98e52e5c758fa30669dcdd1e2bcb887804",
+  "repo_url": "https://github.com/kima-org/kima",
+  "date": "2026-11-30T13:26:41",
+  "languages": {
+    "C++": 1361164,
+    "Python": 924617,
+    "CMake": 13327,
+    "C": 404
+  },
+  "size": 2299512
+}

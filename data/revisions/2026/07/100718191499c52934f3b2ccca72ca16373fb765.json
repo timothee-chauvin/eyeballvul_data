@@ -1,0 +1,11 @@
+{
+  "commit": "100718191499c52934f3b2ccca72ca16373fb765",
+  "repo_url": "https://github.com/sgasser/pasteguard",
+  "date": "2026-07-30T21:24:50",
+  "languages": {
+    "TypeScript": 529247,
+    "Python": 63814,
+    "Dockerfile": 5178
+  },
+  "size": 598239
+}

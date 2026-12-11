@@ -1,0 +1,16 @@
+{
+  "commit": "3a5ed2b88e5d5a5f9b2c7fe02d012b50fd19e3c0",
+  "repo_url": "https://github.com/tursodatabase/agentfs",
+  "date": "2026-03-25T07:51:03",
+  "languages": {
+    "Rust": 1438799,
+    "Go": 390778,
+    "TypeScript": 270049,
+    "Python": 182814,
+    "C": 86751,
+    "Shell": 47400,
+    "Dockerfile": 3767,
+    "Makefile": 1109
+  },
+  "size": 2421467
+}

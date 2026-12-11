@@ -1,0 +1,17 @@
+{
+  "commit": "0e011f57f751c77a906eba7fde3cd8765290ab01",
+  "repo_url": "https://github.com/fosrl/pangolin",
+  "date": "2026-11-20T21:02:19",
+  "languages": {
+    "TypeScript": 12558396,
+    "Go": 70848,
+    "JavaScript": 45349,
+    "Makefile": 21197,
+    "CSS": 6535,
+    "Python": 4886,
+    "Shell": 4851,
+    "Witcher Script": 3466,
+    "Dockerfile": 3321
+  },
+  "size": 12718849
+}

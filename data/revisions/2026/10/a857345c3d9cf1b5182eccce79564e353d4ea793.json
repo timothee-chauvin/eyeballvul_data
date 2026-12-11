@@ -1,0 +1,13 @@
+{
+  "commit": "a857345c3d9cf1b5182eccce79564e353d4ea793",
+  "repo_url": "https://github.com/chibisafe/chibisafe",
+  "date": "2026-10-22T09:04:37",
+  "languages": {
+    "TypeScript": 777044,
+    "JavaScript": 7286,
+    "CSS": 3223,
+    "MDX": 2659,
+    "Dockerfile": 1046
+  },
+  "size": 791258
+}

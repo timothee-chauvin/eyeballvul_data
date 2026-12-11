@@ -1,0 +1,14 @@
+{
+  "commit": "9972876f86cb9db1d012dcc170dd891aaf554221",
+  "repo_url": "https://github.com/shelldao/shell-chain",
+  "date": "2026-07-11T17:14:21",
+  "languages": {
+    "Rust": 3808813,
+    "Shell": 150870,
+    "Solidity": 13311,
+    "Python": 8648,
+    "Makefile": 1534,
+    "Dockerfile": 1455
+  },
+  "size": 3984631
+}

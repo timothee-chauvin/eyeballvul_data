@@ -1,0 +1,12 @@
+{
+  "commit": "dc6eff65a352d2b6677afd5ed6d682c1dd681665",
+  "repo_url": "https://github.com/rabbitmq/cluster-operator",
+  "date": "2026-04-16T07:09:56",
+  "languages": {
+    "Go": 776508,
+    "Makefile": 26808,
+    "Shell": 12958,
+    "Dockerfile": 2564
+  },
+  "size": 818838
+}

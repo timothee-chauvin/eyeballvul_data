@@ -1,0 +1,21 @@
+{
+  "commit": "568affa5cbb3a67fbb9859e7556ed2b72274a62b",
+  "repo_url": "https://github.com/fesiong/anqicms",
+  "date": "2026-11-12T00:24:33",
+  "languages": {
+    "Go": 4895491,
+    "TypeScript": 3579128,
+    "HTML": 187083,
+    "PHP": 127821,
+    "JavaScript": 76741,
+    "Less": 60632,
+    "CSS": 33166,
+    "Python": 5779,
+    "Shell": 2835,
+    "Makefile": 1883,
+    "Dockerfile": 1414,
+    "Batchfile": 732,
+    "Assembly": 601
+  },
+  "size": 8973306
+}

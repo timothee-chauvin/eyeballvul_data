@@ -1,0 +1,11 @@
+{
+  "commit": "2b03948fb85ed8a16b5fee44a399ed010997a57a",
+  "repo_url": "https://github.com/bitnami/charts",
+  "date": "2020-11-26T10:11:23",
+  "languages": {
+    "Mustache": 586243,
+    "Smarty": 82217,
+    "Shell": 13160
+  },
+  "size": 681620
+}

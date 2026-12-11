@@ -1,0 +1,17 @@
+{
+  "commit": "861fc7757e9586919abac678987d0c033ce88045",
+  "repo_url": "https://github.com/qwed-ai/qwed-verification",
+  "date": "2026-04-04T09:44:10",
+  "languages": {
+    "Python": 2005603,
+    "HTML": 343895,
+    "Go": 26142,
+    "TypeScript": 20718,
+    "PowerShell": 19006,
+    "Rust": 9924,
+    "Dockerfile": 2837,
+    "Shell": 1018,
+    "Batchfile": 192
+  },
+  "size": 2429335
+}

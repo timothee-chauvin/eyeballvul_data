@@ -1,0 +1,15 @@
+{
+  "commit": "e681152f214b65387f875aad96a4726994533a0b",
+  "repo_url": "https://github.com/jupyter/nbconvert",
+  "date": "2026-10-12T09:11:02",
+  "languages": {
+    "Python": 501755,
+    "Jupyter Notebook": 367170,
+    "Jinja": 99421,
+    "CSS": 2400,
+    "Makefile": 682,
+    "Smarty": 257,
+    "JavaScript": 37
+  },
+  "size": 971722
+}

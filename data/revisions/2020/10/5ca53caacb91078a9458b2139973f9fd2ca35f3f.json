@@ -1,0 +1,26 @@
+{
+  "commit": "5ca53caacb91078a9458b2139973f9fd2ca35f3f",
+  "repo_url": "https://github.com/ballerina-platform/ballerina-lang",
+  "date": "2020-10-23T14:00:29",
+  "languages": {
+    "Java": 23464093,
+    "Ballerina": 10459224,
+    "HTML": 840978,
+    "TypeScript": 782457,
+    "Less": 67979,
+    "ANTLR": 58234,
+    "Handlebars": 46957,
+    "Mustache": 36492,
+    "Shell": 33055,
+    "JavaScript": 26764,
+    "Batchfile": 24795,
+    "CSS": 23051,
+    "Groovy": 13084,
+    "Nunjucks": 8405,
+    "XSLT": 2850,
+    "SCSS": 2697,
+    "Rust": 1731,
+    "Dockerfile": 962
+  },
+  "size": 35893808
+}

@@ -1,0 +1,17 @@
+{
+  "commit": "03114b667914054d48f0dd27698db04da5e07a13",
+  "repo_url": "https://github.com/bagisto/bagisto",
+  "date": "2026-11-18T09:08:56",
+  "languages": {
+    "PHP": 18982725,
+    "Blade": 5253306,
+    "TypeScript": 1188795,
+    "JavaScript": 87812,
+    "CSS": 36585,
+    "Dockerfile": 27735,
+    "Shell": 18978,
+    "Hack": 411,
+    "Pawn": 316
+  },
+  "size": 25596663
+}

@@ -1,0 +1,21 @@
+{
+  "commit": "3ba43aeff234a535e5e8a9145c719653e44eaea8",
+  "repo_url": "https://github.com/lmcache/lmcache",
+  "date": "2026-09-04T19:26:08",
+  "languages": {
+    "Python": 13390880,
+    "Go": 611831,
+    "Shell": 457215,
+    "C++": 317759,
+    "Cuda": 164642,
+    "Rust": 137437,
+    "JavaScript": 68479,
+    "Makefile": 26362,
+    "HTML": 25213,
+    "Dockerfile": 8608,
+    "C": 7139,
+    "CSS": 6861,
+    "CMake": 306
+  },
+  "size": 15222732
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "33b8fe80e455a54aa670d43491b5142db0dabb61",
+  "repo_url": "https://github.com/jonwiggins/xmloxide",
+  "date": "2026-05-04T05:56:47",
+  "languages": {
+    "Rust": 2252908,
+    "C": 45048,
+    "Shell": 6008,
+    "Makefile": 1559
+  },
+  "size": 2305523
+}

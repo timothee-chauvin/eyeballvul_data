@@ -1,0 +1,11 @@
+{
+  "commit": "0e87984bc07b9e32fb20bf42eedc864d36d30b4c",
+  "repo_url": "https://github.com/bitcrowd/chromic_pdf",
+  "date": "2026-10-12T15:02:48",
+  "languages": {
+    "Elixir": 219576,
+    "HTML": 8337,
+    "PostScript": 774
+  },
+  "size": 228687
+}

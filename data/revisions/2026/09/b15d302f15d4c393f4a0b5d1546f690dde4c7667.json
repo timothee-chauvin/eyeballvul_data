@@ -1,0 +1,22 @@
+{
+  "commit": "b15d302f15d4c393f4a0b5d1546f690dde4c7667",
+  "repo_url": "https://github.com/chiaki-ng/chiaki-ng",
+  "date": "2026-09-14T21:35:28",
+  "languages": {
+    "C": 1327127,
+    "C++": 986025,
+    "QML": 451042,
+    "GLSL": 334381,
+    "Kotlin": 160359,
+    "CMake": 78691,
+    "Shell": 55254,
+    "Go": 10318,
+    "Inno Setup": 4392,
+    "Python": 4118,
+    "Objective-C": 1229,
+    "Ruby": 799,
+    "HTML": 486,
+    "Batchfile": 308
+  },
+  "size": 3414529
+}

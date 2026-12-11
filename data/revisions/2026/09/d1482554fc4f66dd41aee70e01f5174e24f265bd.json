@@ -1,0 +1,15 @@
+{
+  "commit": "d1482554fc4f66dd41aee70e01f5174e24f265bd",
+  "repo_url": "https://github.com/kserve/kserve",
+  "date": "2026-09-24T20:10:37",
+  "languages": {
+    "Go": 6790025,
+    "Python": 3693309,
+    "Shell": 386534,
+    "Dockerfile": 70726,
+    "Makefile": 57322,
+    "Smarty": 50610,
+    "Procfile": 44
+  },
+  "size": 11048570
+}

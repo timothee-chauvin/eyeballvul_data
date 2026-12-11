@@ -1,0 +1,17 @@
+{
+  "commit": "efe0545948c18308018f5d70df737e0c469e0245",
+  "repo_url": "https://github.com/mindsdb/cowork-server",
+  "date": "2026-12-06T09:21:54",
+  "languages": {
+    "Python": 20187014,
+    "JavaScript": 94121,
+    "Shell": 6918,
+    "Dockerfile": 6479,
+    "Makefile": 2180,
+    "CSS": 1373,
+    "Mako": 704,
+    "HTML": 697,
+    "Smarty": 659
+  },
+  "size": 20300145
+}

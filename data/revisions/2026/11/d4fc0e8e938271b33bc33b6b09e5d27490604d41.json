@@ -1,0 +1,12 @@
+{
+  "commit": "d4fc0e8e938271b33bc33b6b09e5d27490604d41",
+  "repo_url": "https://github.com/gopcua/opcua",
+  "date": "2026-11-25T06:52:55",
+  "languages": {
+    "Go": 1504952,
+    "Python": 7202,
+    "Makefile": 1564,
+    "Shell": 1403
+  },
+  "size": 1515121
+}

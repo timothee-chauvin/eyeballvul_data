@@ -1,0 +1,17 @@
+{
+  "commit": "21a79bf3f9e8a5142b631c3b028571ef981f919c",
+  "repo_url": "https://github.com/vincentmakes/turbo-ea",
+  "date": "2026-07-04T13:09:59",
+  "languages": {
+    "TypeScript": 5301238,
+    "Python": 5047808,
+    "Dockerfile": 20142,
+    "CSS": 18903,
+    "Shell": 13582,
+    "JavaScript": 10821,
+    "Makefile": 4557,
+    "HTML": 754,
+    "Mako": 602
+  },
+  "size": 10418407
+}

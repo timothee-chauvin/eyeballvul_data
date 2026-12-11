@@ -1,0 +1,17 @@
+{
+  "commit": "44c4e15e3eb9e3390a3b0a4c3291f2d0ac20f2c0",
+  "repo_url": "https://github.com/appflowy-io/appflowy-web",
+  "date": "2026-10-25T02:17:58",
+  "languages": {
+    "TypeScript": 22544689,
+    "JavaScript": 715605,
+    "Gherkin": 709281,
+    "SCSS": 73398,
+    "CSS": 55205,
+    "Shell": 25158,
+    "HTML": 11799,
+    "Rust": 1653,
+    "Dockerfile": 965
+  },
+  "size": 24137753
+}

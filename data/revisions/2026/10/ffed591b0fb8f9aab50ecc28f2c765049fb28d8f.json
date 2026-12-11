@@ -1,0 +1,11 @@
+{
+  "commit": "ffed591b0fb8f9aab50ecc28f2c765049fb28d8f",
+  "repo_url": "https://github.com/dotnet/core",
+  "date": "2026-10-13T19:12:21",
+  "languages": {
+    "PowerShell": 52076,
+    "C#": 9734,
+    "Shell": 5074
+  },
+  "size": 66884
+}

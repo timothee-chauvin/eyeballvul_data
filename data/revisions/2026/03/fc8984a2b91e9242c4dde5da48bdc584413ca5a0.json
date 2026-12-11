@@ -1,0 +1,14 @@
+{
+  "commit": "fc8984a2b91e9242c4dde5da48bdc584413ca5a0",
+  "repo_url": "https://github.com/authorizerdev/authorizer",
+  "date": "2026-03-20T17:34:13",
+  "languages": {
+    "Go": 1030732,
+    "TypeScript": 159113,
+    "Makefile": 4928,
+    "Dockerfile": 2344,
+    "Shell": 1318,
+    "CSS": 554
+  },
+  "size": 1198989
+}

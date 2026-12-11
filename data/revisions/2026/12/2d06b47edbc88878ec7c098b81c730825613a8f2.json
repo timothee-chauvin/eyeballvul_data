@@ -1,0 +1,18 @@
+{
+  "commit": "2d06b47edbc88878ec7c098b81c730825613a8f2",
+  "repo_url": "https://github.com/flagsmith/flagsmith",
+  "date": "2026-12-03T18:42:37",
+  "languages": {
+    "Python": 7815552,
+    "TypeScript": 3953119,
+    "JavaScript": 358353,
+    "SCSS": 178528,
+    "HTML": 35524,
+    "Makefile": 10544,
+    "Dockerfile": 9800,
+    "Handlebars": 4753,
+    "Shell": 2395,
+    "Procfile": 137
+  },
+  "size": 12368705
+}

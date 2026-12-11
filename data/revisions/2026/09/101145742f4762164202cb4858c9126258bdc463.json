@@ -1,0 +1,17 @@
+{
+  "commit": "101145742f4762164202cb4858c9126258bdc463",
+  "repo_url": "https://github.com/navidrome/navidrome",
+  "date": "2026-09-23T22:42:11",
+  "languages": {
+    "Go": 6804162,
+    "JavaScript": 1235000,
+    "Rust": 181823,
+    "Makefile": 18369,
+    "Shell": 15723,
+    "Python": 9453,
+    "Dockerfile": 8994,
+    "HTML": 3044,
+    "CSS": 397
+  },
+  "size": 8276965
+}

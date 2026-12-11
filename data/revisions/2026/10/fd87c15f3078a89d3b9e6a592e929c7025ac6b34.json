@@ -1,0 +1,15 @@
+{
+  "commit": "fd87c15f3078a89d3b9e6a592e929c7025ac6b34",
+  "repo_url": "https://github.com/bug-ops/exarch",
+  "date": "2026-10-26T15:25:49",
+  "languages": {
+    "Rust": 3425075,
+    "JavaScript": 122317,
+    "Python": 109589,
+    "Shell": 30451,
+    "Java": 2041,
+    "Go": 1122,
+    "Dockerfile": 155
+  },
+  "size": 3690750
+}

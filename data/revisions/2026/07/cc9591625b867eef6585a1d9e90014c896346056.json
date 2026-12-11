@@ -1,0 +1,17 @@
+{
+  "commit": "cc9591625b867eef6585a1d9e90014c896346056",
+  "repo_url": "https://github.com/aidenlx/zotlit",
+  "date": "2026-07-28T17:19:23",
+  "languages": {
+    "TypeScript": 2448143,
+    "MDX": 259279,
+    "Python": 89650,
+    "HTML": 71651,
+    "JavaScript": 30256,
+    "CSS": 19792,
+    "Fluent": 6919,
+    "Liquid": 1591,
+    "Shell": 1164
+  },
+  "size": 2928445
+}

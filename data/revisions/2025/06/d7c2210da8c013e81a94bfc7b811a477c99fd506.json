@@ -1,0 +1,17 @@
+{
+  "commit": "d7c2210da8c013e81a94bfc7b811a477c99fd506",
+  "repo_url": "https://github.com/bilibili/gpt-sovits",
+  "date": "2025-06-06T02:30:17",
+  "languages": {
+    "Python": 1696286,
+    "Jupyter Notebook": 15314,
+    "Shell": 13478,
+    "Cuda": 10328,
+    "C": 6731,
+    "Dockerfile": 1584,
+    "C++": 977,
+    "PowerShell": 236,
+    "Batchfile": 168
+  },
+  "size": 1745102
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "f191449dd20f792479fe95dbc10db41b4845efbf",
+  "repo_url": "https://github.com/cesnet/libnetconf2",
+  "date": "2026-10-13T12:40:52",
+  "languages": {
+    "C": 2002872,
+    "CMake": 61325,
+    "Shell": 1930,
+    "Makefile": 226
+  },
+  "size": 2066353
+}

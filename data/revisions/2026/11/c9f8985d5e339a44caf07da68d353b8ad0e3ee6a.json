@@ -1,0 +1,19 @@
+{
+  "commit": "c9f8985d5e339a44caf07da68d353b8ad0e3ee6a",
+  "repo_url": "https://github.com/postgresql-interfaces/psqlodbc",
+  "date": "2026-11-29T17:20:05",
+  "languages": {
+    "C": 2453285,
+    "PowerShell": 65892,
+    "C++": 53591,
+    "Rich Text Format": 47684,
+    "Makefile": 18232,
+    "M4": 15249,
+    "Shell": 3507,
+    "PLpgSQL": 3067,
+    "Dockerfile": 2091,
+    "Batchfile": 1366,
+    "HTML": 1251
+  },
+  "size": 2665215
+}

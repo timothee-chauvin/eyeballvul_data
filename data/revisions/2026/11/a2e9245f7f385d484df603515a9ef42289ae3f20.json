@@ -1,0 +1,16 @@
+{
+  "commit": "a2e9245f7f385d484df603515a9ef42289ae3f20",
+  "repo_url": "https://github.com/rejetto/hfs",
+  "date": "2026-11-07T23:09:40",
+  "languages": {
+    "TypeScript": 1941676,
+    "SCSS": 33132,
+    "Shell": 21613,
+    "JavaScript": 20822,
+    "CSS": 16108,
+    "HTML": 2566,
+    "Dockerfile": 2260,
+    "Batchfile": 560
+  },
+  "size": 2038737
+}

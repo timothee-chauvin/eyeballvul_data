@@ -1,0 +1,15 @@
+{
+  "commit": "17d7580d6407802f85855d2cc9190634e2c95624",
+  "repo_url": "https://github.com/google/sentencepiece",
+  "date": "2024-02-19T08:06:52",
+  "languages": {
+    "C++": 8296189,
+    "Python": 88491,
+    "SWIG": 72121,
+    "CMake": 67532,
+    "Jupyter Notebook": 48720,
+    "Perl": 8641,
+    "Shell": 880
+  },
+  "size": 8582574
+}

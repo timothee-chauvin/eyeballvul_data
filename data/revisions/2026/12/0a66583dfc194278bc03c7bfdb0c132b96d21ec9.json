@@ -1,0 +1,21 @@
+{
+  "commit": "0a66583dfc194278bc03c7bfdb0c132b96d21ec9",
+  "repo_url": "https://github.com/ekkolearnai/ekko-studio",
+  "date": "2026-12-02T05:27:03",
+  "languages": {
+    "TypeScript": 15359749,
+    "Vue": 3755411,
+    "JavaScript": 633713,
+    "Python": 515110,
+    "C++": 495359,
+    "SCSS": 50087,
+    "NSIS": 9208,
+    "Shell": 9079,
+    "HTML": 5087,
+    "Dockerfile": 1998,
+    "CSS": 1383,
+    "PowerShell": 1137,
+    "CMake": 889
+  },
+  "size": 20838210
+}

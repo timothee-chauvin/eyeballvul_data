@@ -1,0 +1,13 @@
+{
+  "commit": "c11538fc380abc393c341b1ad09d854e01e47675",
+  "repo_url": "https://github.com/openairinterface/oai-cn5g-amf",
+  "date": "2026-10-29T11:48:02",
+  "languages": {
+    "C++": 1592935,
+    "Groovy": 42324,
+    "CMake": 27474,
+    "C": 15001,
+    "Shell": 10461
+  },
+  "size": 1688195
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "f11734a7f3b9c83fb98ca0ba7856478dccf6f392",
+  "repo_url": "https://github.com/fupdec/mediachips",
+  "date": "2026-11-22T06:20:50",
+  "languages": {
+    "TypeScript": 11469168,
+    "JavaScript": 7201006,
+    "Vue": 4093063,
+    "SCSS": 299026,
+    "Swift": 39643,
+    "CSS": 13290,
+    "HTML": 5479,
+    "Lua": 3845,
+    "Dockerfile": 2763,
+    "Shell": 1894
+  },
+  "size": 23129177
+}

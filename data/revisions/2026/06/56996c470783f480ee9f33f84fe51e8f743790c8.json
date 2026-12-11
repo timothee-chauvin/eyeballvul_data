@@ -1,0 +1,13 @@
+{
+  "commit": "56996c470783f480ee9f33f84fe51e8f743790c8",
+  "repo_url": "https://github.com/case-contract-testing/contract-case",
+  "date": "2026-06-04T13:41:55",
+  "languages": {
+    "TypeScript": 1374183,
+    "Java": 451086,
+    "JavaScript": 423461,
+    "MDX": 21797,
+    "Shell": 7551
+  },
+  "size": 2278078
+}

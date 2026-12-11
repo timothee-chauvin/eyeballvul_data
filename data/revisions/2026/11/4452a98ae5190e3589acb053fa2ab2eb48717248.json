@@ -1,0 +1,15 @@
+{
+  "commit": "4452a98ae5190e3589acb053fa2ab2eb48717248",
+  "repo_url": "https://github.com/rqlite/rqlite",
+  "date": "2026-11-19T12:08:45",
+  "languages": {
+    "Go": 3081838,
+    "Python": 183526,
+    "JavaScript": 47590,
+    "CSS": 38693,
+    "Shell": 23100,
+    "HTML": 12914,
+    "Dockerfile": 3199
+  },
+  "size": 3390860
+}

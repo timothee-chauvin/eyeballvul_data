@@ -1,0 +1,14 @@
+{
+  "commit": "99a231d746fe970fa908a0480173eada471eec18",
+  "repo_url": "https://github.com/mantinedev/mantine",
+  "date": "2026-12-04T08:25:32",
+  "languages": {
+    "TypeScript": 14670252,
+    "MDX": 1848339,
+    "CSS": 554267,
+    "JavaScript": 4870,
+    "HTML": 125,
+    "Shell": 106
+  },
+  "size": 17077959
+}

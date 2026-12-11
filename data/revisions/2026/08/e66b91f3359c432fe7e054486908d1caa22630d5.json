@@ -1,0 +1,18 @@
+{
+  "commit": "e66b91f3359c432fe7e054486908d1caa22630d5",
+  "repo_url": "https://github.com/cminyard/gensio",
+  "date": "2026-08-12T00:45:29",
+  "languages": {
+    "C": 3131534,
+    "Python": 269463,
+    "M4": 156720,
+    "C++": 101390,
+    "SWIG": 96336,
+    "Makefile": 51239,
+    "Go": 38717,
+    "Roff": 35623,
+    "Inno Setup": 12264,
+    "Shell": 10063
+  },
+  "size": 3903349
+}

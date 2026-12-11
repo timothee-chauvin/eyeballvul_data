@@ -1,0 +1,13 @@
+{
+  "commit": "eba4619471eb8edcb4beb6681fb838f5762658cf",
+  "repo_url": "https://github.com/dkorecko/ticky",
+  "date": "2026-01-02T16:58:45",
+  "languages": {
+    "HTML": 335243,
+    "C#": 260335,
+    "CSS": 99808,
+    "JavaScript": 15704,
+    "Dockerfile": 1352
+  },
+  "size": 712442
+}

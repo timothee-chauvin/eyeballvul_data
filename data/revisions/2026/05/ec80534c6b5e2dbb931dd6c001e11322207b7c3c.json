@@ -1,0 +1,19 @@
+{
+  "commit": "ec80534c6b5e2dbb931dd6c001e11322207b7c3c",
+  "repo_url": "https://github.com/butterbase-ai/butterbase",
+  "date": "2026-05-24T05:06:45",
+  "languages": {
+    "TypeScript": 3638180,
+    "PLpgSQL": 103252,
+    "JavaScript": 70575,
+    "Python": 59938,
+    "Shell": 17531,
+    "Astro": 16908,
+    "MDX": 4086,
+    "Dockerfile": 2783,
+    "CSS": 2516,
+    "HTML": 365,
+    "Makefile": 224
+  },
+  "size": 3916358
+}

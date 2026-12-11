@@ -1,0 +1,14 @@
+{
+  "commit": "77dddd5e8a47f8391f41daa7006ad59d4fa7ed9b",
+  "repo_url": "https://github.com/liketrek/trek",
+  "date": "2026-08-27T11:22:39",
+  "languages": {
+    "TypeScript": 34357593,
+    "CSS": 243951,
+    "JavaScript": 187147,
+    "HTML": 48938,
+    "Dockerfile": 7421,
+    "Smarty": 487
+  },
+  "size": 34845537
+}

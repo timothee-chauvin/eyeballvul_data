@@ -1,0 +1,14 @@
+{
+  "commit": "9611a91d748d950c27b00d5578a4f17dfa4a3601",
+  "repo_url": "https://github.com/waterholeforum/core",
+  "date": "2026-11-09T23:51:41",
+  "languages": {
+    "PHP": 1085315,
+    "Blade": 249329,
+    "Fluent": 154781,
+    "TypeScript": 121342,
+    "CSS": 91301,
+    "JavaScript": 576
+  },
+  "size": 1702644
+}

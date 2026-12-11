@@ -1,0 +1,19 @@
+{
+  "commit": "a13c68cb7078d43b66fb398db3d610e513b6d77a",
+  "repo_url": "https://github.com/baarai/artex",
+  "date": "2026-11-11T23:17:29",
+  "languages": {
+    "Go": 4274051,
+    "TypeScript": 2125637,
+    "PLpgSQL": 92865,
+    "Python": 91261,
+    "JavaScript": 39313,
+    "Shell": 37307,
+    "CSS": 19546,
+    "Dockerfile": 10356,
+    "PHP": 1856,
+    "HTML": 1580,
+    "Batchfile": 1211
+  },
+  "size": 6694983
+}

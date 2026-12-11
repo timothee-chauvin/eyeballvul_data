@@ -1,0 +1,14 @@
+{
+  "commit": "68e9b3a08dad139119602728111a2dd7fb76a409",
+  "repo_url": "https://github.com/pandora-analysis/pandora",
+  "date": "2026-10-28T12:37:35",
+  "languages": {
+    "Python": 381832,
+    "HTML": 112140,
+    "JavaScript": 27772,
+    "CSS": 3143,
+    "Dockerfile": 1351,
+    "Shell": 968
+  },
+  "size": 527206
+}

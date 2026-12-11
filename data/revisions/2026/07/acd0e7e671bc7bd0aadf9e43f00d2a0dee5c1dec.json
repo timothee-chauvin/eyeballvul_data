@@ -1,0 +1,14 @@
+{
+  "commit": "acd0e7e671bc7bd0aadf9e43f00d2a0dee5c1dec",
+  "repo_url": "https://github.com/eclipse-ee4j/mojarra",
+  "date": "2026-07-14T17:31:32",
+  "languages": {
+    "Java": 5303438,
+    "TypeScript": 328253,
+    "HTML": 85175,
+    "CSS": 8418,
+    "XSLT": 2414,
+    "JavaScript": 1981
+  },
+  "size": 5729679
+}

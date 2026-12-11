@@ -1,0 +1,12 @@
+{
+  "commit": "6f744d46ce743abfa1fbc88fec3308216ecf8948",
+  "repo_url": "https://github.com/lanl/dsi",
+  "date": "2026-10-27T04:08:11",
+  "languages": {
+    "Python": 1700779,
+    "Jupyter Notebook": 384171,
+    "Shell": 2978,
+    "Batchfile": 355
+  },
+  "size": 2088283
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "20b001b661ae2cb407a13be0336e73580de4d26c",
+  "repo_url": "https://github.com/mongodb/node-mongodb-native",
+  "date": "2026-09-28T16:00:00",
+  "languages": {
+    "TypeScript": 4582805,
+    "JavaScript": 313218,
+    "Shell": 40908,
+    "Python": 16425,
+    "Makefile": 2936
+  },
+  "size": 4956292
+}

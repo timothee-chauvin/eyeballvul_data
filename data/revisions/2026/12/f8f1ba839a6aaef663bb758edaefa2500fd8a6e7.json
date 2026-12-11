@@ -1,0 +1,13 @@
+{
+  "commit": "f8f1ba839a6aaef663bb758edaefa2500fd8a6e7",
+  "repo_url": "https://github.com/vega/vega-embed",
+  "date": "2026-12-08T17:14:59",
+  "languages": {
+    "TypeScript": 45445,
+    "HTML": 9166,
+    "JavaScript": 4190,
+    "SCSS": 2783,
+    "Shell": 165
+  },
+  "size": 61749
+}

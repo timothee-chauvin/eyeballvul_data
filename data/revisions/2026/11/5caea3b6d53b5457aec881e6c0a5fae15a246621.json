@@ -1,0 +1,26 @@
+{
+  "commit": "5caea3b6d53b5457aec881e6c0a5fae15a246621",
+  "repo_url": "https://github.com/oblien/openship",
+  "date": "2026-11-12T20:39:26",
+  "languages": {
+    "TypeScript": 50143112,
+    "MDX": 2262156,
+    "Shell": 405964,
+    "JavaScript": 365250,
+    "CSS": 269290,
+    "Lua": 110404,
+    "Go": 75966,
+    "PLpgSQL": 66221,
+    "Python": 40368,
+    "Dockerfile": 32812,
+    "PowerShell": 9938,
+    "XSLT": 9386,
+    "Java": 546,
+    "Kotlin": 487,
+    "Rust": 382,
+    "PHP": 289,
+    "C#": 219,
+    "Sieve": 116
+  },
+  "size": 53792906
+}

@@ -1,0 +1,18 @@
+{
+  "commit": "10071472dac0566ddb4de3651ce171e58cd286a7",
+  "repo_url": "https://github.com/ovexro/dockpanel",
+  "date": "2026-11-24T16:45:41",
+  "languages": {
+    "Rust": 6359824,
+    "Shell": 3085380,
+    "TypeScript": 2534491,
+    "CSS": 57359,
+    "PLpgSQL": 9228,
+    "JavaScript": 9069,
+    "Typst": 7679,
+    "Python": 4324,
+    "HTML": 2866,
+    "Dockerfile": 2398
+  },
+  "size": 12072618
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "ec213b5266755be292aae1c43de086d5832b937a",
+  "repo_url": "https://github.com/tumf/mcp-shell-server",
+  "date": "2026-07-02T04:57:48",
+  "languages": {
+    "Python": 226864,
+    "Shell": 2077,
+    "Makefile": 710,
+    "Dockerfile": 537
+  },
+  "size": 230188
+}

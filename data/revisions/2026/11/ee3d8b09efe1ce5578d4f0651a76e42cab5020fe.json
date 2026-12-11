@@ -1,0 +1,18 @@
+{
+  "commit": "ee3d8b09efe1ce5578d4f0651a76e42cab5020fe",
+  "repo_url": "https://github.com/opencloud-eu/web",
+  "date": "2026-11-11T11:45:54",
+  "languages": {
+    "TypeScript": 6917191,
+    "Vue": 1688878,
+    "Gherkin": 293158,
+    "Starlark": 69280,
+    "CSS": 27399,
+    "Shell": 9867,
+    "JavaScript": 8597,
+    "HTML": 8030,
+    "Makefile": 2369,
+    "Dockerfile": 1421
+  },
+  "size": 9026190
+}

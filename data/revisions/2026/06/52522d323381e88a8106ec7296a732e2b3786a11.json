@@ -1,0 +1,11 @@
+{
+  "commit": "52522d323381e88a8106ec7296a732e2b3786a11",
+  "repo_url": "https://github.com/ronaldhensbergen/composable-data-stack",
+  "date": "2026-06-22T17:35:31",
+  "languages": {
+    "Python": 135645,
+    "Makefile": 399,
+    "Dockerfile": 211
+  },
+  "size": 136255
+}

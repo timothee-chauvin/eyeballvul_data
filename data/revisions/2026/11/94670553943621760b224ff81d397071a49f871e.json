@@ -1,0 +1,12 @@
+{
+  "commit": "94670553943621760b224ff81d397071a49f871e",
+  "repo_url": "https://github.com/openfga/helm-charts",
+  "date": "2026-11-05T18:43:59",
+  "languages": {
+    "Go": 76474,
+    "Smarty": 12596,
+    "Dockerfile": 832,
+    "Makefile": 331
+  },
+  "size": 90233
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "b498da1a6d09ca84ca204ac881df76900df19175",
+  "repo_url": "https://github.com/supertokens/supertokens-python",
+  "date": "2026-05-06T11:41:09",
+  "languages": {
+    "HTML": 9545188,
+    "Python": 3505308,
+    "JavaScript": 67445,
+    "Mako": 39504,
+    "Shell": 25986,
+    "Makefile": 1513,
+    "Dockerfile": 1432
+  },
+  "size": 13186376
+}

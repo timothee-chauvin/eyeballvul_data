@@ -1,0 +1,21 @@
+{
+  "commit": "5258ad93a0001852ce81596c5bafcce2adaec56f",
+  "repo_url": "https://github.com/multica-ai/multica",
+  "date": "2026-12-09T09:40:07",
+  "languages": {
+    "Go": 39659961,
+    "TypeScript": 30715668,
+    "MDX": 5791943,
+    "JavaScript": 769429,
+    "Shell": 338952,
+    "PLpgSQL": 271781,
+    "CSS": 188110,
+    "HTML": 49607,
+    "PowerShell": 48104,
+    "Makefile": 18813,
+    "Dockerfile": 2270,
+    "Smarty": 2124,
+    "Python": 983
+  },
+  "size": 77857745
+}

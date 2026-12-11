@@ -1,0 +1,18 @@
+{
+  "commit": "02f9d3423cedb8e7397e6c53294fdf9674260516",
+  "repo_url": "https://github.com/luzifer/ots",
+  "date": "2026-04-07T12:49:14",
+  "languages": {
+    "Go": 69852,
+    "Vue": 33237,
+    "JavaScript": 7860,
+    "TypeScript": 4957,
+    "Shell": 3565,
+    "Dockerfile": 2390,
+    "HTML": 1903,
+    "Makefile": 1026,
+    "Starlark": 968,
+    "SCSS": 211
+  },
+  "size": 125969
+}

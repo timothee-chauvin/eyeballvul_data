@@ -1,0 +1,16 @@
+{
+  "commit": "215e44b75d890860b90b88591035e7276fdf7449",
+  "repo_url": "https://github.com/voxel51/fiftyone",
+  "date": "2022-11-08T18:37:49",
+  "languages": {
+    "Python": 5271962,
+    "TypeScript": 978824,
+    "JavaScript": 149623,
+    "CSS": 40888,
+    "Shell": 5341,
+    "HTML": 4267,
+    "Dockerfile": 3326,
+    "Makefile": 306
+  },
+  "size": 6454537
+}

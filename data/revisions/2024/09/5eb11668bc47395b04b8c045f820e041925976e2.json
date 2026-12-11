@@ -1,0 +1,21 @@
+{
+  "commit": "5eb11668bc47395b04b8c045f820e041925976e2",
+  "repo_url": "https://github.com/kubeflow/hub",
+  "date": "2024-09-23T08:59:32",
+  "languages": {
+    "Python": 800886,
+    "Go": 511851,
+    "TypeScript": 260558,
+    "Mustache": 18150,
+    "Shell": 16324,
+    "Makefile": 12917,
+    "JavaScript": 10598,
+    "RobotFramework": 10167,
+    "SCSS": 7135,
+    "Dockerfile": 3948,
+    "HTML": 456,
+    "PureBasic": 130,
+    "CSS": 38
+  },
+  "size": 1653158
+}

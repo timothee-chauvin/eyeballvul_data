@@ -1,0 +1,19 @@
+{
+  "commit": "5b470c1590b199982016f15af896c672713609e0",
+  "repo_url": "https://github.com/samr1/fittrackee",
+  "date": "2026-05-24T14:16:04",
+  "languages": {
+    "Python": 4341316,
+    "Vue": 1039996,
+    "TypeScript": 621032,
+    "HTML": 35906,
+    "SCSS": 27961,
+    "CSS": 15695,
+    "Makefile": 9379,
+    "Shell": 3549,
+    "Dockerfile": 2439,
+    "Batchfile": 799,
+    "Mako": 494
+  },
+  "size": 6098566
+}

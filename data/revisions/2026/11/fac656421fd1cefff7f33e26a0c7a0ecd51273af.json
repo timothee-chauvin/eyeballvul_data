@@ -1,0 +1,12 @@
+{
+  "commit": "fac656421fd1cefff7f33e26a0c7a0ecd51273af",
+  "repo_url": "https://github.com/priestjim/gen_rpc",
+  "date": "2026-11-09T08:29:26",
+  "languages": {
+    "Erlang": 224488,
+    "Makefile": 5002,
+    "Elixir": 3756,
+    "Dockerfile": 376
+  },
+  "size": 233622
+}

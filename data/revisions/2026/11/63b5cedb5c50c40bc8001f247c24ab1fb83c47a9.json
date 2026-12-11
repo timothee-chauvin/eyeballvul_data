@@ -1,0 +1,15 @@
+{
+  "commit": "63b5cedb5c50c40bc8001f247c24ab1fb83c47a9",
+  "repo_url": "https://github.com/wiredoor/wiredoor",
+  "date": "2026-11-19T14:36:41",
+  "languages": {
+    "TypeScript": 424360,
+    "Vue": 194941,
+    "CSS": 18740,
+    "HTML": 8788,
+    "JavaScript": 6895,
+    "Dockerfile": 4366,
+    "Shell": 2024
+  },
+  "size": 660114
+}

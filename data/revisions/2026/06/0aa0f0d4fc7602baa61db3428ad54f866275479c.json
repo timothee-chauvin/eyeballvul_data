@@ -1,0 +1,18 @@
+{
+  "commit": "0aa0f0d4fc7602baa61db3428ad54f866275479c",
+  "repo_url": "https://github.com/versity/versitygw",
+  "date": "2026-06-24T17:41:30",
+  "languages": {
+    "Go": 3592446,
+    "Shell": 1049008,
+    "HTML": 325642,
+    "JavaScript": 82777,
+    "PowerShell": 8248,
+    "Python": 5937,
+    "CSS": 4648,
+    "Makefile": 4231,
+    "Smarty": 3019,
+    "Dockerfile": 1260
+  },
+  "size": 5077216
+}

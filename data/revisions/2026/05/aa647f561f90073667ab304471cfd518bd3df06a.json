@@ -1,0 +1,16 @@
+{
+  "commit": "aa647f561f90073667ab304471cfd518bd3df06a",
+  "repo_url": "https://github.com/cryptomator/hub",
+  "date": "2026-05-04T22:13:56",
+  "languages": {
+    "Vue": 587135,
+    "Java": 549765,
+    "TypeScript": 177013,
+    "Smarty": 14301,
+    "CSS": 8360,
+    "JavaScript": 4015,
+    "Dockerfile": 825,
+    "HTML": 385
+  },
+  "size": 1341799
+}

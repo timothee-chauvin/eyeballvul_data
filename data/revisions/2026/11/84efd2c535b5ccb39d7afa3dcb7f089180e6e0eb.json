@@ -1,0 +1,12 @@
+{
+  "commit": "84efd2c535b5ccb39d7afa3dcb7f089180e6e0eb",
+  "repo_url": "https://github.com/shuzhao-li-lab/asari",
+  "date": "2026-11-29T16:36:12",
+  "languages": {
+    "Jupyter Notebook": 1110825,
+    "Python": 734980,
+    "Dockerfile": 1835,
+    "R": 1057
+  },
+  "size": 1848697
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "9b807a7e8e00addd3220556befcf0ac2046ec6ae",
+  "repo_url": "https://github.com/dafoam/dafoam_mcp_server",
+  "date": "2026-01-22T23:26:36",
+  "languages": {
+    "Python": 208906,
+    "C++": 64173,
+    "Shell": 2308,
+    "Dockerfile": 1093
+  },
+  "size": 276480
+}

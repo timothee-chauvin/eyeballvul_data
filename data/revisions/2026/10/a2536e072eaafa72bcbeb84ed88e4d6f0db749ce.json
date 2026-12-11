@@ -1,0 +1,24 @@
+{
+  "commit": "a2536e072eaafa72bcbeb84ed88e4d6f0db749ce",
+  "repo_url": "https://github.com/archestra-ai/archestra",
+  "date": "2026-10-21T00:21:28",
+  "languages": {
+    "TypeScript": 70101693,
+    "Rust": 1460785,
+    "Python": 549363,
+    "JavaScript": 469889,
+    "Shell": 212524,
+    "CSS": 150147,
+    "HTML": 101984,
+    "Dockerfile": 62438,
+    "C#": 55570,
+    "Smarty": 48687,
+    "PLpgSQL": 25479,
+    "PowerShell": 14879,
+    "Go": 7187,
+    "Starlark": 4073,
+    "Makefile": 3799,
+    "Perl": 3482
+  },
+  "size": 73271979
+}

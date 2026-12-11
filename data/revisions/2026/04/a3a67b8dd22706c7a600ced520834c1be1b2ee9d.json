@@ -1,0 +1,16 @@
+{
+  "commit": "a3a67b8dd22706c7a600ced520834c1be1b2ee9d",
+  "repo_url": "https://github.com/braintrustdata/braintrust-sdk-javascript",
+  "date": "2026-04-20T21:30:35",
+  "languages": {
+    "TypeScript": 3700458,
+    "JavaScript": 249171,
+    "Makefile": 26701,
+    "Shell": 26190,
+    "Dockerfile": 1158,
+    "HTML": 905,
+    "Procfile": 327,
+    "Handlebars": 146
+  },
+  "size": 4005056
+}

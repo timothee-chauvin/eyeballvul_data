@@ -1,0 +1,30 @@
+{
+  "commit": "654bb137632506fa4ea3da23ac74109e32cfa6e2",
+  "repo_url": "https://gitlab.com/gnachman/iterm2",
+  "date": "2026-10-20T21:51:27",
+  "languages": {
+    "Swift": 22039642,
+    "Objective-C": 20039972,
+    "Python": 2513509,
+    "JavaScript": 975255,
+    "HTML": 970911,
+    "Shell": 829200,
+    "Objective-C++": 282659,
+    "PHP": 249949,
+    "C": 221557,
+    "Metal": 94624,
+    "Makefile": 43067,
+    "Perl": 28505,
+    "Ruby": 26242,
+    "Nushell": 24769,
+    "CSS": 18140,
+    "DTrace": 16582,
+    "Hack": 6773,
+    "C++": 4557,
+    "BASIC": 2884,
+    "AppleScript": 1859,
+    "Roff": 244,
+    "Standard ML": 178
+  },
+  "size": 48391078
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "d79f9bb6ce4f4014d9f2a06b5882ed8b93f65e46",
+  "repo_url": "https://github.com/toss/es-toolkit",
+  "date": "2026-10-24T11:45:33",
+  "languages": {
+    "TypeScript": 3483982,
+    "JavaScript": 79367,
+    "Shell": 7336,
+    "HTML": 2829
+  },
+  "size": 3573514
+}

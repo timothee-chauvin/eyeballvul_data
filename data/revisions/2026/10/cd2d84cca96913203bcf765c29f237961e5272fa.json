@@ -1,0 +1,14 @@
+{
+  "commit": "cd2d84cca96913203bcf765c29f237961e5272fa",
+  "repo_url": "https://github.com/aws/integrations-on-dotnet-aspire-for-aws",
+  "date": "2026-10-28T04:36:14",
+  "languages": {
+    "C#": 991945,
+    "HTML": 11306,
+    "CSS": 10200,
+    "JavaScript": 2535,
+    "TypeScript": 2317,
+    "Dockerfile": 737
+  },
+  "size": 1019040
+}

@@ -1,0 +1,11 @@
+{
+  "commit": "43725b9913ebb3668af1c89d71a24a9ea0085e4f",
+  "repo_url": "https://github.com/nodejs/undici",
+  "date": "2026-06-06T16:01:37",
+  "languages": {
+    "JavaScript": 3501708,
+    "TypeScript": 113852,
+    "Shell": 1194
+  },
+  "size": 3616754
+}

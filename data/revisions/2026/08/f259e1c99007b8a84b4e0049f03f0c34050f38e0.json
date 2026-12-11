@@ -1,0 +1,17 @@
+{
+  "commit": "f259e1c99007b8a84b4e0049f03f0c34050f38e0",
+  "repo_url": "https://github.com/raspberrypi/rpi-imager",
+  "date": "2026-08-17T10:57:21",
+  "languages": {
+    "C++": 2183972,
+    "QML": 618017,
+    "C": 195764,
+    "Shell": 152473,
+    "CMake": 132666,
+    "Objective-C++": 63394,
+    "Python": 9679,
+    "Makefile": 3640,
+    "Batchfile": 263
+  },
+  "size": 3359868
+}

@@ -1,0 +1,10 @@
+{
+  "commit": "bb4157e42b93bbdeb9e34e0943189b6fee111c1e",
+  "repo_url": "https://github.com/gogs/git-module",
+  "date": "2026-02-18T23:40:37",
+  "languages": {
+    "Go": 257714,
+    "Makefile": 215
+  },
+  "size": 257929
+}

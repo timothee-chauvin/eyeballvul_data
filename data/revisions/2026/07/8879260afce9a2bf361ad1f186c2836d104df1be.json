@@ -1,0 +1,12 @@
+{
+  "commit": "8879260afce9a2bf361ad1f186c2836d104df1be",
+  "repo_url": "https://github.com/braintrustdata/braintrust-sdk-python",
+  "date": "2026-07-14T15:41:41",
+  "languages": {
+    "Python": 3649581,
+    "Shell": 14919,
+    "Makefile": 6321,
+    "Dockerfile": 1154
+  },
+  "size": 3671975
+}

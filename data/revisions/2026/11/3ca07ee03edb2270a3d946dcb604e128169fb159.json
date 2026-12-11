@@ -1,0 +1,11 @@
+{
+  "commit": "3ca07ee03edb2270a3d946dcb604e128169fb159",
+  "repo_url": "https://github.com/cogent3/cogent3",
+  "date": "2026-11-17T21:18:49",
+  "languages": {
+    "Python": 4613877,
+    "QMake": 461873,
+    "Jinja": 636
+  },
+  "size": 5076386
+}

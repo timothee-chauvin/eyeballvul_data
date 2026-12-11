@@ -1,0 +1,15 @@
+{
+  "commit": "97f3fcc609cdf64818a8c26c4cd324b55a06c990",
+  "repo_url": "https://github.com/sync-in/server",
+  "date": "2026-10-14T22:41:45",
+  "languages": {
+    "TypeScript": 3665492,
+    "HTML": 474057,
+    "SCSS": 213743,
+    "Rich Text Format": 38389,
+    "JavaScript": 38283,
+    "Shell": 3764,
+    "Dockerfile": 1309
+  },
+  "size": 4435037
+}
