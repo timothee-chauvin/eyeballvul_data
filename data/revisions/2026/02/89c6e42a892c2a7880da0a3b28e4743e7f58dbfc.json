@@ -1,0 +1,10 @@
+{
+  "commit": "89c6e42a892c2a7880da0a3b28e4743e7f58dbfc",
+  "repo_url": "https://github.com/wollomatic/socket-proxy",
+  "date": "2026-02-09T22:42:35",
+  "languages": {
+    "Go": 90070,
+    "Dockerfile": 712
+  },
+  "size": 90782
+}

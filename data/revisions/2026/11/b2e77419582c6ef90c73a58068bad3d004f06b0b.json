@@ -1,0 +1,14 @@
+{
+  "commit": "b2e77419582c6ef90c73a58068bad3d004f06b0b",
+  "repo_url": "https://github.com/samanhappy/mcphub",
+  "date": "2026-11-25T07:16:41",
+  "languages": {
+    "TypeScript": 7229578,
+    "JavaScript": 64091,
+    "CSS": 38305,
+    "Dockerfile": 3263,
+    "Shell": 2110,
+    "HTML": 364
+  },
+  "size": 7337711
+}

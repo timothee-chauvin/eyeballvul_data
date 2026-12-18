@@ -1,0 +1,20 @@
+{
+  "commit": "ac7def450d9ff082e70a31ebf8b89a25bfbd582b",
+  "repo_url": "https://github.com/twentyhq/twenty",
+  "date": "2026-11-26T13:07:09",
+  "languages": {
+    "TypeScript": 132507535,
+    "MDX": 25142315,
+    "JavaScript": 2450231,
+    "CSS": 262154,
+    "Python": 194079,
+    "SCSS": 132539,
+    "Shell": 38700,
+    "HCL": 19526,
+    "Dockerfile": 18110,
+    "Smarty": 7914,
+    "HTML": 4787,
+    "Makefile": 3229
+  },
+  "size": 160781119
+}

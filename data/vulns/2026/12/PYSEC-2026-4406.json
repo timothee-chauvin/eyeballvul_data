@@ -1,0 +1,12 @@
+{
+  "id": "PYSEC-2026-4406",
+  "published": "2026-12-08T17:17:03.635000",
+  "modified": "2026-12-14T22:30:03.312195",
+  "details": "When `orjson.dumps()` serializes nested arrays in its default compact\nformat, the array contents can exhaust the space reserved for the closing\nbrackets. In release builds, the serializer can then write `]` past the\nend of the output buffer and corrupt the heap.\n\nVersions 3.10.6 through 3.13.0 are affected on all platforms. In the\n3.8.x series, only the following PyPI wheels are affected.\n\n- macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.9\n- musl-based Linux (musllinux), 3.8.4 through 3.8.6\n- Windows, 3.8.4 and 3.8.6\n",
+  "summary": "Heap buffer overflow in orjson.dumps() when closing nested arrays",
+  "repo_url": "https://github.com/ijl/orjson",
+  "cwes": [],
+  "commits": [
+    "bd00937c5c46ab20eb5d7fe1cfc034b906c4578f"
+  ]
+}

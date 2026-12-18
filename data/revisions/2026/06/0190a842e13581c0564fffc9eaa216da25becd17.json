@@ -1,0 +1,19 @@
+{
+  "commit": "0190a842e13581c0564fffc9eaa216da25becd17",
+  "repo_url": "https://github.com/kocoro-lab/shannon",
+  "date": "2026-06-02T13:14:37",
+  "languages": {
+    "Go": 3873863,
+    "Python": 2726328,
+    "TypeScript": 817767,
+    "Rust": 560004,
+    "Shell": 394834,
+    "PLpgSQL": 34014,
+    "Makefile": 25617,
+    "Open Policy Agent": 10231,
+    "Dockerfile": 7492,
+    "CSS": 4203,
+    "JavaScript": 619
+  },
+  "size": 8454972
+}

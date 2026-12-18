@@ -1,0 +1,19 @@
+{
+  "commit": "257344718482322783f5783cbc072a0a389d9119",
+  "repo_url": "https://github.com/smilyorg/photofield",
+  "date": "2026-11-12T18:40:41",
+  "languages": {
+    "Go": 702603,
+    "Vue": 202950,
+    "JavaScript": 40433,
+    "TypeScript": 39410,
+    "Shell": 22911,
+    "Gherkin": 17288,
+    "HTML": 5669,
+    "Jupyter Notebook": 5566,
+    "PowerShell": 1787,
+    "Dockerfile": 1321,
+    "CSS": 348
+  },
+  "size": 1040286
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "1a25db5f0c103ab8411bc601efcffea16d2a242c",
+  "repo_url": "https://github.com/alireza0/s-ui",
+  "date": "2026-12-03T23:41:24",
+  "languages": {
+    "Go": 967873,
+    "Shell": 72669,
+    "Batchfile": 16897,
+    "Dockerfile": 4547,
+    "PowerShell": 4269
+  },
+  "size": 1066255
+}

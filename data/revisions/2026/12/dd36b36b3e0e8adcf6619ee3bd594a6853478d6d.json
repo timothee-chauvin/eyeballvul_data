@@ -1,0 +1,14 @@
+{
+  "commit": "dd36b36b3e0e8adcf6619ee3bd594a6853478d6d",
+  "repo_url": "https://github.com/networkmanager/networkmanager",
+  "date": "2026-12-03T08:47:31",
+  "languages": {
+    "C": 24608073,
+    "Python": 335517,
+    "Shell": 233896,
+    "Meson": 156771,
+    "Perl": 31669,
+    "Emacs Lisp": 2297
+  },
+  "size": 25368223
+}

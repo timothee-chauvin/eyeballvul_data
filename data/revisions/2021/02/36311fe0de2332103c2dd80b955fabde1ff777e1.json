@@ -1,0 +1,16 @@
+{
+  "commit": "36311fe0de2332103c2dd80b955fabde1ff777e1",
+  "repo_url": "https://github.com/buuntu/fastapi-react",
+  "date": "2021-02-02T23:57:12",
+  "languages": {
+    "Python": 26220,
+    "TypeScript": 20805,
+    "Shell": 1873,
+    "HTML": 1721,
+    "JavaScript": 1324,
+    "Mako": 494,
+    "Dockerfile": 422,
+    "CSS": 366
+  },
+  "size": 53225
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "2acf3dae87f9c3d536e0a870787941bbd06d0b46",
+  "repo_url": "https://github.com/thomiceli/opengist",
+  "date": "2026-10-21T11:13:18",
+  "languages": {
+    "Go": 830880,
+    "TypeScript": 62058,
+    "Shell": 4248,
+    "Makefile": 3521,
+    "Smarty": 2375,
+    "Dockerfile": 1426
+  },
+  "size": 904508
+}

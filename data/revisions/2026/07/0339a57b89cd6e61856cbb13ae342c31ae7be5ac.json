@@ -1,0 +1,15 @@
+{
+  "commit": "0339a57b89cd6e61856cbb13ae342c31ae7be5ac",
+  "repo_url": "https://github.com/flightaware/dump1090",
+  "date": "2026-07-01T20:08:02",
+  "languages": {
+    "C": 735807,
+    "JavaScript": 365759,
+    "CSS": 69820,
+    "HTML": 47083,
+    "Python": 22716,
+    "Makefile": 9593,
+    "Shell": 1755
+  },
+  "size": 1252533
+}

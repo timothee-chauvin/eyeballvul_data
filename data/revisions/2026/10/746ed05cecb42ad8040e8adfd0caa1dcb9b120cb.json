@@ -1,0 +1,14 @@
+{
+  "commit": "746ed05cecb42ad8040e8adfd0caa1dcb9b120cb",
+  "repo_url": "https://github.com/vaadin/flow-components",
+  "date": "2026-10-23T15:40:51",
+  "languages": {
+    "Java": 16890263,
+    "TypeScript": 314045,
+    "JavaScript": 245269,
+    "Shell": 10366,
+    "CSS": 6932,
+    "HTML": 1119
+  },
+  "size": 17467994
+}

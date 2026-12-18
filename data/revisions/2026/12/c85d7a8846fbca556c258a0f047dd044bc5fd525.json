@@ -1,0 +1,17 @@
+{
+  "commit": "c85d7a8846fbca556c258a0f047dd044bc5fd525",
+  "repo_url": "https://github.com/knifelemon/filee",
+  "date": "2026-12-08T13:36:04",
+  "languages": {
+    "C#": 18171035,
+    "PowerShell": 106518,
+    "Python": 55938,
+    "JavaScript": 37855,
+    "Shell": 26643,
+    "C": 17116,
+    "CSS": 11323,
+    "HTML": 8005,
+    "Lua": 4447
+  },
+  "size": 18438880
+}

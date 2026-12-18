@@ -1,0 +1,20 @@
+{
+  "commit": "cb1ede5acb422e22b97797277ec0efa2dd644f50",
+  "repo_url": "https://github.com/halo-dev/halo",
+  "date": "2026-10-23T15:51:25",
+  "languages": {
+    "Java": 5402044,
+    "TypeScript": 4044235,
+    "Vue": 1577689,
+    "HTML": 60162,
+    "JavaScript": 25254,
+    "SCSS": 21582,
+    "Shell": 10956,
+    "CSS": 10282,
+    "MDX": 9069,
+    "Dockerfile": 4717,
+    "Makefile": 687,
+    "Smarty": 40
+  },
+  "size": 11166717
+}

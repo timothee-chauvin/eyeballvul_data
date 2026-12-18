@@ -1,0 +1,20 @@
+{
+  "commit": "115e9d1eeba0d035f57ab0ddabe50260d9fe3afb",
+  "repo_url": "https://github.com/venomous-maker/grav",
+  "date": "2026-12-15T18:54:31",
+  "languages": {
+    "C++": 1502473,
+    "JavaScript": 540029,
+    "Shell": 120823,
+    "Python": 60511,
+    "Lua": 24837,
+    "Vim Script": 15854,
+    "PowerShell": 15081,
+    "CSS": 13987,
+    "Kotlin": 7191,
+    "HTML": 5216,
+    "CMake": 2917,
+    "Dockerfile": 923
+  },
+  "size": 2309842
+}

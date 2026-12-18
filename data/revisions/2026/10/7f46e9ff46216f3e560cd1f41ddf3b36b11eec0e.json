@@ -1,0 +1,14 @@
+{
+  "commit": "7f46e9ff46216f3e560cd1f41ddf3b36b11eec0e",
+  "repo_url": "https://github.com/gwsw/less",
+  "date": "2026-10-19T15:44:07",
+  "languages": {
+    "C": 928989,
+    "Perl": 33930,
+    "M4": 25549,
+    "Shell": 5924,
+    "Makefile": 5486,
+    "Python": 1095
+  },
+  "size": 1000973
+}

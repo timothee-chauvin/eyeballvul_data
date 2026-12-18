@@ -1,0 +1,11 @@
+{
+  "commit": "3b9b1b4977e4c26e6ab69b013679fbf02b661bf6",
+  "repo_url": "https://github.com/lyrictian/gin-admin",
+  "date": "2023-12-18T02:42:38",
+  "languages": {
+    "Go": 242402,
+    "Makefile": 1256,
+    "Dockerfile": 611
+  },
+  "size": 244269
+}

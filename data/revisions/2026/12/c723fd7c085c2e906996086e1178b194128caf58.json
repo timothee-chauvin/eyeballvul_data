@@ -1,0 +1,16 @@
+{
+  "commit": "c723fd7c085c2e906996086e1178b194128caf58",
+  "repo_url": "https://github.com/rusq/slackdump",
+  "date": "2026-12-04T23:09:35",
+  "languages": {
+    "Go": 3234171,
+    "HTML": 43182,
+    "JavaScript": 31918,
+    "Roff": 15063,
+    "Shell": 14731,
+    "Python": 9471,
+    "Makefile": 3944,
+    "Dockerfile": 1704
+  },
+  "size": 3354184
+}

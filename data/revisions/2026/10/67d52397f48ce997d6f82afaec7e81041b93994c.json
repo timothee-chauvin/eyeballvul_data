@@ -1,0 +1,16 @@
+{
+  "commit": "67d52397f48ce997d6f82afaec7e81041b93994c",
+  "repo_url": "https://github.com/soerennb/extplorer",
+  "date": "2026-10-19T14:18:00",
+  "languages": {
+    "PHP": 1215609,
+    "JavaScript": 1016855,
+    "CSS": 160874,
+    "Hack": 79973,
+    "Shell": 27378,
+    "Dockerfile": 4489,
+    "HTML": 920,
+    "Python": 522
+  },
+  "size": 2506620
+}

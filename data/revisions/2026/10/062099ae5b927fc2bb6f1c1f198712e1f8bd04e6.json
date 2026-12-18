@@ -1,0 +1,21 @@
+{
+  "commit": "062099ae5b927fc2bb6f1c1f198712e1f8bd04e6",
+  "repo_url": "https://github.com/pgadmin-org/pgadmin4",
+  "date": "2026-10-27T00:01:39",
+  "languages": {
+    "Python": 9683695,
+    "JavaScript": 4389087,
+    "PLpgSQL": 319632,
+    "Shell": 132871,
+    "TypeScript": 50931,
+    "Batchfile": 33347,
+    "HTML": 32952,
+    "CSS": 30567,
+    "AutoHotkey": 8913,
+    "Dockerfile": 8608,
+    "Makefile": 4031,
+    "Smarty": 1984,
+    "Mako": 841
+  },
+  "size": 14697459
+}

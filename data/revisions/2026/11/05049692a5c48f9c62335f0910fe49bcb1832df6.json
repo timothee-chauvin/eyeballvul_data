@@ -1,0 +1,13 @@
+{
+  "commit": "05049692a5c48f9c62335f0910fe49bcb1832df6",
+  "repo_url": "https://github.com/strands-agents/shell",
+  "date": "2026-11-25T20:58:00",
+  "languages": {
+    "Rust": 1844768,
+    "Python": 38747,
+    "JavaScript": 30583,
+    "Shell": 24704,
+    "TypeScript": 6056
+  },
+  "size": 1944858
+}

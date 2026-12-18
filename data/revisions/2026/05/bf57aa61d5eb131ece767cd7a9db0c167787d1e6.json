@@ -1,0 +1,11 @@
+{
+  "commit": "bf57aa61d5eb131ece767cd7a9db0c167787d1e6",
+  "repo_url": "https://github.com/enterprisedb/pldebugger",
+  "date": "2026-05-11T08:05:44",
+  "languages": {
+    "C": 163786,
+    "PLpgSQL": 10271,
+    "Makefile": 2819
+  },
+  "size": 176876
+}

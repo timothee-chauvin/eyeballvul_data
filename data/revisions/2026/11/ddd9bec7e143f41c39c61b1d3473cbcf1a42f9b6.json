@@ -1,0 +1,15 @@
+{
+  "commit": "ddd9bec7e143f41c39c61b1d3473cbcf1a42f9b6",
+  "repo_url": "https://github.com/ddvtech/mistserver",
+  "date": "2026-11-02T16:04:46",
+  "languages": {
+    "C": 5786664,
+    "C++": 4739824,
+    "JavaScript": 2599257,
+    "CSS": 288970,
+    "HTML": 175295,
+    "Meson": 70981,
+    "Shell": 46640
+  },
+  "size": 13707631
+}

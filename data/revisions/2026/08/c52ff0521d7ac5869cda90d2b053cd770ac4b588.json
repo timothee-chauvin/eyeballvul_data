@@ -1,0 +1,21 @@
+{
+  "commit": "c52ff0521d7ac5869cda90d2b053cd770ac4b588",
+  "repo_url": "https://github.com/uroni/urbackup_backend",
+  "date": "2026-08-30T12:27:28",
+  "languages": {
+    "C": 12986801,
+    "C++": 5305562,
+    "JavaScript": 1319360,
+    "M4": 185156,
+    "Shell": 153490,
+    "HTML": 149349,
+    "TeX": 109540,
+    "Python": 97974,
+    "CSS": 62406,
+    "Lua": 38476,
+    "NSIS": 22264,
+    "Batchfile": 16294,
+    "Makefile": 15703
+  },
+  "size": 20462375
+}

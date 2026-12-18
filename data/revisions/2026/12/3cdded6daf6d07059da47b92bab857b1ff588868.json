@@ -1,0 +1,16 @@
+{
+  "commit": "3cdded6daf6d07059da47b92bab857b1ff588868",
+  "repo_url": "https://github.com/jovandeginste/workout-tracker",
+  "date": "2026-12-07T20:22:18",
+  "languages": {
+    "Go": 622920,
+    "JavaScript": 70308,
+    "TypeScript": 40678,
+    "CSS": 16451,
+    "Shell": 11504,
+    "Makefile": 7988,
+    "Dockerfile": 3331,
+    "Nix": 1848
+  },
+  "size": 775028
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "c80619aafed10e16440ccbb44e31d4ad02d5a842",
+  "repo_url": "https://github.com/phialsbasement/librecrawl",
+  "date": "2026-12-05T03:25:19",
+  "languages": {
+    "Python": 532015,
+    "JavaScript": 262877,
+    "HTML": 132750,
+    "CSS": 35571,
+    "Shell": 3724,
+    "Batchfile": 2672,
+    "Dockerfile": 1820
+  },
+  "size": 971429
+}

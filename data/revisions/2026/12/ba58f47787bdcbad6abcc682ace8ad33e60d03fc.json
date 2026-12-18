@@ -1,0 +1,14 @@
+{
+  "commit": "ba58f47787bdcbad6abcc682ace8ad33e60d03fc",
+  "repo_url": "https://github.com/pixlcore/xyops",
+  "date": "2026-12-01T22:36:34",
+  "languages": {
+    "JavaScript": 3680734,
+    "CSS": 236620,
+    "HTML": 18923,
+    "Shell": 17177,
+    "PowerShell": 9360,
+    "Dockerfile": 2634
+  },
+  "size": 3965448
+}

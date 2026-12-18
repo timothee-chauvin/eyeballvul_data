@@ -1,0 +1,11 @@
+{
+  "commit": "31bc1d0a049b6c20bc6dfb88abfb29eb0ac6498e",
+  "repo_url": "https://github.com/mirleft/ocaml-asn1-combinators",
+  "date": "2015-05-02T17:42:35",
+  "languages": {
+    "OCaml": 298900,
+    "Makefile": 750,
+    "Shell": 608
+  },
+  "size": 300258
+}

@@ -1,0 +1,11 @@
+{
+  "commit": "91e6685736e876356f55bb427669fa022bf70799",
+  "repo_url": "https://github.com/arthajonar/voucher-management-system",
+  "date": "2019-05-15T05:56:06",
+  "languages": {
+    "PHP": 125909,
+    "Blade": 101141,
+    "Vue": 552
+  },
+  "size": 227602
+}

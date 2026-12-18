@@ -1,0 +1,12 @@
+{
+  "commit": "4e8758a801eea9479b32a904f31093e410ddaba4",
+  "repo_url": "https://github.com/nvm-sh/nvm",
+  "date": "2026-11-04T21:14:05",
+  "languages": {
+    "Shell": 914963,
+    "Makefile": 6417,
+    "Dockerfile": 3696,
+    "JavaScript": 38
+  },
+  "size": 925114
+}

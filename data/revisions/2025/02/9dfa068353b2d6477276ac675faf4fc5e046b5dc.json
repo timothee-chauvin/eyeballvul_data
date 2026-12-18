@@ -1,0 +1,11 @@
+{
+  "commit": "9dfa068353b2d6477276ac675faf4fc5e046b5dc",
+  "repo_url": "https://github.com/canonical/cloud-init",
+  "date": "2025-02-20T20:13:16",
+  "languages": {
+    "Python": 6290339,
+    "Shell": 146576,
+    "Makefile": 4390
+  },
+  "size": 6441305
+}

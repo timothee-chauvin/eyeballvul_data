@@ -1,0 +1,16 @@
+{
+  "commit": "0d97110f0132d78147213d11902298c516c32f16",
+  "repo_url": "https://github.com/calibrain/shelfmark",
+  "date": "2026-11-09T23:58:01",
+  "languages": {
+    "Python": 6847979,
+    "TypeScript": 1398010,
+    "Shell": 108981,
+    "CSS": 17558,
+    "Dockerfile": 13296,
+    "Makefile": 7550,
+    "HTML": 5933,
+    "JavaScript": 819
+  },
+  "size": 8400126
+}

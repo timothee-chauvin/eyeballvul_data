@@ -1,0 +1,14 @@
+{
+  "commit": "2fc186484253b6d19c84246b99390aebf8b8e4a4",
+  "repo_url": "https://github.com/coworkinc/mailflare",
+  "date": "2026-11-13T17:26:28",
+  "languages": {
+    "TypeScript": 3673603,
+    "JavaScript": 666209,
+    "CSS": 18348,
+    "PLpgSQL": 12310,
+    "Dockerfile": 2108,
+    "SCSS": 720
+  },
+  "size": 4373298
+}

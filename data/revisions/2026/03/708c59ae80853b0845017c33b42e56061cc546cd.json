@@ -1,0 +1,11 @@
+{
+  "commit": "708c59ae80853b0845017c33b42e56061cc546cd",
+  "repo_url": "https://github.com/plougher/squashfs-tools",
+  "date": "2026-03-01T22:42:49",
+  "languages": {
+    "C": 1179688,
+    "Shell": 32086,
+    "Makefile": 18740
+  },
+  "size": 1230514
+}

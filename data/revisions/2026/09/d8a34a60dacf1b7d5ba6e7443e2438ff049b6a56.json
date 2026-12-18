@@ -1,0 +1,12 @@
+{
+  "commit": "d8a34a60dacf1b7d5ba6e7443e2438ff049b6a56",
+  "repo_url": "https://github.com/constructive-io/pgsql-parser",
+  "date": "2026-09-17T07:54:45",
+  "languages": {
+    "TypeScript": 7374535,
+    "PLpgSQL": 4191857,
+    "PLSQL": 54772,
+    "JavaScript": 30813
+  },
+  "size": 11651977
+}

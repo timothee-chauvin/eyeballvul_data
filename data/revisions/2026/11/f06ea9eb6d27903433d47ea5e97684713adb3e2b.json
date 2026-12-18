@@ -1,0 +1,18 @@
+{
+  "commit": "f06ea9eb6d27903433d47ea5e97684713adb3e2b",
+  "repo_url": "https://github.com/hessu/aprsc",
+  "date": "2026-11-15T08:03:45",
+  "languages": {
+    "C": 937089,
+    "Go": 431456,
+    "Shell": 40568,
+    "JavaScript": 27044,
+    "Perl": 18035,
+    "M4": 16356,
+    "Makefile": 15317,
+    "HTML": 14882,
+    "Roff": 2993,
+    "CSS": 2079
+  },
+  "size": 1505819
+}

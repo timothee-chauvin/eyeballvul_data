@@ -1,0 +1,18 @@
+{
+  "commit": "29f3f1698f341e3d8fcc4f4eb5340ee43427fe63",
+  "repo_url": "https://github.com/polonel/trudesk",
+  "date": "2024-07-24T22:49:58",
+  "languages": {
+    "JavaScript": 11363842,
+    "CSS": 583680,
+    "SCSS": 507907,
+    "Handlebars": 361791,
+    "Sass": 209119,
+    "HTML": 78238,
+    "TypeScript": 14435,
+    "Dockerfile": 838,
+    "Makefile": 694,
+    "Shell": 412
+  },
+  "size": 13120956
+}

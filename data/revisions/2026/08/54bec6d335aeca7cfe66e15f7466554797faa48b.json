@@ -1,0 +1,12 @@
+{
+  "commit": "54bec6d335aeca7cfe66e15f7466554797faa48b",
+  "repo_url": "https://github.com/ohler55/oj",
+  "date": "2026-08-10T21:01:02",
+  "languages": {
+    "C": 855123,
+    "Ruby": 549998,
+    "RPC": 9028,
+    "Shell": 3034
+  },
+  "size": 1417183
+}

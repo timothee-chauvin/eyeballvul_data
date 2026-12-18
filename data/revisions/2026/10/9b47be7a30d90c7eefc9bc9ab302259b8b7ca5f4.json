@@ -1,0 +1,18 @@
+{
+  "commit": "9b47be7a30d90c7eefc9bc9ab302259b8b7ca5f4",
+  "repo_url": "https://github.com/whiteguo233/openbiliclaw",
+  "date": "2026-10-05T17:23:15",
+  "languages": {
+    "Python": 20737023,
+    "TypeScript": 2811780,
+    "JavaScript": 2116937,
+    "HTML": 574923,
+    "CSS": 367172,
+    "Shell": 48721,
+    "PowerShell": 38404,
+    "Go": 27376,
+    "Inno Setup": 7387,
+    "Dockerfile": 6743
+  },
+  "size": 26736466
+}

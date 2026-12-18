@@ -1,0 +1,21 @@
+{
+  "commit": "fc7e5cf6c93fef08effc183087a2c8cc9bf0d75a",
+  "repo_url": "https://github.com/neovim/neovim",
+  "date": "2026-03-29T16:16:17",
+  "languages": {
+    "Vim Script": 16413776,
+    "Lua": 12679895,
+    "C": 11052275,
+    "CMake": 158064,
+    "Zig": 57540,
+    "Shell": 51428,
+    "Scheme": 28841,
+    "Makefile": 11308,
+    "Roff": 9360,
+    "Python": 7668,
+    "C++": 5737,
+    "Batchfile": 320,
+    "Ruby": 182
+  },
+  "size": 40476394
+}

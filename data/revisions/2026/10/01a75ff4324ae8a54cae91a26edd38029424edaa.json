@@ -1,0 +1,13 @@
+{
+  "commit": "01a75ff4324ae8a54cae91a26edd38029424edaa",
+  "repo_url": "https://github.com/artifexsoftware/mujs",
+  "date": "2026-10-19T19:19:20",
+  "languages": {
+    "C": 427161,
+    "Makefile": 4899,
+    "JavaScript": 4272,
+    "Shell": 3342,
+    "Python": 2682
+  },
+  "size": 442356
+}

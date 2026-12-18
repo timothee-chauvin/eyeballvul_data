@@ -1,0 +1,18 @@
+{
+  "commit": "129bfbac663c093f1733f3fa0c6bef4a576260cc",
+  "repo_url": "https://github.com/aklivity/zilla",
+  "date": "2026-12-10T23:50:42",
+  "languages": {
+    "Java": 37622193,
+    "Lua": 476034,
+    "ANTLR": 175577,
+    "Python": 107781,
+    "Shell": 22171,
+    "Dockerfile": 4900,
+    "Smarty": 1924,
+    "HTML": 681,
+    "JavaScript": 50,
+    "CSS": 20
+  },
+  "size": 38411331
+}

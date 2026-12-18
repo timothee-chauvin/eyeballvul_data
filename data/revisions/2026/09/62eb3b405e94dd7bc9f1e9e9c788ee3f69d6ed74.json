@@ -1,0 +1,15 @@
+{
+  "commit": "62eb3b405e94dd7bc9f1e9e9c788ee3f69d6ed74",
+  "repo_url": "https://github.com/freshrss/freshrss",
+  "date": "2026-09-09T14:35:42",
+  "languages": {
+    "PHP": 4830231,
+    "CSS": 578392,
+    "HTML": 404292,
+    "JavaScript": 131189,
+    "Shell": 8190,
+    "Makefile": 7714,
+    "Dockerfile": 4148
+  },
+  "size": 5964156
+}

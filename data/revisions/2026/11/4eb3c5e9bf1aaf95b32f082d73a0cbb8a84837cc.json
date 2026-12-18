@@ -1,0 +1,14 @@
+{
+  "commit": "4eb3c5e9bf1aaf95b32f082d73a0cbb8a84837cc",
+  "repo_url": "https://github.com/remix-run/remix",
+  "date": "2026-11-04T21:05:56",
+  "languages": {
+    "TypeScript": 8491561,
+    "JavaScript": 10786,
+    "CSS": 2262,
+    "Shell": 2200,
+    "HTML": 1327,
+    "Lua": 270
+  },
+  "size": 8508406
+}

@@ -1,0 +1,11 @@
+{
+  "commit": "7b2387161c542fa9f427352dcdef76097d0d692b",
+  "repo_url": "https://github.com/zlib-ng/minizip-ng",
+  "date": "2026-06-30T16:44:28",
+  "languages": {
+    "C": 624628,
+    "C++": 55232,
+    "CMake": 50442
+  },
+  "size": 730302
+}

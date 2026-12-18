@@ -1,0 +1,15 @@
+{
+  "commit": "af2bd4b709f2eab78ea59f30d5b69ea74c839b9c",
+  "repo_url": "https://github.com/saifyxpro/headlessx",
+  "date": "2026-03-25T09:57:51",
+  "languages": {
+    "TypeScript": 1301077,
+    "Python": 41090,
+    "JavaScript": 24925,
+    "CSS": 7422,
+    "Go": 4713,
+    "Dockerfile": 3070,
+    "Shell": 1111
+  },
+  "size": 1383408
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "b002943cd81e3a1bbea65897ac69a950b47710eb",
+  "repo_url": "https://github.com/shibing624/agentica",
+  "date": "2026-12-10T06:47:36",
+  "languages": {
+    "Python": 10288765,
+    "TypeScript": 1247077,
+    "JavaScript": 394221,
+    "CSS": 263495,
+    "Shell": 8216,
+    "Dockerfile": 1674,
+    "HTML": 412
+  },
+  "size": 12203860
+}

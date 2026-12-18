@@ -1,0 +1,20 @@
+{
+  "commit": "e8909c0c2c3f64b732e472963f69e9f066ded664",
+  "repo_url": "https://github.com/agenta-ai/agenta",
+  "date": "2026-12-06T10:26:34",
+  "languages": {
+    "TypeScript": 49661103,
+    "Python": 38530563,
+    "MDX": 881313,
+    "JavaScript": 486660,
+    "CSS": 431320,
+    "Astro": 376020,
+    "Shell": 333446,
+    "Smarty": 114089,
+    "HTML": 20866,
+    "Jupyter Notebook": 15901,
+    "Dockerfile": 8865,
+    "Mako": 2540
+  },
+  "size": 90862686
+}

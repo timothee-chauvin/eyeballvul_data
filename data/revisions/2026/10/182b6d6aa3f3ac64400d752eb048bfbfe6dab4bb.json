@@ -1,0 +1,29 @@
+{
+  "commit": "182b6d6aa3f3ac64400d752eb048bfbfe6dab4bb",
+  "repo_url": "https://github.com/hyodotdev/openiap",
+  "date": "2026-10-16T06:51:55",
+  "languages": {
+    "TypeScript": 10491294,
+    "Kotlin": 3373301,
+    "JavaScript": 2882426,
+    "Swift": 1779141,
+    "HTML": 1443183,
+    "Dart": 1347962,
+    "GDScript": 1170965,
+    "C#": 912218,
+    "CSS": 292659,
+    "Shell": 213719,
+    "Makefile": 26909,
+    "Ruby": 23883,
+    "Dockerfile": 5073,
+    "Java": 3833,
+    "Batchfile": 3320,
+    "Mermaid": 2218,
+    "Python": 1276,
+    "Objective-C": 1004,
+    "CMake": 968,
+    "C++": 297,
+    "C": 90
+  },
+  "size": 23975739
+}

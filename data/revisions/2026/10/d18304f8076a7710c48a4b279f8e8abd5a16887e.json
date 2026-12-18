@@ -1,0 +1,19 @@
+{
+  "commit": "d18304f8076a7710c48a4b279f8e8abd5a16887e",
+  "repo_url": "https://github.com/the-momentum/open-wearables",
+  "date": "2026-10-16T13:04:40",
+  "languages": {
+    "Python": 5518825,
+    "TypeScript": 649747,
+    "Svelte": 381228,
+    "MDX": 36793,
+    "Shell": 9681,
+    "CSS": 5402,
+    "Makefile": 2549,
+    "Dockerfile": 2296,
+    "JavaScript": 1601,
+    "HTML": 1276,
+    "Mako": 607
+  },
+  "size": 6610005
+}

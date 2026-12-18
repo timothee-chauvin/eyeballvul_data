@@ -1,0 +1,13 @@
+{
+  "id": "PYSEC-2026-4403",
+  "published": "2026-12-10T12:00:01.002000",
+  "modified": "2026-12-14T22:30:03.313073",
+  "details": "`orjson.loads()` caches JSON object keys by a 64-bit hash. When two\nkeys have the same hash, the decoder reuses the cached key without\ncomparing the strings.\n\nAn attacker can supply a colliding key to make the decoder assign a\nvalue to the wrong field in the same document or in a later request\nhandled by the same process. This can hide or overwrite a field used\nfor authorization and bypass access controls, even if the application\nverifies a signature over the original JSON bytes.\n",
+  "summary": "Hash collisions in orjson.loads() can substitute one JSON object key for another",
+  "repo_url": "https://github.com/ijl/orjson",
+  "cwes": [],
+  "commits": [
+    "ba8c701292e4720b4e10210b266be5666d098fb6",
+    "bd00937c5c46ab20eb5d7fe1cfc034b906c4578f"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "commit": "5bafeb77dc71e054fa331ab9efa613e6fb0a1c49",
+  "repo_url": "https://github.com/yosyshq/yosys",
+  "date": "2025-12-03T06:19:42",
+  "languages": {
+    "C++": 7092256,
+    "Verilog": 5895489,
+    "Python": 584726,
+    "SystemVerilog": 189234,
+    "Yacc": 125475,
+    "Makefile": 90060,
+    "Shell": 79544,
+    "C": 70195,
+    "Lex": 26185,
+    "HTML": 14511,
+    "Perl": 13071,
+    "Pawn": 12927,
+    "Tcl": 9518,
+    "JavaScript": 9478,
+    "VHDL": 4822,
+    "OpenSCAD": 1952,
+    "Nix": 1751,
+    "Dockerfile": 975,
+    "CMake": 361,
+    "Ruby": 189
+  },
+  "size": 14222719
+}

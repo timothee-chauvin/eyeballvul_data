@@ -1,0 +1,11 @@
+{
+  "commit": "d3eba6f502a79b993b826ef3ab4065eec9e38dfa",
+  "repo_url": "https://github.com/stakpak/agent",
+  "date": "2026-06-10T11:43:07",
+  "languages": {
+    "Rust": 6409753,
+    "Shell": 14987,
+    "Dockerfile": 5251
+  },
+  "size": 6429991
+}

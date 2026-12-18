@@ -1,0 +1,14 @@
+{
+  "commit": "c8b57300e99658113d4f508d7ea0e61448dc4149",
+  "repo_url": "https://github.com/ultraworkers/claw-code",
+  "date": "2026-12-12T16:58:53",
+  "languages": {
+    "Rust": 4767291,
+    "Python": 186481,
+    "Shell": 19072,
+    "HTML": 7128,
+    "Nix": 3352,
+    "Dockerfile": 932
+  },
+  "size": 4984256
+}

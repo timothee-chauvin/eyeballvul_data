@@ -1,0 +1,14 @@
+{
+  "commit": "6da645255d754197733699698b635ac3327a2ca2",
+  "repo_url": "https://github.com/countbot-ai/countbot",
+  "date": "2026-11-17T17:00:20",
+  "languages": {
+    "Python": 4355885,
+    "Vue": 1277697,
+    "CSS": 610105,
+    "TypeScript": 464512,
+    "HTML": 62105,
+    "Shell": 10661
+  },
+  "size": 6780965
+}

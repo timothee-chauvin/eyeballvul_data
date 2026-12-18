@@ -1,0 +1,11 @@
+{
+  "commit": "1d9b09bd71ed1d07facf5aea295fa9c6abcf60fc",
+  "repo_url": "https://github.com/invicton-labs/terraform-external-shell-data",
+  "date": "2023-03-17T22:18:21",
+  "languages": {
+    "HCL": 23266,
+    "Shell": 8782,
+    "PowerShell": 6672
+  },
+  "size": 38720
+}

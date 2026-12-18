@@ -1,0 +1,13 @@
+{
+  "commit": "3ae9db201f5c51751d4b6779593f90144a128bf0",
+  "repo_url": "https://github.com/analogj/scrutiny",
+  "date": "2026-11-01T05:35:05",
+  "languages": {
+    "Go": 512805,
+    "HTML": 94509,
+    "Dockerfile": 4866,
+    "Makefile": 4828,
+    "Shell": 3009
+  },
+  "size": 620017
+}

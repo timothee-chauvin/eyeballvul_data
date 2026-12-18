@@ -1,0 +1,12 @@
+{
+  "commit": "3f371a2fd2e8b7ba3c0793381e1a1df0d561f961",
+  "repo_url": "https://github.com/grobian/antiword",
+  "date": "2024-01-27T12:40:40",
+  "languages": {
+    "C": 1111783,
+    "Perl": 7360,
+    "Shell": 3464,
+    "Makefile": 984
+  },
+  "size": 1123591
+}

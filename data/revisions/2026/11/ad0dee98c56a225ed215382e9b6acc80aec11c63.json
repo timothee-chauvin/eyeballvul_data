@@ -1,0 +1,14 @@
+{
+  "commit": "ad0dee98c56a225ed215382e9b6acc80aec11c63",
+  "repo_url": "https://github.com/flusio/flus",
+  "date": "2026-11-25T20:07:08",
+  "languages": {
+    "PHP": 2834640,
+    "Twig": 419677,
+    "JavaScript": 87965,
+    "CSS": 54925,
+    "Makefile": 3876,
+    "Shell": 2103
+  },
+  "size": 3403186
+}

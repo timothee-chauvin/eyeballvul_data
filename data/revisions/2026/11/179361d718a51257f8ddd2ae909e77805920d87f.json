@@ -1,0 +1,18 @@
+{
+  "commit": "179361d718a51257f8ddd2ae909e77805920d87f",
+  "repo_url": "https://github.com/cellprofiler/cellprofiler",
+  "date": "2026-11-04T21:28:27",
+  "languages": {
+    "Python": 9213727,
+    "Cython": 113452,
+    "C++": 51819,
+    "HTML": 30707,
+    "Nix": 11570,
+    "Shell": 11513,
+    "C": 8939,
+    "Makefile": 6937,
+    "Inno Setup": 3470,
+    "Dockerfile": 924
+  },
+  "size": 9453058
+}

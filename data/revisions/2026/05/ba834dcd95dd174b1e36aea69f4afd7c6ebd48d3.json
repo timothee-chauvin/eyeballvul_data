@@ -1,0 +1,14 @@
+{
+  "commit": "ba834dcd95dd174b1e36aea69f4afd7c6ebd48d3",
+  "repo_url": "https://github.com/rmp/libclearpress-perl",
+  "date": "2026-05-25T13:49:19",
+  "languages": {
+    "Perl": 266455,
+    "Shell": 2665,
+    "Makefile": 2438,
+    "HTML": 1374,
+    "Dockerfile": 1317,
+    "JavaScript": 613
+  },
+  "size": 274862
+}

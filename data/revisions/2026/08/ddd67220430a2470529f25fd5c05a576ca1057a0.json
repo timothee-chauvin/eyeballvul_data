@@ -1,0 +1,12 @@
+{
+  "commit": "ddd67220430a2470529f25fd5c05a576ca1057a0",
+  "repo_url": "https://github.com/eleutherai/lm-evaluation-harness",
+  "date": "2026-08-31T20:38:54",
+  "languages": {
+    "Python": 3623267,
+    "Shell": 11362,
+    "C++": 6748,
+    "Roff": 340
+  },
+  "size": 3641717
+}

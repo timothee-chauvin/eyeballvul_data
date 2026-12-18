@@ -1,0 +1,16 @@
+{
+  "commit": "39125b3c012ece6a3283a6030d4d81bf1d294d42",
+  "repo_url": "https://github.com/viveckh/veniqa",
+  "date": "2020-04-21T23:14:51",
+  "languages": {
+    "JavaScript": 405499,
+    "Vue": 364861,
+    "CSS": 11149,
+    "SCSS": 9155,
+    "HTML": 6410,
+    "Dockerfile": 1436,
+    "Shell": 914,
+    "Pug": 656
+  },
+  "size": 800080
+}

@@ -1,0 +1,24 @@
+{
+  "commit": "a6d0a81e16cbbd27b1b2def8390b2eec2b0fe412",
+  "repo_url": "https://github.com/2017yanr02/cuberoot.me",
+  "date": "2026-11-18T13:12:09",
+  "languages": {
+    "TypeScript": 65981007,
+    "CSS": 5496619,
+    "JavaScript": 5115445,
+    "Rust": 4280675,
+    "Python": 1072582,
+    "PLpgSQL": 860382,
+    "HTML": 522878,
+    "Swift": 152346,
+    "C": 131170,
+    "PHP": 123251,
+    "Shell": 60034,
+    "Java": 58942,
+    "C++": 41314,
+    "Objective-C": 4640,
+    "Dockerfile": 2557,
+    "Ruby": 688
+  },
+  "size": 83904530
+}

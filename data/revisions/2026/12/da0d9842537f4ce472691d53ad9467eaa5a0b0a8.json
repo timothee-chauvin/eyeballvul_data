@@ -1,0 +1,22 @@
+{
+  "commit": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
+  "repo_url": "https://github.com/deepseek-ai/deepseek-harness",
+  "date": "2026-12-05T12:54:56",
+  "languages": {
+    "TypeScript": 91059519,
+    "CSS": 1238202,
+    "Python": 953642,
+    "Swift": 812016,
+    "JavaScript": 690503,
+    "C++": 502692,
+    "C#": 332220,
+    "PowerShell": 276591,
+    "NSIS": 51820,
+    "Shell": 33842,
+    "C": 24155,
+    "HTML": 23491,
+    "Batchfile": 1262,
+    "Makefile": 1198
+  },
+  "size": 96001153
+}

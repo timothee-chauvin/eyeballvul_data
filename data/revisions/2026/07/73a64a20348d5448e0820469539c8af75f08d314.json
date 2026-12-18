@@ -1,0 +1,26 @@
+{
+  "commit": "73a64a20348d5448e0820469539c8af75f08d314",
+  "repo_url": "https://github.com/openidentityplatform/openam",
+  "date": "2026-07-20T10:18:43",
+  "languages": {
+    "Java": 85806284,
+    "JavaScript": 1706916,
+    "CSS": 978917,
+    "HTML": 492235,
+    "C#": 376152,
+    "C": 149088,
+    "TypeScript": 73352,
+    "Less": 65291,
+    "Shell": 63697,
+    "ASP.NET": 49465,
+    "XSLT": 39871,
+    "Perl": 28015,
+    "Batchfile": 27584,
+    "FreeMarker": 22767,
+    "Groovy": 17575,
+    "SCSS": 3400,
+    "Dockerfile": 3197,
+    "Makefile": 727
+  },
+  "size": 89904533
+}

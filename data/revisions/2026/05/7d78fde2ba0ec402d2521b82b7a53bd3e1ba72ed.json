@@ -1,0 +1,17 @@
+{
+  "commit": "7d78fde2ba0ec402d2521b82b7a53bd3e1ba72ed",
+  "repo_url": "https://github.com/swiss/trustbroker.swiss",
+  "date": "2026-05-15T08:29:10",
+  "languages": {
+    "Java": 4409440,
+    "TypeScript": 159663,
+    "JavaScript": 106437,
+    "HTML": 62763,
+    "SCSS": 54718,
+    "Shell": 4689,
+    "Python": 4153,
+    "Groovy": 1864,
+    "CSS": 1436
+  },
+  "size": 4805163
+}

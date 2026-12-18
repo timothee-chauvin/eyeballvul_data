@@ -1,0 +1,12 @@
+{
+  "commit": "e3432193fc8aa15cb9a3b84e22a52e36f398def1",
+  "repo_url": "https://github.com/getgrav/grav-plugin-api",
+  "date": "2026-09-25T16:32:03",
+  "languages": {
+    "PHP": 2496758,
+    "JavaScript": 49256,
+    "Twig": 11587,
+    "Shell": 5496
+  },
+  "size": 2563097
+}

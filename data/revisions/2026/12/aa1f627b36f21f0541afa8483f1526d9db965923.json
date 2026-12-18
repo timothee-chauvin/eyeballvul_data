@@ -1,0 +1,18 @@
+{
+  "commit": "aa1f627b36f21f0541afa8483f1526d9db965923",
+  "repo_url": "https://github.com/signal18/replication-manager",
+  "date": "2026-12-01T11:11:03",
+  "languages": {
+    "Go": 19199661,
+    "JavaScript": 3295068,
+    "Shell": 550700,
+    "Python": 503080,
+    "HTML": 453751,
+    "CSS": 199059,
+    "SCSS": 114372,
+    "Makefile": 22404,
+    "Dockerfile": 6182,
+    "Slim": 2183
+  },
+  "size": 24346460
+}

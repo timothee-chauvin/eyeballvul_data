@@ -1,0 +1,15 @@
+{
+  "commit": "53d5e3c8e04f614b3ee5ccee414187804c87f15e",
+  "repo_url": "https://github.com/paoloronco/orbitpage",
+  "date": "2026-09-09T10:28:08",
+  "languages": {
+    "TypeScript": 1874238,
+    "JavaScript": 445105,
+    "CSS": 409799,
+    "Shell": 46541,
+    "Dockerfile": 5544,
+    "HTML": 1732,
+    "PowerShell": 294
+  },
+  "size": 2783253
+}

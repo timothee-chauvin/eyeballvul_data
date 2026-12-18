@@ -1,0 +1,17 @@
+{
+  "commit": "e198c8b38a39a4341a0a438c3fcdd0a0394dee6d",
+  "repo_url": "https://github.com/phaag/nfdump",
+  "date": "2026-04-28T10:09:20",
+  "languages": {
+    "C": 3856864,
+    "Yacc": 70941,
+    "C++": 45600,
+    "M4": 44396,
+    "Shell": 24066,
+    "Perl": 13270,
+    "Makefile": 11004,
+    "Lex": 8323,
+    "Gnuplot": 2065
+  },
+  "size": 4076529
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "719017b5cfb332a1e464625d23b2c8070f1617e0",
+  "repo_url": "https://github.com/sivantoledo/taucs",
+  "date": "2025-02-17T05:49:06",
+  "languages": {
+    "C": 929809,
+    "Makefile": 19531,
+    "Shell": 6615,
+    "Batchfile": 3739,
+    "MATLAB": 2278
+  },
+  "size": 961972
+}

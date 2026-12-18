@@ -1,0 +1,26 @@
+{
+  "commit": "e28fa64af35dc1a70d57fc95d2a2b5364a916702",
+  "repo_url": "https://github.com/azure/azure-cleanroom",
+  "date": "2026-08-07T10:57:24",
+  "languages": {
+    "Python": 5988290,
+    "C#": 5067545,
+    "Go": 1536408,
+    "PowerShell": 990227,
+    "TypeScript": 523711,
+    "Shell": 307486,
+    "HTML": 260620,
+    "JavaScript": 112279,
+    "Bicep": 74340,
+    "C++": 73380,
+    "Jinja": 37724,
+    "Open Policy Agent": 28411,
+    "CSS": 11971,
+    "Smarty": 9142,
+    "Scala": 6504,
+    "Makefile": 6463,
+    "Dockerfile": 3424,
+    "CMake": 663
+  },
+  "size": 15038588
+}

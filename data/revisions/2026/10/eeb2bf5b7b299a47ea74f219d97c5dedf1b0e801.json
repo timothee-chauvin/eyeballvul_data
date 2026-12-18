@@ -1,0 +1,18 @@
+{
+  "commit": "eeb2bf5b7b299a47ea74f219d97c5dedf1b0e801",
+  "repo_url": "https://github.com/camlworks/dream",
+  "date": "2026-10-07T09:06:01",
+  "languages": {
+    "OCaml": 570756,
+    "CSS": 9392,
+    "Shell": 8494,
+    "Makefile": 5378,
+    "Reason": 4583,
+    "JavaScript": 3299,
+    "HTML": 3242,
+    "Dockerfile": 2513,
+    "ReScript": 300,
+    "Procfile": 20
+  },
+  "size": 607977
+}

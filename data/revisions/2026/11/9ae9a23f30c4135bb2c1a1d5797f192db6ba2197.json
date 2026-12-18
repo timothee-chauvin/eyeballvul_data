@@ -1,0 +1,16 @@
+{
+  "commit": "9ae9a23f30c4135bb2c1a1d5797f192db6ba2197",
+  "repo_url": "https://github.com/usesend/usesend",
+  "date": "2026-11-16T00:40:16",
+  "languages": {
+    "TypeScript": 1760079,
+    "MDX": 73996,
+    "Python": 61222,
+    "CSS": 12899,
+    "JavaScript": 12275,
+    "PLpgSQL": 10883,
+    "Dockerfile": 4654,
+    "Shell": 1094
+  },
+  "size": 1937102
+}

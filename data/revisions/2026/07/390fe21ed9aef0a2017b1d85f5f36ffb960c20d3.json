@@ -1,0 +1,10 @@
+{
+  "commit": "390fe21ed9aef0a2017b1d85f5f36ffb960c20d3",
+  "repo_url": "https://github.com/hacdias/webdav",
+  "date": "2026-07-25T05:15:27",
+  "languages": {
+    "Go": 100937,
+    "Dockerfile": 353
+  },
+  "size": 101290
+}

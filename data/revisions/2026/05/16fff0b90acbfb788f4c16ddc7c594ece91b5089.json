@@ -1,0 +1,11 @@
+{
+  "commit": "16fff0b90acbfb788f4c16ddc7c594ece91b5089",
+  "repo_url": "https://github.com/cpan-authors/xml-parser",
+  "date": "2026-05-20T07:07:32",
+  "languages": {
+    "Perl": 316123,
+    "XS": 53860,
+    "C": 3184
+  },
+  "size": 373167
+}

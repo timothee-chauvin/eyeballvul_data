@@ -1,0 +1,19 @@
+{
+  "commit": "a7410bbc655fda145b728634f71e3ec2f7cb7f03",
+  "repo_url": "https://github.com/pinpoint-apm/pinpoint",
+  "date": "2026-11-09T06:20:07",
+  "languages": {
+    "Java": 25817643,
+    "TypeScript": 3343111,
+    "HTML": 2079723,
+    "JavaScript": 26105,
+    "CSS": 25192,
+    "Shell": 23590,
+    "SCSS": 18678,
+    "Kotlin": 4121,
+    "Dockerfile": 2087,
+    "TSQL": 978,
+    "Thrift": 234
+  },
+  "size": 31341462
+}

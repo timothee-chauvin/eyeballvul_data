@@ -1,0 +1,13 @@
+{
+  "commit": "bd1ea64b5c966483c2e5dddc1c5c5163f76f2d8f",
+  "repo_url": "https://github.com/broadleafcommerce/broadleafcommerce",
+  "date": "2018-05-09T20:17:37",
+  "languages": {
+    "Java": 12942822,
+    "JavaScript": 1333473,
+    "CSS": 556561,
+    "Groovy": 316694,
+    "HTML": 191231
+  },
+  "size": 15340781
+}

@@ -1,0 +1,19 @@
+{
+  "commit": "73156eb6f72ea2e36b2f4f4b196df294556b84aa",
+  "repo_url": "https://github.com/worklenz/worklenz",
+  "date": "2026-10-16T02:06:07",
+  "languages": {
+    "TypeScript": 14082626,
+    "JavaScript": 5255765,
+    "CSS": 960927,
+    "PLpgSQL": 471427,
+    "HTML": 186626,
+    "Pug": 173244,
+    "Shell": 105383,
+    "Python": 15045,
+    "Batchfile": 6890,
+    "PowerShell": 3633,
+    "Dockerfile": 3327
+  },
+  "size": 21264893
+}

@@ -1,0 +1,13 @@
+{
+  "commit": "4a5738929f38325dc1469925672d57325e373aba",
+  "repo_url": "https://github.com/gilestrolab/ethoscopy",
+  "date": "2026-10-07T18:39:32",
+  "languages": {
+    "Jupyter Notebook": 14149200,
+    "Python": 1060405,
+    "Dockerfile": 6745,
+    "R": 2014,
+    "Shell": 1411
+  },
+  "size": 15219775
+}

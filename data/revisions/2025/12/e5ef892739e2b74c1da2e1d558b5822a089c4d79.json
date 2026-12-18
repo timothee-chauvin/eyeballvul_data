@@ -1,0 +1,21 @@
+{
+  "commit": "e5ef892739e2b74c1da2e1d558b5822a089c4d79",
+  "repo_url": "https://github.com/langhuihui/monibuca",
+  "date": "2025-12-26T15:04:47",
+  "languages": {
+    "Go": 3032269,
+    "C++": 894812,
+    "C": 88076,
+    "HTML": 72785,
+    "JavaScript": 68444,
+    "Python": 48732,
+    "Makefile": 32311,
+    "TypeScript": 22096,
+    "CSS": 8107,
+    "Batchfile": 1648,
+    "Shell": 1611,
+    "Dockerfile": 985,
+    "Starlark": 373
+  },
+  "size": 4272249
+}

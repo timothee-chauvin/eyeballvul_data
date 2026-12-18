@@ -1,0 +1,14 @@
+{
+  "commit": "5fcb2924321265cc8d2d7813902e1c012e3d4456",
+  "repo_url": "https://github.com/eclipse-vertx/vertx-sql-client",
+  "date": "2026-12-09T07:40:32",
+  "languages": {
+    "Java": 3955847,
+    "PLpgSQL": 22210,
+    "TSQL": 14371,
+    "PLSQL": 6511,
+    "Shell": 3067,
+    "Dockerfile": 509
+  },
+  "size": 4002515
+}

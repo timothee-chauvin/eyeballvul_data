@@ -1,0 +1,17 @@
+{
+  "commit": "5cc41b80983dfdfdd365c4d4fcf502e8c058bbae",
+  "repo_url": "https://github.com/oomol-lab/open-connector",
+  "date": "2026-11-05T05:53:12",
+  "languages": {
+    "TypeScript": 58706880,
+    "CSS": 100030,
+    "Python": 17587,
+    "Smarty": 5188,
+    "JavaScript": 4167,
+    "Dockerfile": 1177,
+    "HTML": 362,
+    "Shell": 228,
+    "Standard ML": 64
+  },
+  "size": 58835683
+}

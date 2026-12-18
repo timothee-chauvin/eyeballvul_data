@@ -1,0 +1,16 @@
+{
+  "commit": "8d9bb3a00fb61bf05b4f91d3cb2ff9d19a76cf6b",
+  "repo_url": "https://github.com/bvdr/familywell",
+  "date": "2026-11-12T22:25:56",
+  "languages": {
+    "PHP": 3269797,
+    "TypeScript": 2515017,
+    "JavaScript": 294243,
+    "HTML": 133022,
+    "Blade": 30372,
+    "CSS": 27003,
+    "Dockerfile": 2242,
+    "Shell": 1120
+  },
+  "size": 6272816
+}

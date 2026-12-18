@@ -1,0 +1,32 @@
+{
+  "commit": "df1ab205e02cb5a1df594d2c648c39bc9f744376",
+  "repo_url": "https://github.com/opennms/opennms",
+  "date": "2026-11-10T14:30:26",
+  "languages": {
+    "Java": 65629333,
+    "TypeScript": 2686360,
+    "Vue": 1741135,
+    "JavaScript": 792228,
+    "Shell": 465118,
+    "HTML": 347911,
+    "Python": 107974,
+    "SCSS": 95463,
+    "Perl": 73094,
+    "Groovy": 61239,
+    "XSLT": 60925,
+    "CSS": 57306,
+    "FreeMarker": 42030,
+    "M4": 31931,
+    "Makefile": 24457,
+    "Dockerfile": 16404,
+    "C++": 9187,
+    "Batchfile": 8017,
+    "PLpgSQL": 7633,
+    "Jinja": 5483,
+    "C": 4048,
+    "R": 1375,
+    "Clojure": 1308,
+    "CMake": 898
+  },
+  "size": 72270857
+}

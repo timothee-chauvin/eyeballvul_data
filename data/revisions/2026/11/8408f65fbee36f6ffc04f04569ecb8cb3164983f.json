@@ -1,0 +1,24 @@
+{
+  "commit": "8408f65fbee36f6ffc04f04569ecb8cb3164983f",
+  "repo_url": "https://github.com/opensandbox-group/opensandbox",
+  "date": "2026-11-30T08:11:11",
+  "languages": {
+    "Go": 11771898,
+    "Python": 10422607,
+    "Kotlin": 1531430,
+    "C#": 1168527,
+    "TypeScript": 1167831,
+    "Shell": 1147315,
+    "Java": 453957,
+    "JavaScript": 426597,
+    "HTML": 253122,
+    "C": 250277,
+    "Makefile": 45124,
+    "Dockerfile": 27903,
+    "Mustache": 21120,
+    "Smarty": 19125,
+    "CSS": 3983,
+    "Batchfile": 3503
+  },
+  "size": 28714319
+}

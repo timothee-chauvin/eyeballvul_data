@@ -1,0 +1,13 @@
+{
+  "commit": "599b08e408894167e3106dfae043c276f565eaae",
+  "repo_url": "https://github.com/perldancer/dancer",
+  "date": "2026-01-25T14:18:31",
+  "languages": {
+    "Perl": 807681,
+    "Raku": 3250,
+    "Shell": 163,
+    "TypeScript": 55,
+    "HTML": 16
+  },
+  "size": 811165
+}

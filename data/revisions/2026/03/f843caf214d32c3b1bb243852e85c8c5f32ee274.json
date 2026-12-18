@@ -1,0 +1,11 @@
+{
+  "commit": "f843caf214d32c3b1bb243852e85c8c5f32ee274",
+  "repo_url": "https://github.com/mattn/http-server",
+  "date": "2026-03-06T08:43:44",
+  "languages": {
+    "C": 19910,
+    "CMake": 1243,
+    "Shell": 187
+  },
+  "size": 21340
+}

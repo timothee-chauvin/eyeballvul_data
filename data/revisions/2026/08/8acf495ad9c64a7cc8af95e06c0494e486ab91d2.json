@@ -1,0 +1,13 @@
+{
+  "commit": "8acf495ad9c64a7cc8af95e06c0494e486ab91d2",
+  "repo_url": "https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template",
+  "date": "2026-08-16T16:49:16",
+  "languages": {
+    "Python": 167406,
+    "Shell": 9389,
+    "Makefile": 7439,
+    "Dockerfile": 1328,
+    "Mako": 745
+  },
+  "size": 186307
+}

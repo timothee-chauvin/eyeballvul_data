@@ -1,0 +1,19 @@
+{
+  "commit": "0802aa4081e1c175c40bde1af59439a20fcc5670",
+  "repo_url": "https://github.com/openidentityplatform/opendj",
+  "date": "2026-07-17T14:21:30",
+  "languages": {
+    "Java": 34756569,
+    "XSLT": 285092,
+    "Shell": 152663,
+    "C": 107668,
+    "Batchfile": 72948,
+    "Ruby": 18136,
+    "FreeMarker": 15810,
+    "CSS": 5790,
+    "HTML": 3640,
+    "Makefile": 3155,
+    "Dockerfile": 3119
+  },
+  "size": 35424590
+}

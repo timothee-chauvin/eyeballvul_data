@@ -1,0 +1,11 @@
+{
+  "commit": "4f5174ca325b37f23edadad7c88d49586816a69c",
+  "repo_url": "https://github.com/eddycjy/go-gin-example",
+  "date": "2026-03-13T02:50:02",
+  "languages": {
+    "Go": 61168,
+    "Makefile": 366,
+    "Dockerfile": 225
+  },
+  "size": 61759
+}

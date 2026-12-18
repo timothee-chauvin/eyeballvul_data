@@ -1,0 +1,16 @@
+{
+  "commit": "81712633fdc5602cde5a4afa86f3bc1122b1736e",
+  "repo_url": "https://github.com/awslabs/media-resource-manager",
+  "date": "2026-07-27T19:07:01",
+  "languages": {
+    "TypeScript": 2268803,
+    "JavaScript": 1226998,
+    "Python": 251837,
+    "Shell": 212590,
+    "PowerShell": 70208,
+    "CSS": 2269,
+    "HTML": 802,
+    "Dockerfile": 498
+  },
+  "size": 4034005
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "6fb2faabc019cc8aaf854f821dcd2d2e8ff32044",
+  "repo_url": "https://github.com/powergridmodel/power-grid-model",
+  "date": "2026-07-09T06:55:06",
+  "languages": {
+    "C++": 2854188,
+    "Python": 748001,
+    "C": 136987,
+    "CMake": 17528,
+    "Jinja": 12295,
+    "Shell": 2566
+  },
+  "size": 3771565
+}

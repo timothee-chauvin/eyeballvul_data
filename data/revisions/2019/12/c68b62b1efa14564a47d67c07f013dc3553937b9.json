@@ -1,0 +1,10 @@
+{
+  "commit": "c68b62b1efa14564a47d67c07f013dc3553937b9",
+  "repo_url": "https://github.com/kubernetes/client-go",
+  "date": "2019-12-10T23:09:07",
+  "languages": {
+    "Go": 1749520,
+    "Starlark": 1381
+  },
+  "size": 1750901
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "5c12e1303c911345f17229ce0b5efbfd3e0a32df",
+  "repo_url": "https://github.com/linnovate/mean",
+  "date": "2024-11-07T22:59:52",
+  "languages": {
+    "TypeScript": 22770,
+    "JavaScript": 11312,
+    "HTML": 7609,
+    "SCSS": 2458,
+    "Dockerfile": 207,
+    "Shell": 59
+  },
+  "size": 44415
+}

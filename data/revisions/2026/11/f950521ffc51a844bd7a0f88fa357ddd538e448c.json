@@ -1,0 +1,33 @@
+{
+  "commit": "f950521ffc51a844bd7a0f88fa357ddd538e448c",
+  "repo_url": "https://github.com/trycua/cua",
+  "date": "2026-11-22T13:21:18",
+  "languages": {
+    "Rust": 60140206,
+    "TypeScript": 20063534,
+    "Python": 16988685,
+    "Swift": 9771119,
+    "Shell": 2575690,
+    "Kotlin": 2062816,
+    "JavaScript": 1522470,
+    "PowerShell": 614124,
+    "C": 564027,
+    "C++": 311717,
+    "CSS": 253234,
+    "HTML": 211626,
+    "Go": 153369,
+    "Dockerfile": 122651,
+    "TLA": 52200,
+    "Nix": 27557,
+    "CMake": 24962,
+    "Objective-C": 13533,
+    "NSIS": 8147,
+    "Lua": 2811,
+    "Java": 2605,
+    "PLpgSQL": 2204,
+    "Batchfile": 1683,
+    "Ruby": 1552,
+    "Makefile": 762
+  },
+  "size": 115493284
+}

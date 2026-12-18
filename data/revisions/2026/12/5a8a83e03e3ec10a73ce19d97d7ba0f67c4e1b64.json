@@ -1,0 +1,17 @@
+{
+  "commit": "5a8a83e03e3ec10a73ce19d97d7ba0f67c4e1b64",
+  "repo_url": "https://github.com/gelenmedya/rustyfiles",
+  "date": "2026-12-08T09:02:01",
+  "languages": {
+    "Rust": 17925438,
+    "Swift": 1117546,
+    "Python": 43143,
+    "HLSL": 33261,
+    "PowerShell": 22035,
+    "HTML": 11837,
+    "Shell": 10383,
+    "JavaScript": 1727,
+    "C": 89
+  },
+  "size": 19165459
+}

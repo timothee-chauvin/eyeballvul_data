@@ -1,0 +1,20 @@
+{
+  "commit": "d3814f6728c0f07c5c73232f191e53f3713687cf",
+  "repo_url": "https://github.com/aelassas/wexflow",
+  "date": "2026-11-15T15:13:37",
+  "languages": {
+    "C#": 4943634,
+    "JavaScript": 855431,
+    "Inno Setup": 73774,
+    "HTML": 73674,
+    "CSS": 53928,
+    "Batchfile": 44872,
+    "Java": 40023,
+    "Swift": 32197,
+    "PowerShell": 7517,
+    "Shell": 2530,
+    "Dockerfile": 815,
+    "Objective-C": 142
+  },
+  "size": 6128537
+}

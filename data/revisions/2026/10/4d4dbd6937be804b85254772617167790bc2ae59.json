@@ -1,0 +1,14 @@
+{
+  "commit": "4d4dbd6937be804b85254772617167790bc2ae59",
+  "repo_url": "https://github.com/awslabs/loom",
+  "date": "2026-10-07T01:56:23",
+  "languages": {
+    "Python": 2241048,
+    "TypeScript": 1454389,
+    "Makefile": 29227,
+    "CSS": 4886,
+    "Dockerfile": 1835,
+    "HTML": 364
+  },
+  "size": 3731749
+}

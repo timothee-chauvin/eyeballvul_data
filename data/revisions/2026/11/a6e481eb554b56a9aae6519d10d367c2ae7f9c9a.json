@@ -1,0 +1,15 @@
+{
+  "commit": "a6e481eb554b56a9aae6519d10d367c2ae7f9c9a",
+  "repo_url": "https://github.com/lxf746/any-auto-register",
+  "date": "2026-11-11T13:20:11",
+  "languages": {
+    "Python": 1830164,
+    "TypeScript": 300531,
+    "CSS": 11006,
+    "JavaScript": 7788,
+    "Shell": 2779,
+    "Dockerfile": 2147,
+    "HTML": 360
+  },
+  "size": 2154775
+}

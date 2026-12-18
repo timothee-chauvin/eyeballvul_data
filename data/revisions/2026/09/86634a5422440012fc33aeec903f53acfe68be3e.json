@@ -1,0 +1,14 @@
+{
+  "commit": "86634a5422440012fc33aeec903f53acfe68be3e",
+  "repo_url": "https://github.com/containerd/containerd",
+  "date": "2026-09-24T23:07:01",
+  "languages": {
+    "Go": 6408097,
+    "Shell": 130553,
+    "Makefile": 26518,
+    "PowerShell": 4678,
+    "jq": 4089,
+    "Dockerfile": 3995
+  },
+  "size": 6577930
+}

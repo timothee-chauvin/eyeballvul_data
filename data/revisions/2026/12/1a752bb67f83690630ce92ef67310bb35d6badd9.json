@@ -1,0 +1,19 @@
+{
+  "commit": "1a752bb67f83690630ce92ef67310bb35d6badd9",
+  "repo_url": "https://github.com/thingsboard/thingsboard",
+  "date": "2026-12-08T11:13:12",
+  "languages": {
+    "Java": 37486976,
+    "TypeScript": 14995373,
+    "HTML": 5100271,
+    "SCSS": 1542415,
+    "JavaScript": 819118,
+    "Python": 217515,
+    "PLpgSQL": 91590,
+    "Shell": 79994,
+    "Dockerfile": 19414,
+    "Batchfile": 5585,
+    "CSS": 3899
+  },
+  "size": 60362150
+}

@@ -1,0 +1,20 @@
+{
+  "commit": "ea396306cbdce3f5340196cff3ff82e119e01813",
+  "repo_url": "https://github.com/vaadin/flow",
+  "date": "2026-12-09T18:21:03",
+  "languages": {
+    "Java": 27971827,
+    "TypeScript": 1799954,
+    "JavaScript": 445331,
+    "Kotlin": 281581,
+    "HTML": 81964,
+    "Shell": 58708,
+    "CSS": 40404,
+    "PowerShell": 35400,
+    "Python": 15249,
+    "Batchfile": 1148,
+    "Smarty": 177,
+    "SCSS": 160
+  },
+  "size": 30731903
+}

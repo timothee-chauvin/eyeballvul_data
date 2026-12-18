@@ -1,0 +1,27 @@
+{
+  "commit": "99428a1e7f7447955aa860f7c969273a12095b8f",
+  "repo_url": "https://github.com/rt-thread/rt-thread",
+  "date": "2026-09-10T09:54:43",
+  "languages": {
+    "C": 558458609,
+    "Assembly": 8614302,
+    "Python": 4821483,
+    "Batchfile": 152175,
+    "CMake": 150148,
+    "Makefile": 148271,
+    "Rust": 93128,
+    "C++": 71779,
+    "Shell": 45883,
+    "Perl": 16728,
+    "RPC": 14162,
+    "HTML": 11950,
+    "GDB": 11796,
+    "PowerShell": 5708,
+    "Dockerfile": 2379,
+    "Pawn": 1250,
+    "Lua": 922,
+    "Tcl": 179,
+    "Logos": 160
+  },
+  "size": 572621012
+}

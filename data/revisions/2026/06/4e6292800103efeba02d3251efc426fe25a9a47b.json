@@ -1,0 +1,13 @@
+{
+  "commit": "4e6292800103efeba02d3251efc426fe25a9a47b",
+  "repo_url": "https://github.com/alleninstitute/bmtk",
+  "date": "2026-06-24T20:13:26",
+  "languages": {
+    "Python": 2675010,
+    "AMPL": 21176,
+    "Dockerfile": 4402,
+    "Shell": 721,
+    "Batchfile": 107
+  },
+  "size": 2701416
+}

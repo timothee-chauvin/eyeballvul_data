@@ -1,0 +1,14 @@
+{
+  "commit": "aea4d62063084d039611a200faa46723bcc65ff4",
+  "repo_url": "https://github.com/friendsoftypo3/content-blocks-gui",
+  "date": "2026-10-27T16:31:12",
+  "languages": {
+    "TypeScript": 1809987,
+    "PHP": 261263,
+    "JavaScript": 128041,
+    "HTML": 20392,
+    "CSS": 17310,
+    "Shell": 4344
+  },
+  "size": 2241337
+}

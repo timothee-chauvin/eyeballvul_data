@@ -1,0 +1,13 @@
+{
+  "commit": "1db45c76bd68453ec63d17595f0f6ea5452c84cf",
+  "repo_url": "https://github.com/luzifer/nginx-sso",
+  "date": "2026-04-08T11:50:55",
+  "languages": {
+    "Go": 94765,
+    "HTML": 5368,
+    "Dockerfile": 1211,
+    "Shell": 496,
+    "Makefile": 357
+  },
+  "size": 102197
+}

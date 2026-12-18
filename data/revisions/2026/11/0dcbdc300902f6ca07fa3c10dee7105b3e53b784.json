@@ -1,0 +1,12 @@
+{
+  "commit": "0dcbdc300902f6ca07fa3c10dee7105b3e53b784",
+  "repo_url": "https://github.com/mattpocock/sandcastle",
+  "date": "2026-11-30T17:58:50",
+  "languages": {
+    "TypeScript": 2705087,
+    "Shell": 13561,
+    "JavaScript": 8020,
+    "Dockerfile": 1518
+  },
+  "size": 2728186
+}

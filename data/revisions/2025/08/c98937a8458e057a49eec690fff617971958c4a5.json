@@ -1,0 +1,18 @@
+{
+  "commit": "c98937a8458e057a49eec690fff617971958c4a5",
+  "repo_url": "https://github.com/bphndigitalservice/ildis",
+  "date": "2025-08-29T12:07:52",
+  "languages": {
+    "PHP": 3789273,
+    "JavaScript": 693871,
+    "CSS": 546441,
+    "SCSS": 113691,
+    "Less": 78481,
+    "HTML": 59921,
+    "Hack": 19791,
+    "Shell": 3164,
+    "Batchfile": 1031,
+    "Dockerfile": 720
+  },
+  "size": 5306384
+}

@@ -1,0 +1,15 @@
+{
+  "commit": "7cc46e557ace74e5e3e4ca9ae5ddfd0ac8a8a8a1",
+  "repo_url": "https://github.com/panelica/pnlcs",
+  "date": "2026-12-02T17:58:24",
+  "languages": {
+    "PHP": 16869506,
+    "Blade": 2585866,
+    "CSS": 107052,
+    "Shell": 101330,
+    "JavaScript": 49764,
+    "HTML": 15241,
+    "Dockerfile": 284
+  },
+  "size": 19729043
+}

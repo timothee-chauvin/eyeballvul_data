@@ -1,0 +1,16 @@
+{
+  "commit": "55ed990727caec7c416ff39d04677d6e00ab2ea8",
+  "repo_url": "https://github.com/devld/go-drive",
+  "date": "2026-10-17T05:11:25",
+  "languages": {
+    "Go": 1501552,
+    "Vue": 383084,
+    "TypeScript": 275534,
+    "JavaScript": 43357,
+    "SCSS": 15508,
+    "Dockerfile": 2230,
+    "Makefile": 1931,
+    "HTML": 1446
+  },
+  "size": 2224642
+}

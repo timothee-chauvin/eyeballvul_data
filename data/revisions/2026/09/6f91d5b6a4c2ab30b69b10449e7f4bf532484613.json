@@ -1,0 +1,19 @@
+{
+  "commit": "6f91d5b6a4c2ab30b69b10449e7f4bf532484613",
+  "repo_url": "https://github.com/monoscope-tech/monoscope",
+  "date": "2026-09-07T02:26:38",
+  "languages": {
+    "Haskell": 5705809,
+    "TypeScript": 1319923,
+    "PLpgSQL": 132082,
+    "CSS": 82197,
+    "Shell": 81082,
+    "JavaScript": 38142,
+    "Makefile": 21822,
+    "Go": 16681,
+    "HTML": 10620,
+    "Dockerfile": 8799,
+    "Python": 4683
+  },
+  "size": 7421840
+}

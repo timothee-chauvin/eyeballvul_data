@@ -1,0 +1,18 @@
+{
+  "commit": "2b29178a798e86493c48c25023e67d4e731ca890",
+  "repo_url": "https://github.com/autotrace/autotrace",
+  "date": "2026-12-11T20:33:39",
+  "languages": {
+    "C": 726760,
+    "Shell": 103201,
+    "Python": 61814,
+    "Roff": 11043,
+    "M4": 8214,
+    "Makefile": 6423,
+    "POV-Ray SDL": 6362,
+    "NSIS": 3275,
+    "PostScript": 1992,
+    "Prolog": 796
+  },
+  "size": 929880
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "bc1dffe4dc9e95076c8cc5ee672489310d924ca1",
+  "repo_url": "https://github.com/murtaza-nasir/speakr",
+  "date": "2026-11-13T01:38:37",
+  "languages": {
+    "Python": 5847794,
+    "HTML": 2117488,
+    "JavaScript": 1516126,
+    "CSS": 559991,
+    "Shell": 26767,
+    "Dockerfile": 8154
+  },
+  "size": 10076320
+}

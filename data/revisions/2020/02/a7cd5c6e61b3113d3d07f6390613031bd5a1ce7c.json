@@ -1,0 +1,15 @@
+{
+  "commit": "a7cd5c6e61b3113d3d07f6390613031bd5a1ce7c",
+  "repo_url": "https://github.com/ahmedkaludi/accelerated-mobile-pages",
+  "date": "2020-02-11T10:50:56",
+  "languages": {
+    "PHP": 4101042,
+    "JavaScript": 846924,
+    "CSS": 234851,
+    "SCSS": 114061,
+    "HTML": 3626,
+    "Hack": 2332,
+    "Less": 1944
+  },
+  "size": 5304780
+}

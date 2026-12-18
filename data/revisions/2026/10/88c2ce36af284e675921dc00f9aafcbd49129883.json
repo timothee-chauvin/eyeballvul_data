@@ -1,0 +1,16 @@
+{
+  "commit": "88c2ce36af284e675921dc00f9aafcbd49129883",
+  "repo_url": "https://github.com/houseabsolute/ubi",
+  "date": "2026-10-21T23:32:25",
+  "languages": {
+    "Rust": 286605,
+    "Shell": 14060,
+    "Just": 6477,
+    "Dockerfile": 678,
+    "Perl": 450,
+    "PowerShell": 349,
+    "Batchfile": 3,
+    "Python": 3
+  },
+  "size": 308625
+}

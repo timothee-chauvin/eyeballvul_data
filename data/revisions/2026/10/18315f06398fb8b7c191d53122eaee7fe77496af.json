@@ -1,0 +1,23 @@
+{
+  "commit": "18315f06398fb8b7c191d53122eaee7fe77496af",
+  "repo_url": "https://github.com/orchestratorinc/agent-orchestrator",
+  "date": "2026-10-22T04:57:09",
+  "languages": {
+    "Go": 27977473,
+    "TypeScript": 19027863,
+    "JavaScript": 305072,
+    "Shell": 251240,
+    "CSS": 225551,
+    "Python": 197457,
+    "MDX": 185662,
+    "Swift": 121631,
+    "PLpgSQL": 48066,
+    "HTML": 38358,
+    "Dockerfile": 27175,
+    "HCL": 15672,
+    "Java": 5771,
+    "Nix": 892,
+    "C": 865
+  },
+  "size": 48428748
+}

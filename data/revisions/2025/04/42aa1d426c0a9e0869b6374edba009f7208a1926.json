@@ -1,0 +1,15 @@
+{
+  "commit": "42aa1d426c0a9e0869b6374edba009f7208a1926",
+  "repo_url": "https://github.com/airockchip/rknn-toolkit2",
+  "date": "2025-04-09T01:59:49",
+  "languages": {
+    "C": 700726,
+    "C++": 631613,
+    "Python": 196573,
+    "Shell": 69324,
+    "Java": 47019,
+    "CMake": 31084,
+    "Makefile": 689
+  },
+  "size": 1677028
+}

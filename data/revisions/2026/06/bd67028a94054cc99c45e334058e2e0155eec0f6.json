@@ -1,0 +1,14 @@
+{
+  "commit": "bd67028a94054cc99c45e334058e2e0155eec0f6",
+  "repo_url": "https://github.com/convex/convex-auth",
+  "date": "2026-06-09T01:20:41",
+  "languages": {
+    "TypeScript": 530158,
+    "JavaScript": 55065,
+    "CSS": 5205,
+    "Shell": 2851,
+    "Just": 1438,
+    "HTML": 737
+  },
+  "size": 595454
+}

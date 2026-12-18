@@ -1,0 +1,19 @@
+{
+  "commit": "24a1fe3415cd774870266e194f58a9053bda91e3",
+  "repo_url": "https://github.com/rstudio/shiny-server",
+  "date": "2026-10-28T03:07:07",
+  "languages": {
+    "JavaScript": 510577,
+    "HTML": 38959,
+    "Shell": 33880,
+    "TypeScript": 23516,
+    "Python": 14959,
+    "R": 13241,
+    "C++": 12744,
+    "CMake": 7767,
+    "Groovy": 6582,
+    "Dockerfile": 2663,
+    "CSS": 1042
+  },
+  "size": 665930
+}

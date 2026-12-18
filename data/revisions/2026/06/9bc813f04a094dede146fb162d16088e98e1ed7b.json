@@ -1,0 +1,13 @@
+{
+  "commit": "9bc813f04a094dede146fb162d16088e98e1ed7b",
+  "repo_url": "https://github.com/bigin/scriptor",
+  "date": "2026-06-01T13:23:03",
+  "languages": {
+    "PHP": 373952,
+    "CSS": 52023,
+    "JavaScript": 19910,
+    "Shell": 15730,
+    "Dockerfile": 5130
+  },
+  "size": 466745
+}

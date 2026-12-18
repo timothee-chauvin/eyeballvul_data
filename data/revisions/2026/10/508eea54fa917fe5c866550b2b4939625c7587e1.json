@@ -1,0 +1,16 @@
+{
+  "commit": "508eea54fa917fe5c866550b2b4939625c7587e1",
+  "repo_url": "https://github.com/pentacent/keila",
+  "date": "2026-10-28T22:57:17",
+  "languages": {
+    "Elixir": 1342827,
+    "HTML": 329395,
+    "JavaScript": 138467,
+    "Liquid": 38347,
+    "SCSS": 19924,
+    "CSS": 6608,
+    "Dockerfile": 3621,
+    "Shell": 2430
+  },
+  "size": 1881619
+}

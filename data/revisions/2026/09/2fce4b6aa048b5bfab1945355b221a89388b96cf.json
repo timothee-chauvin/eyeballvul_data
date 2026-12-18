@@ -1,0 +1,15 @@
+{
+  "commit": "2fce4b6aa048b5bfab1945355b221a89388b96cf",
+  "repo_url": "https://github.com/xima-media/xima-typo3-recordlist",
+  "date": "2026-09-24T14:22:23",
+  "languages": {
+    "JavaScript": 226632,
+    "PHP": 222694,
+    "TypeScript": 107075,
+    "HTML": 97062,
+    "CSS": 14076,
+    "Shell": 3548,
+    "Dockerfile": 3308
+  },
+  "size": 674395
+}

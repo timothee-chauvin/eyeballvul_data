@@ -1,0 +1,19 @@
+{
+  "commit": "f3ba4b53dcdcb540fea882c9e7edb32cea5a98fe",
+  "repo_url": "https://github.com/cap-go/capgo.app",
+  "date": "2026-05-04T19:55:42",
+  "languages": {
+    "TypeScript": 14390844,
+    "PLpgSQL": 2907650,
+    "Vue": 1846514,
+    "JavaScript": 281507,
+    "Shell": 82771,
+    "MDX": 60258,
+    "Swift": 15079,
+    "HTML": 9799,
+    "CSS": 9024,
+    "Java": 4410,
+    "PowerShell": 1864
+  },
+  "size": 19609720
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "2514d7937f17681cfcf502ebb547751df43ecf14",
+  "repo_url": "https://github.com/kcal-app/kcal",
+  "date": "2026-10-24T02:24:36",
+  "languages": {
+    "PHP": 1549900,
+    "Blade": 141155,
+    "Dockerfile": 2688,
+    "Shell": 867
+  },
+  "size": 1694610
+}

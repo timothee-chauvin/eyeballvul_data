@@ -1,0 +1,11 @@
+{
+  "commit": "66d8115d5c97b4e377521c420138c30e1d63ce8b",
+  "repo_url": "https://github.com/jorisvink/kore",
+  "date": "2026-01-27T18:54:08",
+  "languages": {
+    "C": 874006,
+    "Makefile": 9218,
+    "Shell": 3636
+  },
+  "size": 886860
+}

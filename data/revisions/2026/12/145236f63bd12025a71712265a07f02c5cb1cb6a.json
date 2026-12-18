@@ -1,0 +1,13 @@
+{
+  "commit": "145236f63bd12025a71712265a07f02c5cb1cb6a",
+  "repo_url": "https://github.com/mdx-editor/editor",
+  "date": "2026-12-06T09:35:00",
+  "languages": {
+    "TypeScript": 1036106,
+    "CSS": 34427,
+    "JavaScript": 23919,
+    "HTML": 313,
+    "Shell": 284
+  },
+  "size": 1095049
+}

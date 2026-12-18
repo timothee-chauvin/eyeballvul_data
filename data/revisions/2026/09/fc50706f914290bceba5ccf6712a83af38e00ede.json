@@ -1,0 +1,16 @@
+{
+  "commit": "fc50706f914290bceba5ccf6712a83af38e00ede",
+  "repo_url": "https://github.com/posit-dev/shinychat",
+  "date": "2026-09-18T20:20:21",
+  "languages": {
+    "TypeScript": 1582431,
+    "Python": 1354644,
+    "R": 845921,
+    "SCSS": 150704,
+    "Makefile": 10228,
+    "JavaScript": 2426,
+    "CSS": 473,
+    "HTML": 327
+  },
+  "size": 3947154
+}

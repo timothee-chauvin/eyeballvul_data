@@ -1,0 +1,15 @@
+{
+  "commit": "53f7a9ab407f8ee032da968ca325037468cedc21",
+  "repo_url": "https://github.com/django-files/django-files",
+  "date": "2026-09-24T00:57:07",
+  "languages": {
+    "Python": 990414,
+    "JavaScript": 490072,
+    "HTML": 350434,
+    "CSS": 137014,
+    "Shell": 11260,
+    "Dockerfile": 6188,
+    "Makefile": 103
+  },
+  "size": 1985485
+}

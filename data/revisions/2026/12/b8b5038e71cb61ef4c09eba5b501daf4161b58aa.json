@@ -1,0 +1,13 @@
+{
+  "commit": "b8b5038e71cb61ef4c09eba5b501daf4161b58aa",
+  "repo_url": "https://github.com/phonopy/phonopy",
+  "date": "2026-12-06T02:11:08",
+  "languages": {
+    "Python": 4091434,
+    "C": 202864,
+    "C++": 31036,
+    "Shell": 5206,
+    "CMake": 3738
+  },
+  "size": 4334278
+}

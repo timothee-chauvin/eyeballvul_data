@@ -1,0 +1,12 @@
+{
+  "commit": "8ab0cfb2136d87395ff5c2be56c6ac3fef818af1",
+  "repo_url": "https://github.com/nasa/sbn-client",
+  "date": "2023-02-02T16:46:00",
+  "languages": {
+    "C": 192066,
+    "CMake": 7592,
+    "Python": 5275,
+    "Makefile": 1243
+  },
+  "size": 206176
+}

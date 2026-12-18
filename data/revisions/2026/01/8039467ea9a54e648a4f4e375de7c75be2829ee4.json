@@ -1,0 +1,13 @@
+{
+  "commit": "8039467ea9a54e648a4f4e375de7c75be2829ee4",
+  "repo_url": "https://github.com/zeroseven/z7_semantilizer",
+  "date": "2026-01-23T13:20:40",
+  "languages": {
+    "PHP": 28195,
+    "TypeScript": 22032,
+    "SCSS": 6494,
+    "HTML": 1641,
+    "JavaScript": 1435
+  },
+  "size": 59797
+}

@@ -1,0 +1,16 @@
+{
+  "commit": "dec5607fe2ae5487f94867a8e3da7cc8a7d455f8",
+  "repo_url": "https://github.com/statamic/cms",
+  "date": "2026-06-08T20:32:46",
+  "languages": {
+    "PHP": 12209104,
+    "Vue": 1166575,
+    "JavaScript": 275297,
+    "Blade": 182745,
+    "CSS": 143811,
+    "Antlers": 43068,
+    "HTML": 789,
+    "Batchfile": 116
+  },
+  "size": 14021505
+}

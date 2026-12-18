@@ -1,0 +1,14 @@
+{
+  "commit": "8310720f5b72d8c559662dd6eac6baefef383431",
+  "repo_url": "https://github.com/netobserv/flowlogs-pipeline",
+  "date": "2026-06-18T11:29:16",
+  "languages": {
+    "Go": 985084,
+    "Jsonnet": 99793,
+    "Makefile": 16775,
+    "Shell": 9263,
+    "Yacc": 1391,
+    "Dockerfile": 551
+  },
+  "size": 1112857
+}

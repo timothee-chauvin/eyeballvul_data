@@ -1,12 +1,12 @@
 {
   "id": "OSV-2024-914",
   "published": "2024-08-16T00:08:20.277708",
-  "modified": "2026-11-11T14:45:03.240800",
+  "modified": "2026-12-12T14:15:04.515488",
   "details": "OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=66851\n\n```\nCrash type: UNKNOWN READ\nCrash state:\nboost::re_detail_500::basic_regex_formatter<std::__1::ostream_iterator<char, cha\nboost::re_detail_500::basic_regex_formatter<std::__1::ostream_iterator<char, cha\nstd::__1::ostream_iterator<char, char, std::__1::char_traits<char> > boost::re_d\n```\n",
   "summary": "UNKNOWN READ in boost::re_detail_500::basic_regex_formatter<std::__1::ostream_iterator<char, cha",
   "repo_url": "https://github.com/boostorg/boost.git",
   "cwes": [],
   "commits": [
-    "f976a2b7b525300c0ff63ace104d2d83793d3153"
+    "7b29ce9925907d4aa7c464f17207b49dd1c02d76"
   ]
 }

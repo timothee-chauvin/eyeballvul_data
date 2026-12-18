@@ -1,0 +1,16 @@
+{
+  "commit": "e5d0a98e92943a3a0e8a75203546dad274cf80a0",
+  "repo_url": "https://github.com/ravelloh/neutralpress",
+  "date": "2026-06-13T11:05:28",
+  "languages": {
+    "TypeScript": 7245553,
+    "MDX": 120321,
+    "JavaScript": 22959,
+    "CSS": 21023,
+    "Shell": 11958,
+    "XSLT": 10045,
+    "Lua": 2970,
+    "Dockerfile": 2924
+  },
+  "size": 7437753
+}

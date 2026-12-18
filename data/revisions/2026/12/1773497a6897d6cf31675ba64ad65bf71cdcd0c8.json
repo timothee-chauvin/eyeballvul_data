@@ -1,0 +1,15 @@
+{
+  "commit": "1773497a6897d6cf31675ba64ad65bf71cdcd0c8",
+  "repo_url": "https://github.com/dotnetcore/bootstrapblazor",
+  "date": "2026-12-01T02:41:40",
+  "languages": {
+    "C#": 8763748,
+    "JavaScript": 533243,
+    "SCSS": 335069,
+    "CSS": 167212,
+    "Shell": 2681,
+    "Dockerfile": 1235,
+    "Batchfile": 408
+  },
+  "size": 9803596
+}

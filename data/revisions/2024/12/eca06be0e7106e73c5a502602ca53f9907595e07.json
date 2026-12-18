@@ -1,0 +1,13 @@
+{
+  "commit": "eca06be0e7106e73c5a502602ca53f9907595e07",
+  "repo_url": "https://github.com/mcguffin/acf-openstreetmap-field",
+  "date": "2024-12-22T11:45:28",
+  "languages": {
+    "PHP": 100025,
+    "JavaScript": 76898,
+    "SCSS": 18207,
+    "Shell": 366,
+    "CSS": 61
+  },
+  "size": 195557
+}

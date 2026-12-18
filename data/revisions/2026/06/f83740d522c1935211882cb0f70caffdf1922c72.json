@@ -1,0 +1,25 @@
+{
+  "commit": "f83740d522c1935211882cb0f70caffdf1922c72",
+  "repo_url": "https://github.com/aws-amplify/amplify-cli",
+  "date": "2026-06-25T09:05:36",
+  "languages": {
+    "TypeScript": 9710081,
+    "Velocity Template Language": 2620670,
+    "JavaScript": 1520950,
+    "EJS": 247513,
+    "Shell": 93646,
+    "Swift": 67537,
+    "CSS": 35935,
+    "HTML": 26298,
+    "Python": 13244,
+    "Yacc": 9961,
+    "Lex": 7776,
+    "Java": 4280,
+    "Go": 4106,
+    "Makefile": 551,
+    "Dockerfile": 485,
+    "Dart": 95,
+    "Ruby": 45
+  },
+  "size": 14363173
+}

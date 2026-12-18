@@ -1,0 +1,17 @@
+{
+  "commit": "f1406ea78ba969313abd1ddd14a4272967081a06",
+  "repo_url": "https://github.com/allskyteam/allsky",
+  "date": "2026-11-01T21:57:38",
+  "languages": {
+    "HTML": 17510118,
+    "JavaScript": 16718588,
+    "PHP": 1362438,
+    "Python": 834515,
+    "Shell": 785959,
+    "CSS": 492375,
+    "C++": 340197,
+    "C": 133844,
+    "Makefile": 12573
+  },
+  "size": 38190607
+}

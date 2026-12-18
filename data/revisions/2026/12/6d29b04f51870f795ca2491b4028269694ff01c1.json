@@ -1,0 +1,17 @@
+{
+  "commit": "6d29b04f51870f795ca2491b4028269694ff01c1",
+  "repo_url": "https://github.com/vlachoudis/bcnc",
+  "date": "2026-12-05T16:02:55",
+  "languages": {
+    "Python": 2301229,
+    "HTML": 14264,
+    "G-code": 8110,
+    "Shell": 1729,
+    "Roff": 1531,
+    "Batchfile": 1141,
+    "Nix": 939,
+    "Makefile": 815,
+    "C++": 463
+  },
+  "size": 2330221
+}

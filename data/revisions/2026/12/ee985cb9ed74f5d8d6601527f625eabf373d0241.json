@@ -1,0 +1,12 @@
+{
+  "commit": "ee985cb9ed74f5d8d6601527f625eabf373d0241",
+  "repo_url": "https://github.com/benbalter/wordpress-static-site-exporter",
+  "date": "2026-12-01T20:08:42",
+  "languages": {
+    "PHP": 217395,
+    "JavaScript": 13923,
+    "Shell": 9995,
+    "Ruby": 5478
+  },
+  "size": 246791
+}

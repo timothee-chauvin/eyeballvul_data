@@ -1,0 +1,16 @@
+{
+  "commit": "5425a0ea4e9ed9aa7244066a9d0f64b848632c39",
+  "repo_url": "https://github.com/yusing/godoxy",
+  "date": "2026-12-14T02:59:58",
+  "languages": {
+    "Go": 2969692,
+    "TypeScript": 40914,
+    "Shell": 28984,
+    "HTML": 23054,
+    "CSS": 13914,
+    "Python": 6759,
+    "Dockerfile": 6289,
+    "JavaScript": 4334
+  },
+  "size": 3093940
+}

@@ -1,0 +1,19 @@
+{
+  "commit": "28216cd9af822732a1549b78621c2ea9a76a0fe5",
+  "repo_url": "https://github.com/mkj/dropbear",
+  "date": "2026-07-23T13:32:58",
+  "languages": {
+    "C": 6452636,
+    "TeX": 367218,
+    "Makefile": 69180,
+    "Shell": 39620,
+    "Python": 34352,
+    "Perl": 33471,
+    "M4": 26366,
+    "Roff": 24270,
+    "Java": 9511,
+    "HTML": 325,
+    "Raku": 218
+  },
+  "size": 7057167
+}

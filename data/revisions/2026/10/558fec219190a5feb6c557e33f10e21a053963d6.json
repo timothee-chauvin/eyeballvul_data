@@ -1,0 +1,13 @@
+{
+  "commit": "558fec219190a5feb6c557e33f10e21a053963d6",
+  "repo_url": "https://github.com/turbogears/tg2",
+  "date": "2026-10-12T20:34:09",
+  "languages": {
+    "Python": 861061,
+    "Shell": 16972,
+    "HTML": 8496,
+    "Jinja": 2909,
+    "Makefile": 1115
+  },
+  "size": 890553
+}

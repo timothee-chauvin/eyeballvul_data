@@ -1,0 +1,16 @@
+{
+  "commit": "bd96adf9ee12f57db280cad434999a175e90208c",
+  "repo_url": "https://github.com/temporalio/ui-server",
+  "date": "2023-02-06T19:11:39",
+  "languages": {
+    "Go": 84339,
+    "JavaScript": 9314,
+    "HTML": 6857,
+    "TypeScript": 4946,
+    "Makefile": 3269,
+    "Dockerfile": 1724,
+    "CSS": 535,
+    "Shell": 321
+  },
+  "size": 111305
+}

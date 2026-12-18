@@ -1,0 +1,18 @@
+{
+  "commit": "7cb917f56bb1952d207225176dd1eff380e56252",
+  "repo_url": "https://github.com/thespaghettidetective/obico-server",
+  "date": "2026-09-08T13:31:31",
+  "languages": {
+    "Vue": 836357,
+    "Python": 662801,
+    "JavaScript": 496886,
+    "HTML": 240937,
+    "SCSS": 48462,
+    "Sass": 17248,
+    "Shell": 15851,
+    "CSS": 10951,
+    "Smarty": 7884,
+    "Dockerfile": 4272
+  },
+  "size": 2341649
+}

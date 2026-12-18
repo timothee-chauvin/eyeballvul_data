@@ -1,0 +1,13 @@
+{
+  "commit": "14fc13429490ed15a563d218c0a81f8868d0d934",
+  "repo_url": "https://github.com/cert-polska/mailgoose",
+  "date": "2026-10-26T10:50:04",
+  "languages": {
+    "Python": 240566,
+    "HTML": 38047,
+    "Shell": 7623,
+    "Dockerfile": 1328,
+    "CSS": 1149
+  },
+  "size": 288713
+}

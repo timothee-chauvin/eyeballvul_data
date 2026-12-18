@@ -1,0 +1,17 @@
+{
+  "commit": "7bf5aa29c7a90f699cae0c7e88def5a26629e1e6",
+  "repo_url": "https://github.com/alchemycms/alchemy_cms",
+  "date": "2026-11-27T20:33:48",
+  "languages": {
+    "Ruby": 2353940,
+    "JavaScript": 596172,
+    "SCSS": 556688,
+    "HTML": 198911,
+    "Dockerfile": 2716,
+    "Shell": 1460,
+    "Haml": 1287,
+    "Slim": 1285,
+    "CSS": 302
+  },
+  "size": 3712761
+}

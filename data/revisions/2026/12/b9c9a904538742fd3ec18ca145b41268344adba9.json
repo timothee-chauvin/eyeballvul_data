@@ -1,0 +1,21 @@
+{
+  "commit": "b9c9a904538742fd3ec18ca145b41268344adba9",
+  "repo_url": "https://github.com/everruns/bashkit",
+  "date": "2026-12-05T03:25:08",
+  "languages": {
+    "HTML": 20093112,
+    "Rust": 19805536,
+    "Python": 1151325,
+    "Shell": 903368,
+    "TypeScript": 450270,
+    "JavaScript": 246151,
+    "Astro": 107604,
+    "C": 30108,
+    "Just": 19649,
+    "Jupyter Notebook": 18356,
+    "CSS": 2660,
+    "jq": 1261,
+    "PowerShell": 1119
+  },
+  "size": 42830519
+}

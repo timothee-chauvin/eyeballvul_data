@@ -1,0 +1,31 @@
+{
+  "commit": "9c835f4dc7974bb50083ab121c097cc903a91997",
+  "repo_url": "https://github.com/dolthub/dolt",
+  "date": "2026-10-06T16:17:27",
+  "languages": {
+    "Go": 13956904,
+    "Shell": 3389600,
+    "JavaScript": 51568,
+    "Java": 25426,
+    "Python": 24224,
+    "C": 16056,
+    "Dockerfile": 13039,
+    "C#": 8841,
+    "Elixir": 7399,
+    "C++": 5777,
+    "R": 4988,
+    "Perl": 4805,
+    "Starlark": 4183,
+    "Swift": 3965,
+    "TypeScript": 3248,
+    "Tcl": 2840,
+    "Ruby": 2603,
+    "PHP": 2434,
+    "Rust": 1991,
+    "Lua": 1954,
+    "Makefile": 1575,
+    "Batchfile": 521,
+    "Awk": 507
+  },
+  "size": 17534448
+}

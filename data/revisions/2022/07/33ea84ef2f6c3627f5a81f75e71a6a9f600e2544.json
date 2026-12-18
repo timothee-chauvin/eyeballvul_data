@@ -1,0 +1,17 @@
+{
+  "commit": "33ea84ef2f6c3627f5a81f75e71a6a9f600e2544",
+  "repo_url": "https://github.com/truenas/middleware",
+  "date": "2022-07-15T16:23:28",
+  "languages": {
+    "Python": 5535056,
+    "Shell": 144244,
+    "Mako": 121143,
+    "HTML": 31472,
+    "Lua": 6124,
+    "Awk": 3573,
+    "C": 2394,
+    "Makefile": 2352,
+    "GDB": 167
+  },
+  "size": 5846525
+}

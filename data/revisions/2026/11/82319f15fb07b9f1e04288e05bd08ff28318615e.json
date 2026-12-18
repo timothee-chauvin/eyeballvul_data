@@ -1,0 +1,11 @@
+{
+  "commit": "82319f15fb07b9f1e04288e05bd08ff28318615e",
+  "repo_url": "https://github.com/kubernetes-client/javascript",
+  "date": "2026-11-02T19:48:51",
+  "languages": {
+    "TypeScript": 659903,
+    "Shell": 3039,
+    "JavaScript": 1920
+  },
+  "size": 664862
+}

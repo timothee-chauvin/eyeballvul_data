@@ -1,0 +1,13 @@
+{
+  "commit": "5e404d3d7feb4fa59cd29fbe147e9b6e399d14e3",
+  "repo_url": "https://github.com/temporalio/cli",
+  "date": "2026-12-09T00:21:23",
+  "languages": {
+    "Go": 2046418,
+    "Shell": 17211,
+    "HCL": 1062,
+    "Makefile": 724,
+    "Dockerfile": 236
+  },
+  "size": 2065651
+}

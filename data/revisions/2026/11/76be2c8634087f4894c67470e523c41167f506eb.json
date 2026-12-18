@@ -1,0 +1,12 @@
+{
+  "commit": "76be2c8634087f4894c67470e523c41167f506eb",
+  "repo_url": "https://github.com/eclipse-cyclonedds/cyclonedds-cxx",
+  "date": "2026-11-09T13:58:14",
+  "languages": {
+    "C++": 2783716,
+    "C": 149924,
+    "CMake": 86190,
+    "Shell": 2760
+  },
+  "size": 3022590
+}

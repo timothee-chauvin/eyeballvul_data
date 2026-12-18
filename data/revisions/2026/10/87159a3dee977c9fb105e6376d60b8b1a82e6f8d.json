@@ -1,0 +1,15 @@
+{
+  "commit": "87159a3dee977c9fb105e6376d60b8b1a82e6f8d",
+  "repo_url": "https://github.com/mertjsx/folderhost",
+  "date": "2026-10-05T12:32:55",
+  "languages": {
+    "TypeScript": 368002,
+    "Go": 212178,
+    "CSS": 2117,
+    "Makefile": 1678,
+    "JavaScript": 1005,
+    "HTML": 586,
+    "Dockerfile": 554
+  },
+  "size": 586120
+}

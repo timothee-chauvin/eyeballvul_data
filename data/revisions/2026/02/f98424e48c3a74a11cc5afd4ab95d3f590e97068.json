@@ -1,0 +1,19 @@
+{
+  "commit": "f98424e48c3a74a11cc5afd4ab95d3f590e97068",
+  "repo_url": "https://github.com/insightsoftwareconsortium/itk",
+  "date": "2026-02-24T22:15:10",
+  "languages": {
+    "C++": 35244624,
+    "CMake": 1728394,
+    "Python": 686811,
+    "C": 459962,
+    "Shell": 153252,
+    "SWIG": 57631,
+    "CSS": 17428,
+    "XSLT": 8640,
+    "Tcl": 7953,
+    "Objective-C++": 5642,
+    "JavaScript": 1522
+  },
+  "size": 38371859
+}

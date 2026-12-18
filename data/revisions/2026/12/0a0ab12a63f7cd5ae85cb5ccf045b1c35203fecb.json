@@ -1,0 +1,14 @@
+{
+  "commit": "0a0ab12a63f7cd5ae85cb5ccf045b1c35203fecb",
+  "repo_url": "https://github.com/justarchinet/archisteamfarm",
+  "date": "2026-12-08T00:33:13",
+  "languages": {
+    "C#": 1866220,
+    "Shell": 24596,
+    "C++": 21784,
+    "Dockerfile": 4755,
+    "HTML": 773,
+    "Batchfile": 204
+  },
+  "size": 1918332
+}

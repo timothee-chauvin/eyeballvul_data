@@ -1,0 +1,16 @@
+{
+  "commit": "8c359f171a3664f7ec15c0c1157412c22f3d1394",
+  "repo_url": "https://github.com/neptunehub/audiomuse-ai",
+  "date": "2026-12-03T18:17:48",
+  "languages": {
+    "Python": 8408943,
+    "HTML": 928455,
+    "JavaScript": 322562,
+    "CSS": 57161,
+    "Dockerfile": 28159,
+    "Shell": 27288,
+    "Batchfile": 4225,
+    "PLpgSQL": 3199
+  },
+  "size": 9779992
+}

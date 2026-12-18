@@ -1,0 +1,19 @@
+{
+  "commit": "896ae900c915788727c05b30044964c5a17a4a5e",
+  "repo_url": "https://github.com/itsmeares/staaash",
+  "date": "2026-12-15T14:19:03",
+  "languages": {
+    "TypeScript": 9425243,
+    "JavaScript": 232806,
+    "G-code": 134829,
+    "Astro": 55607,
+    "PLpgSQL": 47176,
+    "CSS": 41695,
+    "Shell": 18682,
+    "NSIS": 10111,
+    "MDX": 3973,
+    "Dockerfile": 3484,
+    "HTML": 2099
+  },
+  "size": 9975705
+}

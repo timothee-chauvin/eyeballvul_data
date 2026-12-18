@@ -1,0 +1,16 @@
+{
+  "commit": "ddbcd7fbbc03722982609c530be6aba23c2a8cfd",
+  "repo_url": "https://github.com/tchiotludo/akhq",
+  "date": "2026-11-23T09:17:37",
+  "languages": {
+    "Java": 1200738,
+    "JavaScript": 631469,
+    "SCSS": 74873,
+    "Mustache": 2284,
+    "Shell": 1666,
+    "HTML": 813,
+    "Dockerfile": 526,
+    "TypeScript": 342
+  },
+  "size": 1912711
+}

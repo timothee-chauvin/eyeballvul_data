@@ -1,0 +1,19 @@
+{
+  "commit": "c5320dff2c1d765d2e5ebd294b5a6a33a1c40821",
+  "repo_url": "https://github.com/tsaijamey/frago",
+  "date": "2026-12-10T08:56:07",
+  "languages": {
+    "Python": 14727459,
+    "TypeScript": 5382318,
+    "CSS": 688697,
+    "HTML": 118378,
+    "Shell": 84385,
+    "PowerShell": 62307,
+    "Rust": 44798,
+    "Swift": 16641,
+    "Dockerfile": 1634,
+    "JavaScript": 1377,
+    "Ruby": 1002
+  },
+  "size": 21128996
+}

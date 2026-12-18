@@ -1,0 +1,16 @@
+{
+  "commit": "d03ef66a270516ce33b9ba9a2bad05a4a1d3699d",
+  "repo_url": "https://github.com/unopim/unopim",
+  "date": "2026-03-27T17:46:02",
+  "languages": {
+    "PHP": 9861186,
+    "Blade": 2090486,
+    "HTML": 536721,
+    "JavaScript": 478277,
+    "Shell": 36734,
+    "CSS": 15566,
+    "Hack": 475,
+    "Dockerfile": 168
+  },
+  "size": 13019613
+}

@@ -1,0 +1,19 @@
+{
+  "commit": "52616e99972a773afe4d664bfa8966969277b2e9",
+  "repo_url": "https://github.com/theonedev/onedev",
+  "date": "2026-12-05T00:00:33",
+  "languages": {
+    "Java": 19567768,
+    "JavaScript": 3834606,
+    "HTML": 512298,
+    "CSS": 245239,
+    "Shell": 55367,
+    "ANTLR": 50036,
+    "Batchfile": 30997,
+    "Smarty": 19705,
+    "Python": 10945,
+    "Mustache": 4537,
+    "Dockerfile": 125
+  },
+  "size": 24331623
+}

@@ -1,0 +1,12 @@
+{
+  "commit": "c4338a58d2c93722b9ea499936638be1d3f6190a",
+  "repo_url": "https://github.com/beikeshop/beikeshop",
+  "date": "2026-07-21T10:32:36",
+  "languages": {
+    "PHP": 4748274,
+    "Blade": 1259858,
+    "Shell": 48118,
+    "Dockerfile": 2722
+  },
+  "size": 6058972
+}

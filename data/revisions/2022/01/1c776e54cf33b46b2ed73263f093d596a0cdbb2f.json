@@ -1,0 +1,30 @@
+{
+  "commit": "1c776e54cf33b46b2ed73263f093d596a0cdbb2f",
+  "repo_url": "https://gitlab.com/samba-team/samba",
+  "date": "2022-01-24T11:21:32",
+  "languages": {
+    "C": 54589693,
+    "Python": 10245693,
+    "Shell": 1763959,
+    "Perl": 977298,
+    "XSLT": 69437,
+    "Yacc": 52562,
+    "Makefile": 19376,
+    "TeX": 12122,
+    "SWIG": 10821,
+    "Dockerfile": 8172,
+    "HTML": 6935,
+    "Lex": 4540,
+    "RPC": 3854,
+    "Batchfile": 2916,
+    "sed": 2625,
+    "Awk": 2592,
+    "Roff": 2581,
+    "BitBake": 2287,
+    "M4": 1668,
+    "PHP": 1060,
+    "CSS": 873,
+    "VBScript": 308
+  },
+  "size": 67781372
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "eb148e08206b672f572f5c3f5c1ea014e2987707",
+  "repo_url": "https://github.com/stevenblack/hosts",
+  "date": "2026-12-09T02:37:02",
+  "languages": {
+    "Python": 138080,
+    "PowerShell": 10674,
+    "Shell": 3827,
+    "Nix": 3012,
+    "Batchfile": 2828,
+    "Dockerfile": 207
+  },
+  "size": 158628
+}

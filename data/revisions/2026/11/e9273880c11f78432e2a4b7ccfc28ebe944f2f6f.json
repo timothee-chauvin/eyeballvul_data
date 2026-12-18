@@ -1,0 +1,25 @@
+{
+  "commit": "e9273880c11f78432e2a4b7ccfc28ebe944f2f6f",
+  "repo_url": "https://github.com/owncloud/ocis",
+  "date": "2026-11-26T20:51:03",
+  "languages": {
+    "Go": 5295252,
+    "TypeScript": 4077920,
+    "Gherkin": 4015080,
+    "Vue": 1412377,
+    "PHP": 1364535,
+    "Python": 105218,
+    "Shell": 101707,
+    "Makefile": 86935,
+    "SCSS": 47456,
+    "HTML": 33515,
+    "JavaScript": 19993,
+    "CSS": 7423,
+    "Dockerfile": 2533,
+    "Open Policy Agent": 1909,
+    "Smarty": 1168,
+    "Roff": 494,
+    "DIGITAL Command Language": 68
+  },
+  "size": 16573583
+}

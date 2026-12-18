@@ -1,0 +1,13 @@
+{
+  "commit": "40f29bf7b0bf2193cc111334a7ee17ce3413d2af",
+  "repo_url": "https://github.com/filegator/filegator",
+  "date": "2026-11-04T11:29:21",
+  "languages": {
+    "PHP": 275292,
+    "JavaScript": 131321,
+    "Vue": 68688,
+    "SCSS": 3877,
+    "Dockerfile": 2389
+  },
+  "size": 481567
+}

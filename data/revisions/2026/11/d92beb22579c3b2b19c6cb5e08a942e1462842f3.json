@@ -1,0 +1,14 @@
+{
+  "commit": "d92beb22579c3b2b19c6cb5e08a942e1462842f3",
+  "repo_url": "https://github.com/rstudio/shiny",
+  "date": "2026-11-20T18:03:18",
+  "languages": {
+    "R": 1631147,
+    "JavaScript": 463626,
+    "TypeScript": 405033,
+    "SCSS": 73530,
+    "HTML": 34068,
+    "CSS": 10995
+  },
+  "size": 2618399
+}

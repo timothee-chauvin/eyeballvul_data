@@ -1,0 +1,11 @@
+{
+  "commit": "21bd19c85c1f50bacd9e4e8c7a8e0ba439bd26e5",
+  "repo_url": "https://github.com/tediousjs/tedious",
+  "date": "2026-11-19T14:20:41",
+  "languages": {
+    "TypeScript": 1367022,
+    "JavaScript": 59641,
+    "Dockerfile": 272
+  },
+  "size": 1426935
+}

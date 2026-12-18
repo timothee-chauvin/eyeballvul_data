@@ -1,0 +1,16 @@
+{
+  "commit": "a1c86c61027f21b34af55250bfa365a416f6357c",
+  "repo_url": "https://github.com/yasserfarouk/negmas",
+  "date": "2026-12-13T01:06:05",
+  "languages": {
+    "Jupyter Notebook": 12349329,
+    "Python": 7083980,
+    "Pascal": 30679,
+    "HTML": 7528,
+    "Shell": 3378,
+    "Makefile": 2329,
+    "XSLT": 1768,
+    "Batchfile": 1519
+  },
+  "size": 19480510
+}

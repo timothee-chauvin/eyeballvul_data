@@ -1,0 +1,24 @@
+{
+  "commit": "54b3491c9fc7f6f968f5beea31edf7af5217f154",
+  "repo_url": "https://github.com/receipt-wrangler/receipt-wrangler",
+  "date": "2026-06-30T02:03:35",
+  "languages": {
+    "TypeScript": 2124795,
+    "Dart": 1742499,
+    "Go": 1728574,
+    "HTML": 287279,
+    "SCSS": 66599,
+    "Shell": 38036,
+    "Python": 26258,
+    "C++": 24432,
+    "CMake": 19633,
+    "Dockerfile": 6771,
+    "Ruby": 5531,
+    "Swift": 2203,
+    "C": 1425,
+    "JavaScript": 1423,
+    "Kotlin": 140,
+    "Objective-C": 38
+  },
+  "size": 6075636
+}

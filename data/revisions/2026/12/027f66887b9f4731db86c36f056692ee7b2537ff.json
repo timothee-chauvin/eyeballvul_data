@@ -1,0 +1,19 @@
+{
+  "commit": "027f66887b9f4731db86c36f056692ee7b2537ff",
+  "repo_url": "https://github.com/jo-duchan/tapflow",
+  "date": "2026-12-09T13:21:10",
+  "languages": {
+    "TypeScript": 10957212,
+    "JavaScript": 1131623,
+    "Swift": 344887,
+    "Objective-C": 134498,
+    "Shell": 93051,
+    "Java": 49571,
+    "C": 32411,
+    "Kotlin": 21329,
+    "CSS": 8662,
+    "Dockerfile": 6342,
+    "HTML": 3346
+  },
+  "size": 12782932
+}

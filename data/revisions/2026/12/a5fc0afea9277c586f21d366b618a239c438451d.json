@@ -1,0 +1,19 @@
+{
+  "commit": "a5fc0afea9277c586f21d366b618a239c438451d",
+  "repo_url": "https://github.com/astrbotdevs/astrbot",
+  "date": "2026-12-09T15:42:50",
+  "languages": {
+    "Python": 10744967,
+    "Vue": 2792763,
+    "TypeScript": 659675,
+    "JavaScript": 311316,
+    "HTML": 31508,
+    "SCSS": 21981,
+    "Shell": 15751,
+    "CSS": 13681,
+    "PowerShell": 8406,
+    "Makefile": 1751,
+    "Dockerfile": 1501
+  },
+  "size": 14603300
+}

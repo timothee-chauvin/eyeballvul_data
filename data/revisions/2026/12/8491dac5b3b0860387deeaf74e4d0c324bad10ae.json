@@ -1,0 +1,20 @@
+{
+  "commit": "8491dac5b3b0860387deeaf74e4d0c324bad10ae",
+  "repo_url": "https://github.com/reticlehq/reticle",
+  "date": "2026-12-03T13:53:43",
+  "languages": {
+    "TypeScript": 25391935,
+    "JavaScript": 2815301,
+    "Swift": 140976,
+    "PowerShell": 64948,
+    "Python": 59981,
+    "Shell": 50782,
+    "Rust": 39460,
+    "HTML": 36444,
+    "CSS": 33118,
+    "Dockerfile": 3142,
+    "Astro": 2097,
+    "Vue": 1349
+  },
+  "size": 28639533
+}

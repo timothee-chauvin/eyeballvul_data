@@ -1,0 +1,12 @@
+{
+  "id": "PYSEC-2026-4404",
+  "published": "2026-12-10T12:00:01.918000",
+  "modified": "2026-12-14T22:30:03.312305",
+  "details": "When `orjson.dumps()` serializes a list or tuple in its default compact\nformat, strings can consume the space reserved for subsequent numbers.\nIn release builds, the serializer writes those numbers without checking\nhow much space remains in the output buffer.\n\nAn attacker who controls the contents of the list or tuple can trigger\na heap buffer overflow that crashes the process or exposes data from an\nearlier request in the returned JSON. Depending on the heap layout,\nsubsequent use of a corrupted object can allow arbitrary code execution.\n",
+  "summary": "Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers",
+  "repo_url": "https://github.com/ijl/orjson",
+  "cwes": [],
+  "commits": [
+    "bd00937c5c46ab20eb5d7fe1cfc034b906c4578f"
+  ]
+}

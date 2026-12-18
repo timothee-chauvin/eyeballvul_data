@@ -1,0 +1,14 @@
+{
+  "commit": "e79f3c972121c0a20f670ca65568058db77c5c97",
+  "repo_url": "https://github.com/thewicklowwolf/bookbounty",
+  "date": "2026-12-13T00:08:43",
+  "languages": {
+    "Python": 547119,
+    "JavaScript": 9890,
+    "HTML": 9833,
+    "Shell": 1903,
+    "Dockerfile": 909,
+    "CSS": 345
+  },
+  "size": 569999
+}

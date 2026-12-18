@@ -1,0 +1,21 @@
+{
+  "commit": "c314aa129eec6df391a15830ed866781878d50c7",
+  "repo_url": "https://github.com/wrensecurity/wrenidm",
+  "date": "2026-12-04T11:58:23",
+  "languages": {
+    "Java": 5006678,
+    "JavaScript": 2515453,
+    "HTML": 691805,
+    "Less": 115117,
+    "PLSQL": 33104,
+    "TSQL": 25920,
+    "PLpgSQL": 22039,
+    "Roff": 11654,
+    "Groovy": 10490,
+    "Shell": 9883,
+    "Batchfile": 8697,
+    "Perl": 2754,
+    "Dockerfile": 1455
+  },
+  "size": 8455049
+}

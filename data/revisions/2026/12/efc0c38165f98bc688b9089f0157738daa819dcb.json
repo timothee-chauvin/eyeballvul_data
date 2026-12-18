@@ -1,0 +1,18 @@
+{
+  "commit": "efc0c38165f98bc688b9089f0157738daa819dcb",
+  "repo_url": "https://github.com/codeswhat/drydock",
+  "date": "2026-12-12T09:56:46",
+  "languages": {
+    "TypeScript": 33018501,
+    "MDX": 7825613,
+    "Vue": 1437088,
+    "JavaScript": 789806,
+    "Shell": 111091,
+    "CSS": 82083,
+    "Gherkin": 30135,
+    "C": 6833,
+    "Dockerfile": 5130,
+    "HTML": 3687
+  },
+  "size": 43309967
+}

@@ -1,0 +1,16 @@
+{
+  "commit": "ad3e46f12070511294f8edf0cef254f56a83032c",
+  "repo_url": "https://github.com/aws/aws-cli",
+  "date": "2026-10-27T18:12:56",
+  "languages": {
+    "Python": 12772369,
+    "Shell": 39199,
+    "PowerShell": 20800,
+    "HTML": 10857,
+    "M4": 5670,
+    "Dockerfile": 1508,
+    "Batchfile": 898,
+    "Makefile": 867
+  },
+  "size": 12852168
+}

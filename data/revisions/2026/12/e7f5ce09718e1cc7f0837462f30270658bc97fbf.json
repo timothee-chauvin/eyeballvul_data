@@ -1,0 +1,19 @@
+{
+  "commit": "e7f5ce09718e1cc7f0837462f30270658bc97fbf",
+  "repo_url": "https://github.com/vuilabsai/luna-translator",
+  "date": "2026-12-10T03:37:01",
+  "languages": {
+    "TypeScript": 1733527,
+    "Swift": 1174013,
+    "CSS": 545416,
+    "Go": 383038,
+    "Kotlin": 118852,
+    "JavaScript": 57867,
+    "Python": 10489,
+    "HTML": 10233,
+    "Dockerfile": 1063,
+    "PowerShell": 555,
+    "Shell": 536
+  },
+  "size": 4035589
+}

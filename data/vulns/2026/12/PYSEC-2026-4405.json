@@ -1,0 +1,13 @@
+{
+  "id": "PYSEC-2026-4405",
+  "published": "2026-12-10T12:00:02.881000",
+  "modified": "2026-12-14T22:30:03.312698",
+  "details": "`orjson.loads()` reads the buffer address and length of a C-contiguous\n`memoryview` without checking whether the view has been released.\nIf an application passes a released view after its backing storage has\nbeen freed, the decoder reads from freed memory. This can crash the\nprocess or expose data from another request if the allocator has reused\nthe memory for that request.\n",
+  "summary": "Use-after-free in orjson.loads() when decoding a released memoryview",
+  "repo_url": "https://github.com/ijl/orjson",
+  "cwes": [],
+  "commits": [
+    "ba8c701292e4720b4e10210b266be5666d098fb6",
+    "bd00937c5c46ab20eb5d7fe1cfc034b906c4578f"
+  ]
+}

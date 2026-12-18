@@ -1,0 +1,26 @@
+{
+  "commit": "d2326fbfe4e860f3734dfd2216d04fbbc5ca0609",
+  "repo_url": "https://github.com/axoflow/axosyslog",
+  "date": "2026-11-30T11:48:19",
+  "languages": {
+    "C": 11387973,
+    "Python": 1745631,
+    "C++": 782431,
+    "Makefile": 389424,
+    "CMake": 301020,
+    "Shell": 223400,
+    "M4": 115009,
+    "Java": 94228,
+    "Yacc": 69016,
+    "Objective-C": 31811,
+    "Lex": 27383,
+    "Dockerfile": 21339,
+    "Perl": 10921,
+    "Awk": 7776,
+    "Smarty": 2740,
+    "Assembly": 1361,
+    "Roff": 956,
+    "Ruby": 506
+  },
+  "size": 15212925
+}
